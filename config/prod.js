@@ -1,4 +1,5 @@
+// production: set MONGO_URL / DB_NAME / SECRET in the hosting service's dashboard (never in code)
 export default {
-  dbURL: process.env.MONGO_URL || 'mongodb+srv://theUser:thePass@cluster0-klgzh.mongodb.net/test?retryWrites=true&w=majority',
-  dbName : process.env.DB_NAME || 'tester_db'
+  dbURL: process.env.MONGO_URL,
+  dbName: process.env.DB_NAME || 'spotifoo_db',
 }

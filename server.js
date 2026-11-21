@@ -1,3 +1,4 @@
+import './config/load-env.js'   // first: backend/.env -> process.env, before anything reads it
 import http from 'http'
 import path from 'path'
 import cors from 'cors'
@@ -26,7 +27,8 @@ if (process.env.NODE_ENV === 'production') {
         origin: [   'http://127.0.0.1:3000',
                     'http://localhost:3000',
                     'http://127.0.0.1:5173',
-                    'http://localhost:5173'
+                    'http://localhost:5173',
+                    'http://localhost:5199'   // the port used for testing
                 ],
         credentials: true
     }

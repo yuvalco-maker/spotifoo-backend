@@ -1,4 +1,5 @@
-export default  {
-  dbURL: 'mongodb://127.0.0.1:27017',
-  dbName : 'tester_db'
+// development: everything from backend/.env (see config/load-env.js)
+export default {
+  dbURL: process.env.MONGO_URL,
+  dbName: process.env.DB_NAME || 'spotifoo_db',
 }

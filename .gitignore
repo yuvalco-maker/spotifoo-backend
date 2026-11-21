@@ -1,2 +1,5 @@
 node_modules
 logs
+
+# secrets: the DB connection string, the login secret
+.env

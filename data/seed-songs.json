@@ -1,0 +1,6239 @@
+{
+ "genres": [
+  {
+   "id": "pop",
+   "name": "Pop"
+  },
+  {
+   "id": "rock",
+   "name": "Rock"
+  },
+  {
+   "id": "hip-hop",
+   "name": "Hip-Hop"
+  },
+  {
+   "id": "dance",
+   "name": "Dance/Electronic"
+  },
+  {
+   "id": "rnb",
+   "name": "R&B"
+  },
+  {
+   "id": "latin",
+   "name": "Latin"
+  },
+  {
+   "id": "metal",
+   "name": "Metal"
+  },
+  {
+   "id": "indie",
+   "name": "Indie"
+  },
+  {
+   "id": "jazz",
+   "name": "Jazz"
+  },
+  {
+   "id": "80s",
+   "name": "80s"
+  },
+  {
+   "id": "90s",
+   "name": "90s"
+  },
+  {
+   "id": "israeli",
+   "name": "Israeli"
+  }
+ ],
+ "songs": [
+  {
+   "youtubeId": "e-ORhEE9VVg",
+   "title": "Taylor Swift - Blank Space",
+   "duration": 273,
+   "imgUrl": "https://i.ytimg.com/vi/e-ORhEE9VVg/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "34Na4j8AVgA",
+   "title": "The Weeknd - Starboy ft. Daft Punk (Official Video) ft. Daft Punk",
+   "duration": 274,
+   "imgUrl": "https://i.ytimg.com/vi/34Na4j8AVgA/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "3O1_3zBUKM8",
+   "title": "Naughty Boy - La la la ft. Sam Smith (Official Video)",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/3O1_3zBUKM8/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "syFZfO_wfMQ",
+   "title": "One Direction - Night Changes",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/syFZfO_wfMQ/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "2Vv-BfVoq4g",
+   "title": "Ed Sheeran - Perfect (Official Music Video)",
+   "duration": 282,
+   "imgUrl": "https://i.ytimg.com/vi/2Vv-BfVoq4g/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "ApXoWvfEYVU",
+   "title": "Post Malone, Swae Lee - Sunflower (Spider-Man: Into the Spider-Verse)",
+   "duration": 162,
+   "imgUrl": "https://i.ytimg.com/vi/ApXoWvfEYVU/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "nmnjL26OBcY",
+   "title": "The Black Eyed Peas - Rock That Body (Official Music Video)",
+   "duration": 273,
+   "imgUrl": "https://i.ytimg.com/vi/nmnjL26OBcY/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "OPf0YbXqDm0",
+   "title": "Mark Ronson - Uptown Funk (Official Video) ft. Bruno Mars",
+   "duration": 271,
+   "imgUrl": "https://i.ytimg.com/vi/OPf0YbXqDm0/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "72UO0v5ESUo",
+   "title": "Luis Fonsi, Daddy Yankee - Despacito (Audio) ft. Justin Bieber",
+   "duration": 229,
+   "imgUrl": "https://i.ytimg.com/vi/72UO0v5ESUo/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "rYEDA3JcQqw",
+   "title": "Adele - Rolling in the Deep (Official Music Video)",
+   "duration": 234,
+   "imgUrl": "https://i.ytimg.com/vi/rYEDA3JcQqw/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "JGwWNGJdvx8",
+   "title": "Ed Sheeran - Shape of You (Official Music Video)",
+   "duration": 264,
+   "imgUrl": "https://i.ytimg.com/vi/JGwWNGJdvx8/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "RBumgq5yVrA",
+   "title": "Passenger - Passenger | Let Her Go (Official Video)",
+   "duration": 255,
+   "imgUrl": "https://i.ytimg.com/vi/RBumgq5yVrA/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "fLexgOxsZu0",
+   "title": "Bruno Mars - The Lazy Song (Official Music Video)",
+   "duration": 200,
+   "imgUrl": "https://i.ytimg.com/vi/fLexgOxsZu0/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "CevxZvSJLk8",
+   "title": "Katy Perry - Roar",
+   "duration": 270,
+   "imgUrl": "https://i.ytimg.com/vi/CevxZvSJLk8/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "hT_nvWreIhg",
+   "title": "OneRepublic - Counting Stars",
+   "duration": 284,
+   "imgUrl": "https://i.ytimg.com/vi/hT_nvWreIhg/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "3AtDnEC4zak",
+   "title": "Charlie Puth - We Don't Talk Anymore (feat. Selena Gomez) [Official Video]",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/3AtDnEC4zak/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "aJOTlE1K90k",
+   "title": "Maroon 5 - Girls Like You ft. Cardi B (Official Music Video)",
+   "duration": 271,
+   "imgUrl": "https://i.ytimg.com/vi/aJOTlE1K90k/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "V1Pl8CzNzCw",
+   "title": "Billie Eilish, Khalid - lovely",
+   "duration": 201,
+   "imgUrl": "https://i.ytimg.com/vi/V1Pl8CzNzCw/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "pXRviuL6vMY",
+   "title": "Fueled By Ramen - twenty one pilots: Stressed Out [OFFICIAL VIDEO]",
+   "duration": 226,
+   "imgUrl": "https://i.ytimg.com/vi/pXRviuL6vMY/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "60ItHLz5WEA",
+   "title": "Alan Walker - Faded",
+   "duration": 213,
+   "imgUrl": "https://i.ytimg.com/vi/60ItHLz5WEA/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "YqeW9_5kURI",
+   "title": "Major Lazer & DJ Snake - Lean On (feat. MØ) [Official 4K Music Video]",
+   "duration": 179,
+   "imgUrl": "https://i.ytimg.com/vi/YqeW9_5kURI/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "QJO3ROT-A4E",
+   "title": "One Direction - What Makes You Beautiful (Official Video)",
+   "duration": 207,
+   "imgUrl": "https://i.ytimg.com/vi/QJO3ROT-A4E/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "q0hyYWKXF0Q",
+   "title": "TONES AND I - DANCE MONKEY (OFFICIAL VIDEO)",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/q0hyYWKXF0Q/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "7wtfhZwyrcc",
+   "title": "Imagine Dragons - Believer (Official Music Video)",
+   "duration": 217,
+   "imgUrl": "https://i.ytimg.com/vi/7wtfhZwyrcc/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "k2qgadSvNyU",
+   "title": "Dua Lipa - New Rules (Official Music Video)",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/k2qgadSvNyU/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "euCqAq6BRa4",
+   "title": "DJ Snake - Let Me Love You (Official Music Video) ft. Justin Bieber",
+   "duration": 206,
+   "imgUrl": "https://i.ytimg.com/vi/euCqAq6BRa4/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "0KSOMA3QBU0",
+   "title": "Katy Perry - Dark Horse ft. Juicy J",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/0KSOMA3QBU0/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "LHCob76kigA",
+   "title": "Lukas Graham - 7 Years [Official Music Video]",
+   "duration": 240,
+   "imgUrl": "https://i.ytimg.com/vi/LHCob76kigA/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "aY6NDt9QGKs",
+   "title": "F & T Reviews - Halong Bay Cruise in Vietnam Part 2 / Vlog Review No. 371",
+   "duration": 195,
+   "imgUrl": "https://i.ytimg.com/vi/aY6NDt9QGKs/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "pRfmrE0ToTo",
+   "title": "Anne-Marie & James Arthur - Rewrite The Stars [from The Greatest Showman: Reimagined]",
+   "duration": 228,
+   "imgUrl": "https://i.ytimg.com/vi/pRfmrE0ToTo/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "KaKRjBMJdeA",
+   "title": "Nashville Nightcap Network - Island Breeze",
+   "duration": 248,
+   "imgUrl": "https://i.ytimg.com/vi/KaKRjBMJdeA/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "RgKAFK5djSk",
+   "title": "Wiz Khalifa - See You Again ft. Charlie Puth [Official Video] Furious 7 Soundtrack",
+   "duration": 238,
+   "imgUrl": "https://i.ytimg.com/vi/RgKAFK5djSk/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "rtOvBOTyX00",
+   "title": "Christina Perri - A Thousand Years [Official Music Video]",
+   "duration": 288,
+   "imgUrl": "https://i.ytimg.com/vi/rtOvBOTyX00/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "tt2k8PGm-TI",
+   "title": "ZAYN - Dusk Till Dawn (Official Video) ft. Sia",
+   "duration": 338,
+   "imgUrl": "https://i.ytimg.com/vi/tt2k8PGm-TI/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "09R8_2nJtjg",
+   "title": "Maroon 5 - Sugar (Official Music Video)",
+   "duration": 302,
+   "imgUrl": "https://i.ytimg.com/vi/09R8_2nJtjg/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "8UVNT4wvIGY",
+   "title": "Gotye - Somebody That I Used To Know (feat. Kimbra) [Official Music Video]",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/8UVNT4wvIGY/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "PIh2xe4jnpk",
+   "title": "MAGIC! - Rude (Official Video)",
+   "duration": 226,
+   "imgUrl": "https://i.ytimg.com/vi/PIh2xe4jnpk/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "x3bfa3DZ8JM",
+   "title": "Khalid - Better (Official Video)",
+   "duration": 251,
+   "imgUrl": "https://i.ytimg.com/vi/x3bfa3DZ8JM/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "ZbZSe6N_BXs",
+   "title": "Pharrell Williams - Happy (Official Video)",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/ZbZSe6N_BXs/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "oygrmJFKYZY",
+   "title": "Dua Lipa - Don't Start Now (Official Music Video)",
+   "duration": 182,
+   "imgUrl": "https://i.ytimg.com/vi/oygrmJFKYZY/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "mzB1VGEGcSU",
+   "title": "Juice WRLD - Lucid Dreams (Official Music Video)",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/mzB1VGEGcSU/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "BbFD7WmWdD0",
+   "title": "F & T Reviews - Halong Bay Cruise in Vietnam Part 1 / Vlog Review No. 370",
+   "duration": 202,
+   "imgUrl": "https://i.ytimg.com/vi/BbFD7WmWdD0/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "SlPhMPnQ58k",
+   "title": "Maroon 5 - Memories (Official Video)",
+   "duration": 196,
+   "imgUrl": "https://i.ytimg.com/vi/SlPhMPnQ58k/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "ogpt44uD5hg",
+   "title": "John Calz - Loves Eternal Wave",
+   "duration": 332,
+   "imgUrl": "https://i.ytimg.com/vi/ogpt44uD5hg/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "zABLecsR5UE",
+   "title": "Lewis Capaldi - Someone You Loved",
+   "duration": 186,
+   "imgUrl": "https://i.ytimg.com/vi/zABLecsR5UE/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "pgN-vvVVxMA",
+   "title": "XXXTENTACION - SAD!",
+   "duration": 167,
+   "imgUrl": "https://i.ytimg.com/vi/pgN-vvVVxMA/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "ixkoVwKQaJg",
+   "title": "DJ Snake - Taki Taki ft. Selena Gomez, Ozuna, Cardi B (Official Music Video)",
+   "duration": 232,
+   "imgUrl": "https://i.ytimg.com/vi/ixkoVwKQaJg/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "wXhTHyIgQ_U",
+   "title": "Post Malone - Circles",
+   "duration": 227,
+   "imgUrl": "https://i.ytimg.com/vi/wXhTHyIgQ_U/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "m7fFVAu9eeg",
+   "title": "Drake - One Dance (Original)",
+   "duration": 175,
+   "imgUrl": "https://i.ytimg.com/vi/m7fFVAu9eeg/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "r7qovpFAGrQ",
+   "title": "Lil Nas X - Old Town Road (Official Video) ft. Billy Ray Cyrus",
+   "duration": 158,
+   "imgUrl": "https://i.ytimg.com/vi/r7qovpFAGrQ/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "B402rKl4bUg",
+   "title": "Olivia Rodrigo - the cure (Official Music Video)",
+   "duration": 315,
+   "imgUrl": "https://i.ytimg.com/vi/B402rKl4bUg/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "ko70cExuzZM",
+   "title": "Taylor Swift - The Fate of Ophelia (Official Music Video)",
+   "duration": 239,
+   "imgUrl": "https://i.ytimg.com/vi/ko70cExuzZM/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "u2ah9tWTkmk",
+   "title": "Alex Warren - Ordinary (Official Video)",
+   "duration": 187,
+   "imgUrl": "https://i.ytimg.com/vi/u2ah9tWTkmk/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "7sxVHYZ_PnA",
+   "title": "Harry Styles - Aperture (Official Video)",
+   "duration": 352,
+   "imgUrl": "https://i.ytimg.com/vi/7sxVHYZ_PnA/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "Rt9tW3cMLhI",
+   "title": "Olivia Rodrigo - stupid song (Official Music Video)",
+   "duration": 217,
+   "imgUrl": "https://i.ytimg.com/vi/Rt9tW3cMLhI/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "kPa7bsKwL-c",
+   "title": "Lady Gaga, Bruno Mars - Die With A Smile (Official Music Video)",
+   "duration": 253,
+   "imgUrl": "https://i.ytimg.com/vi/kPa7bsKwL-c/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "5RNy_1odv20",
+   "title": "SIENNA SPIRO - Die On This Hill (Official Music Video)",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/5RNy_1odv20/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "ekr2nIex040",
+   "title": "ROSÉ & Bruno Mars - APT. (Official Music Video)",
+   "duration": 174,
+   "imgUrl": "https://i.ytimg.com/vi/ekr2nIex040/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "IpFX2vq8HKw",
+   "title": "yung kai - blue (official music video)",
+   "duration": 222,
+   "imgUrl": "https://i.ytimg.com/vi/IpFX2vq8HKw/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "ZjBZ8MUnB0E",
+   "title": "Dua Lipa - Training Season (Official Music Video)",
+   "duration": 227,
+   "imgUrl": "https://i.ytimg.com/vi/ZjBZ8MUnB0E/mqdefault.jpg",
+   "genres": [
+    "pop"
+   ]
+  },
+  {
+   "youtubeId": "8SbUC-UaAxE",
+   "title": "Guns N' Roses - November Rain",
+   "duration": 557,
+   "imgUrl": "https://i.ytimg.com/vi/8SbUC-UaAxE/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "eVTXPUF4Oz4",
+   "title": "In The End [Official HD Music Video] - Linkin Park",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/eVTXPUF4Oz4/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "fJ9rUzIMcZQ",
+   "title": "Queen Official - Queen – Bohemian Rhapsody (Official Video Remastered)",
+   "duration": 360,
+   "imgUrl": "https://i.ytimg.com/vi/fJ9rUzIMcZQ/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "v2AC41dglnM",
+   "title": "AC/DC - Thunderstruck (Official Video)",
+   "duration": 293,
+   "imgUrl": "https://i.ytimg.com/vi/v2AC41dglnM/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "vx2u5uUu3DE",
+   "title": "Bon Jovi - It's My Life (Official Music Video)",
+   "duration": 267,
+   "imgUrl": "https://i.ytimg.com/vi/vx2u5uUu3DE/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "lDK9QqIzhwk",
+   "title": "Bon Jovi - Livin' On A Prayer",
+   "duration": 249,
+   "imgUrl": "https://i.ytimg.com/vi/lDK9QqIzhwk/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "9jK-NcRmVcw",
+   "title": "Europe - The Final Countdown (Official Video)",
+   "duration": 297,
+   "imgUrl": "https://i.ytimg.com/vi/9jK-NcRmVcw/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "n4RjJKxsamQ",
+   "title": "Scorpions - Wind Of Change (Official Music Video)",
+   "duration": 283,
+   "imgUrl": "https://i.ytimg.com/vi/n4RjJKxsamQ/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "80s",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "btPJPFnesV4",
+   "title": "Survivor - Eye Of The Tiger (Official HD Video)",
+   "duration": 245,
+   "imgUrl": "https://i.ytimg.com/vi/btPJPFnesV4/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "9BMwcO6_hyA",
+   "title": "Bon Jovi - Always (Official Music Video)",
+   "duration": 366,
+   "imgUrl": "https://i.ytimg.com/vi/9BMwcO6_hyA/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "ZhIsAZO5gl0",
+   "title": "Kiss - I Was Made For Lovin' You",
+   "duration": 239,
+   "imgUrl": "https://i.ytimg.com/vi/ZhIsAZO5gl0/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "kPBzTxZQG5Q",
+   "title": "3 Doors Down - Here Without You (Official Music Video)",
+   "duration": 236,
+   "imgUrl": "https://i.ytimg.com/vi/kPBzTxZQG5Q/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "Rbm6GXllBiw",
+   "title": "Guns N' Roses - Paradise City (Official Music Video)",
+   "duration": 409,
+   "imgUrl": "https://i.ytimg.com/vi/Rbm6GXllBiw/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "zRIbf6JqkNc",
+   "title": "Guns N' Roses - Don't Cry",
+   "duration": 314,
+   "imgUrl": "https://i.ytimg.com/vi/zRIbf6JqkNc/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "ErvgV4P6Fzc",
+   "title": "Guns N' Roses - Patience",
+   "duration": 357,
+   "imgUrl": "https://i.ytimg.com/vi/ErvgV4P6Fzc/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "iAP9AF6DCu4",
+   "title": "The Calling - Wherever You Will Go (Official Video)",
+   "duration": 207,
+   "imgUrl": "https://i.ytimg.com/vi/iAP9AF6DCu4/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "vabnZ9-ex7o",
+   "title": "Nirvana - Come As You Are (Official Music Video)",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/vabnZ9-ex7o/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "xPU8OAjjS4k",
+   "title": "3 Doors Down - Kryptonite (Official Video)",
+   "duration": 235,
+   "imgUrl": "https://i.ytimg.com/vi/xPU8OAjjS4k/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "YR5ApYxkU-U",
+   "title": "Pink Floyd - Another Brick In The Wall (HQ)",
+   "duration": 361,
+   "imgUrl": "https://i.ytimg.com/vi/YR5ApYxkU-U/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "VcjzHMhBtf0",
+   "title": "Journey - Don't Stop Believin' (Escape Tour 1981: Live In Houston)",
+   "duration": 252,
+   "imgUrl": "https://i.ytimg.com/vi/VcjzHMhBtf0/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "kd9TlGDZGkI",
+   "title": "Dire Straits - Walk Of Life (Official Music Video)",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/kd9TlGDZGkI/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "I_2D8Eo15wE",
+   "title": "Ram Jam - Black Betty (Official Video)",
+   "duration": 145,
+   "imgUrl": "https://i.ytimg.com/vi/I_2D8Eo15wE/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "Sb5aq5HcS1A",
+   "title": "Red Hot Chili Peppers - Dani California [Official Music Video]",
+   "duration": 288,
+   "imgUrl": "https://i.ytimg.com/vi/Sb5aq5HcS1A/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "Qq4j1LtCdww",
+   "title": "Alice Cooper - Poison",
+   "duration": 269,
+   "imgUrl": "https://i.ytimg.com/vi/Qq4j1LtCdww/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "0DQup4hd1_o",
+   "title": "Kid Rock - Only God Knows Why [Official Music Video]",
+   "duration": 328,
+   "imgUrl": "https://i.ytimg.com/vi/0DQup4hd1_o/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "xvaEJzoaYZk",
+   "title": "Steve Earle - Copperhead Road (Official Music Video)",
+   "duration": 270,
+   "imgUrl": "https://i.ytimg.com/vi/xvaEJzoaYZk/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "n6P0SitRwy8",
+   "title": "Nirvana - Heart-Shaped Box",
+   "duration": 283,
+   "imgUrl": "https://i.ytimg.com/vi/n6P0SitRwy8/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "h_L4Rixya64",
+   "title": "Foo Fighters - Best Of You (Official HD Video)",
+   "duration": 256,
+   "imgUrl": "https://i.ytimg.com/vi/h_L4Rixya64/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "EqQuihD0hoI",
+   "title": "Rob Zombie - Dragula",
+   "duration": 228,
+   "imgUrl": "https://i.ytimg.com/vi/EqQuihD0hoI/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "HQmmM_qwG4k",
+   "title": "Led Zeppelin - Whole Lotta Love (Official Music Video)",
+   "duration": 289,
+   "imgUrl": "https://i.ytimg.com/vi/HQmmM_qwG4k/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "NRtvqT_wMeY",
+   "title": "Soul Asylum - Runaway Train (Official HD Video)",
+   "duration": 264,
+   "imgUrl": "https://i.ytimg.com/vi/NRtvqT_wMeY/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "i28UEoLXVFQ",
+   "title": "Cinderella - Don't Know What You Got (Till It's Gone)",
+   "duration": 349,
+   "imgUrl": "https://i.ytimg.com/vi/i28UEoLXVFQ/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "3T1c7GkzRQQ",
+   "title": "The Police - Roxanne (Official Music Video)",
+   "duration": 190,
+   "imgUrl": "https://i.ytimg.com/vi/3T1c7GkzRQQ/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "APWhx97QvxE",
+   "title": "Eric Clapton - I Shot The Sheriff [Crossroads 2010] (Official Live Video)",
+   "duration": 509,
+   "imgUrl": "https://i.ytimg.com/vi/APWhx97QvxE/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "CBTOGVb_cQg",
+   "title": "Aerosmith - Angel (Official Music Video)",
+   "duration": 301,
+   "imgUrl": "https://i.ytimg.com/vi/CBTOGVb_cQg/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "i8dh9gDzmz8",
+   "title": "Green Day - When I Come Around [Official Music Video] (4K Upgrade)",
+   "duration": 180,
+   "imgUrl": "https://i.ytimg.com/vi/i8dh9gDzmz8/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "P5ZJui3aPoQ",
+   "title": "Kansas - Carry on Wayward Son (Official Video)",
+   "duration": 324,
+   "imgUrl": "https://i.ytimg.com/vi/P5ZJui3aPoQ/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "PeMvMNpvB5M",
+   "title": "Heart - \"Barracuda\" (1977)",
+   "duration": 265,
+   "imgUrl": "https://i.ytimg.com/vi/PeMvMNpvB5M/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "eM8Ss28zjcE",
+   "title": "Queen - I Want To Break Free (High Quality)",
+   "duration": 270,
+   "imgUrl": "https://i.ytimg.com/vi/eM8Ss28zjcE/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "6SFNW5F8K9Y",
+   "title": "Rock & Roll Hall of Fame - Prince, Tom Petty, Steve Winwood, & More \"While My Guitar Gently Weeps\" | Rock Hall 2004 Induction",
+   "duration": 376,
+   "imgUrl": "https://i.ytimg.com/vi/6SFNW5F8K9Y/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "zakKvbIQ28o",
+   "title": "AC/DC - You Shook Me All Night Long (Live At River Plate, December 2009)",
+   "duration": 265,
+   "imgUrl": "https://i.ytimg.com/vi/zakKvbIQ28o/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "xsJ4O-nSveg",
+   "title": "Live - Lightning Crashes",
+   "duration": 324,
+   "imgUrl": "https://i.ytimg.com/vi/xsJ4O-nSveg/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "l2q_-xN2N54",
+   "title": "Tesla - Love Song",
+   "duration": 245,
+   "imgUrl": "https://i.ytimg.com/vi/l2q_-xN2N54/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "J16lInLZRms",
+   "title": "Creed - Higher (Official HD Music Video)",
+   "duration": 283,
+   "imgUrl": "https://i.ytimg.com/vi/J16lInLZRms/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "MCOrtJMQmVs",
+   "title": "Cinderella - Nobody's Fool (Stereo Version)",
+   "duration": 263,
+   "imgUrl": "https://i.ytimg.com/vi/MCOrtJMQmVs/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "NOG3eus4ZSo",
+   "title": "The Smashing Pumpkins - Tonight, Tonight (Official Music Video)",
+   "duration": 259,
+   "imgUrl": "https://i.ytimg.com/vi/NOG3eus4ZSo/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "d_RKO5ozLVo",
+   "title": "Kiss - Forever",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/d_RKO5ozLVo/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "Eh44QPT1mPE",
+   "title": "Neil Young - Heart Of Gold",
+   "duration": 311,
+   "imgUrl": "https://i.ytimg.com/vi/Eh44QPT1mPE/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "Ahf2B_eZUc4",
+   "title": "Bon Jovi - Born To Be My Baby",
+   "duration": 311,
+   "imgUrl": "https://i.ytimg.com/vi/Ahf2B_eZUc4/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "Ghd2bkIadG4",
+   "title": "Skid Row - 18 And Life (Official Music Video)",
+   "duration": 234,
+   "imgUrl": "https://i.ytimg.com/vi/Ghd2bkIadG4/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "gEPmA3USJdI",
+   "title": "AC/DC - Highway to Hell (Live At River Plate, December 2009)",
+   "duration": 285,
+   "imgUrl": "https://i.ytimg.com/vi/gEPmA3USJdI/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "CD-E-LDc384",
+   "title": "Metallica - Metallica: Enter Sandman (Official Music Video)",
+   "duration": 331,
+   "imgUrl": "https://i.ytimg.com/vi/CD-E-LDc384/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "metal",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "5IpYOF4Hi6Q",
+   "title": "pink floyd - another brick in the wall",
+   "duration": 230,
+   "imgUrl": "https://i.ytimg.com/vi/5IpYOF4Hi6Q/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "hTWKbfoikeg",
+   "title": "Nirvana - Smells Like Teen Spirit (Official Music Video)",
+   "duration": 279,
+   "imgUrl": "https://i.ytimg.com/vi/hTWKbfoikeg/mqdefault.jpg",
+   "genres": [
+    "rock",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "1w7OgIMMRc4",
+   "title": "Guns N' Roses - Sweet Child O' Mine (Official Music Video)",
+   "duration": 303,
+   "imgUrl": "https://i.ytimg.com/vi/1w7OgIMMRc4/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "KrZHPOeOxQQ",
+   "title": "Bon Jovi - You Give Love A Bad Name",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/KrZHPOeOxQQ/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "L397TWLwrUU",
+   "title": "Judas Priest - Breaking The Law (Official Music Video)",
+   "duration": 158,
+   "imgUrl": "https://i.ytimg.com/vi/L397TWLwrUU/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "SwYN7mTi6HM",
+   "title": "Van Halen - Jump (Official Music Video) [HD]",
+   "duration": 243,
+   "imgUrl": "https://i.ytimg.com/vi/SwYN7mTi6HM/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "u1V8YRJnr4Q",
+   "title": "Creedence Clearwater Revival - Have You Ever Seen The Rain (Official)",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/u1V8YRJnr4Q/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "GLvohMXgcBo",
+   "title": "Red Hot Chili Peppers - Under The Bridge [Official Music Video]",
+   "duration": 268,
+   "imgUrl": "https://i.ytimg.com/vi/GLvohMXgcBo/mqdefault.jpg",
+   "genres": [
+    "rock"
+   ]
+  },
+  {
+   "youtubeId": "YNwmYliuUfE",
+   "title": "Moneybagg Yo - I See Why (Official Video)",
+   "duration": 185,
+   "imgUrl": "https://i.ytimg.com/vi/YNwmYliuUfE/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "57C13H0BnnU",
+   "title": "EsDeeKid ft. Timothée Chalamet - 4 Raws Remix (Official Music Video)",
+   "duration": 99,
+   "imgUrl": "https://i.ytimg.com/vi/57C13H0BnnU/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "JffHTWti1es",
+   "title": "Drake - National Treasures",
+   "duration": 209,
+   "imgUrl": "https://i.ytimg.com/vi/JffHTWti1es/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "Y92toVGxfqs",
+   "title": "Don Toliver - Body [Official Visualizer]",
+   "duration": 156,
+   "imgUrl": "https://i.ytimg.com/vi/Y92toVGxfqs/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "JmeUtPih4U8",
+   "title": "CENTRAL CEE - BOOGA (MUSIC VIDEO)",
+   "duration": 111,
+   "imgUrl": "https://i.ytimg.com/vi/JmeUtPih4U8/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "NblHP2nEJCo",
+   "title": "Quavo, Yeat & BNYX® - NEW TRIP (Real Lyfe Shit)",
+   "duration": 208,
+   "imgUrl": "https://i.ytimg.com/vi/NblHP2nEJCo/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "ijkSMCZCbho",
+   "title": "BigXthaPlug - From The Bottom (Official Music Video)",
+   "duration": 138,
+   "imgUrl": "https://i.ytimg.com/vi/ijkSMCZCbho/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "uMY9hm0Z_s4",
+   "title": "Lil Baby & G-Herbo - All On Me",
+   "duration": 229,
+   "imgUrl": "https://i.ytimg.com/vi/uMY9hm0Z_s4/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "-v57N7NeVlU",
+   "title": "A$AP Rocky - STOP SNITCHING (Visualizer) ft. BossMan Dlow, Sauce Walka",
+   "duration": 179,
+   "imgUrl": "https://i.ytimg.com/vi/-v57N7NeVlU/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "Av4AsFPeQ9E",
+   "title": "Lil Baby, Playboi Carti, & Skooly - Let's Do It (Official Music Video)",
+   "duration": 204,
+   "imgUrl": "https://i.ytimg.com/vi/Av4AsFPeQ9E/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "kc-5b916ktk",
+   "title": "BigXthaPlug, Ro$ama, Yung Hood, Murdagang PB - 6WA (Official Music Video)",
+   "duration": 129,
+   "imgUrl": "https://i.ytimg.com/vi/kc-5b916ktk/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "LI3Lf-XlWZg",
+   "title": "Chase B - Satellite (feat. Don Toliver, & SoFaygo) [Official Visualizer]",
+   "duration": 182,
+   "imgUrl": "https://i.ytimg.com/vi/LI3Lf-XlWZg/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "QW29Ly55Kvs",
+   "title": "Drake - Plot Twist",
+   "duration": 196,
+   "imgUrl": "https://i.ytimg.com/vi/QW29Ly55Kvs/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "hmdzniMJOZs",
+   "title": "EsDeeKid & Rico Ace - Phantom",
+   "duration": 111,
+   "imgUrl": "https://i.ytimg.com/vi/hmdzniMJOZs/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "F9z-TqmZ6yc",
+   "title": "Sosseé - Jack In The Box",
+   "duration": 213,
+   "imgUrl": "https://i.ytimg.com/vi/F9z-TqmZ6yc/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "yxKA0NnNJeo",
+   "title": "A$AP Rocky - STAY HERE 4 LIFE (Visualizer) ft. Brent Faiyaz",
+   "duration": 347,
+   "imgUrl": "https://i.ytimg.com/vi/yxKA0NnNJeo/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "SD4yRDY9mek",
+   "title": "Drake - Janice STFU",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/SD4yRDY9mek/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "NGz1tygZF50",
+   "title": "Philthy Rich x HoodTrophy Bino - Bout That (Official Music Video)",
+   "duration": 145,
+   "imgUrl": "https://i.ytimg.com/vi/NGz1tygZF50/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "syc4SzrubKY",
+   "title": "DaBaby - POP DAT THANG",
+   "duration": 139,
+   "imgUrl": "https://i.ytimg.com/vi/syc4SzrubKY/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "7XjAnpxHoF8",
+   "title": "HoodTrophyBino x BabyMoney - Fell 4 IT",
+   "duration": 105,
+   "imgUrl": "https://i.ytimg.com/vi/7XjAnpxHoF8/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "JtxtZgJkhKk",
+   "title": "H3adband - BOO (Lyrics)",
+   "duration": 146,
+   "imgUrl": "https://i.ytimg.com/vi/JtxtZgJkhKk/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "s_TUESTU7_4",
+   "title": "Lil Uzi Vert - What You Saying - [Official Music Video]",
+   "duration": 183,
+   "imgUrl": "https://i.ytimg.com/vi/s_TUESTU7_4/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "0fEnd1J85ts",
+   "title": "Trae Tha Truth, Mozzy - Champion (Official Video) ft. Kalan.FrFr",
+   "duration": 235,
+   "imgUrl": "https://i.ytimg.com/vi/0fEnd1J85ts/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "YhUqxWR4mnE",
+   "title": "Drake - Whisper My Name",
+   "duration": 310,
+   "imgUrl": "https://i.ytimg.com/vi/YhUqxWR4mnE/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "ZAMbFuW6HTg",
+   "title": "TERROR REID - RULE THA WORLD Feat Lil Darkie (Official Music Video)",
+   "duration": 178,
+   "imgUrl": "https://i.ytimg.com/vi/ZAMbFuW6HTg/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "MPuK06zUIhc",
+   "title": "Pooh Shiesty - FDO [Official Music Video]",
+   "duration": 372,
+   "imgUrl": "https://i.ytimg.com/vi/MPuK06zUIhc/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "Y4ZvoSB5sH8",
+   "title": "Masego, Buju Banton - Hello",
+   "duration": 177,
+   "imgUrl": "https://i.ytimg.com/vi/Y4ZvoSB5sH8/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "m13K6XabD7M",
+   "title": "Lil Noonie - Not Me (Official Music Video)",
+   "duration": 142,
+   "imgUrl": "https://i.ytimg.com/vi/m13K6XabD7M/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "HBMy-y2wb4I",
+   "title": "YE - FATHER (feat. TRAVIS SCOTT)",
+   "duration": 172,
+   "imgUrl": "https://i.ytimg.com/vi/HBMy-y2wb4I/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "ojE7LOVRLrs",
+   "title": "Don Toliver - Tuition [Official Visualizer]",
+   "duration": 170,
+   "imgUrl": "https://i.ytimg.com/vi/ojE7LOVRLrs/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "KR_169gEcW4",
+   "title": "PLAYBOY IAN -  “Ready” (official music video) NW Out Now!",
+   "duration": 157,
+   "imgUrl": "https://i.ytimg.com/vi/KR_169gEcW4/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "M2HctpHfaQU",
+   "title": "Ty Dolla $ign - DON'T KILL THE PARTY (feat. Quavo & Juicy J) [Official Music Video]",
+   "duration": 135,
+   "imgUrl": "https://i.ytimg.com/vi/M2HctpHfaQU/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "u9rdzKwhxhI",
+   "title": "French Montana x Max B - Ever Since U Left Me (Official Video)",
+   "duration": 183,
+   "imgUrl": "https://i.ytimg.com/vi/u9rdzKwhxhI/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "StwmlDe6vE4",
+   "title": "EsDeeKid - Century",
+   "duration": 111,
+   "imgUrl": "https://i.ytimg.com/vi/StwmlDe6vE4/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "yAMNKQBd_f0",
+   "title": "Bill Mike Productions - 146Big Bank “Run The Trap” Shot By @BillMikeProductions",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/yAMNKQBd_f0/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "g1-46Nu3HxQ",
+   "title": "A$AP Rocky - HELICOPTER (Official Video)",
+   "duration": 188,
+   "imgUrl": "https://i.ytimg.com/vi/g1-46Nu3HxQ/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "T6eK-2OQtew",
+   "title": "Kendrick Lamar - Not Like Us",
+   "duration": 274,
+   "imgUrl": "https://i.ytimg.com/vi/T6eK-2OQtew/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "_yMR1ucS4aM",
+   "title": "Moneybagg Yo & G Herbo - Feet On Land (Official Music Video)",
+   "duration": 153,
+   "imgUrl": "https://i.ytimg.com/vi/_yMR1ucS4aM/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "dx2X6ImsLS4",
+   "title": "Lil Baby - Mrs. Trendsetter (Audio)",
+   "duration": 149,
+   "imgUrl": "https://i.ytimg.com/vi/dx2X6ImsLS4/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "yKr563bkO0E",
+   "title": "Rod Wave - Feed The Streets (Official Music Video)",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/yKr563bkO0E/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "tN9ZQEZb2zw",
+   "title": "TRACY MARGIELA - ARP (OFFICIAL MUSIC VIDEO)",
+   "duration": 142,
+   "imgUrl": "https://i.ytimg.com/vi/tN9ZQEZb2zw/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "Ko74cIOF4YY",
+   "title": "YoungBoy Never Broke Again - Bruce Wayne [Official Audio]",
+   "duration": 177,
+   "imgUrl": "https://i.ytimg.com/vi/Ko74cIOF4YY/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "dteNMCNSczE",
+   "title": "A$AP Rocky - STOLE YA FLOW (Visualizer)",
+   "duration": 200,
+   "imgUrl": "https://i.ytimg.com/vi/dteNMCNSczE/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "begbi44ZLqw",
+   "title": "BigXthaPlug - Change Me (Official Music Video)",
+   "duration": 151,
+   "imgUrl": "https://i.ytimg.com/vi/begbi44ZLqw/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "7kyHvPNbugk",
+   "title": "BigXthaPlug - All The Way feat. Bailey Zimmerman (Official Music Video)",
+   "duration": 174,
+   "imgUrl": "https://i.ytimg.com/vi/7kyHvPNbugk/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "hOHKltAiKXQ",
+   "title": "Hanumankind, Kalmi - Hanumankind – Big Dawgs | Prod. Kalmi (Official Music Video) | Def Jam India",
+   "duration": 235,
+   "imgUrl": "https://i.ytimg.com/vi/hOHKltAiKXQ/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "ycMudDNDKpA",
+   "title": "Polo G - Darkside (Official Video)",
+   "duration": 179,
+   "imgUrl": "https://i.ytimg.com/vi/ycMudDNDKpA/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "ZkXG3ZrXlbc",
+   "title": "DRAKE - FAMILY MATTERS",
+   "duration": 458,
+   "imgUrl": "https://i.ytimg.com/vi/ZkXG3ZrXlbc/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "Otsixg2WpHo",
+   "title": "Ice Spice & Lil Yachty - Out My Face (Official Music Video)",
+   "duration": 214,
+   "imgUrl": "https://i.ytimg.com/vi/Otsixg2WpHo/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "-KjOMY_zxrA",
+   "title": "BigXthaPlug - Cold feat. Post Malone (Official Music Video)",
+   "duration": 189,
+   "imgUrl": "https://i.ytimg.com/vi/-KjOMY_zxrA/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "DtrIWQ8J9jw",
+   "title": "50 Cent - In Da Club",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/DtrIWQ8J9jw/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "tqxRidAWER8",
+   "title": "Eminem - Without Me",
+   "duration": 291,
+   "imgUrl": "https://i.ytimg.com/vi/tqxRidAWER8/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "5HZ7QBnMX34",
+   "title": "Akon - Smack That",
+   "duration": 213,
+   "imgUrl": "https://i.ytimg.com/vi/5HZ7QBnMX34/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "9kznlAwE-8o",
+   "title": "Eminem - Mockingbird",
+   "duration": 251,
+   "imgUrl": "https://i.ytimg.com/vi/9kznlAwE-8o/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "byFdFFgTnCc",
+   "title": "Mary J. Blige - Family Affair",
+   "duration": 266,
+   "imgUrl": "https://i.ytimg.com/vi/byFdFFgTnCc/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "UeWot3ZGNHs",
+   "title": "Nelly - Dilemma",
+   "duration": 290,
+   "imgUrl": "https://i.ytimg.com/vi/UeWot3ZGNHs/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "r5MR7_INQwg",
+   "title": "Eminem - The Real Slim Shady",
+   "duration": 285,
+   "imgUrl": "https://i.ytimg.com/vi/r5MR7_INQwg/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "oadfmOPGjOY",
+   "title": "Akon - Don't Matter",
+   "duration": 294,
+   "imgUrl": "https://i.ytimg.com/vi/oadfmOPGjOY/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "K_8yRH2KPVo",
+   "title": "Eminem - Superman",
+   "duration": 351,
+   "imgUrl": "https://i.ytimg.com/vi/K_8yRH2KPVo/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "ldjajgAHAu4",
+   "title": "Snoop Dogg - Drop It Like It's Hot",
+   "duration": 267,
+   "imgUrl": "https://i.ytimg.com/vi/ldjajgAHAu4/mqdefault.jpg",
+   "genres": [
+    "hip-hop"
+   ]
+  },
+  {
+   "youtubeId": "mNrzmpA8JU4",
+   "title": "Creeds - Push Up (Lyrics) | Tiktok",
+   "duration": 139,
+   "imgUrl": "https://i.ytimg.com/vi/mNrzmpA8JU4/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "5GYeWpjq54Y",
+   "title": "Billy Gillies - DNA [Loving You Is in My DNA) [feat. Hannah Boleyn] [Official Lyric Video]",
+   "duration": 170,
+   "imgUrl": "https://i.ytimg.com/vi/5GYeWpjq54Y/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "oIUveqb6kSA",
+   "title": "Indila x BENNETT - Dernière Danse (Techno Mix) [Official Lyric Video]",
+   "duration": 196,
+   "imgUrl": "https://i.ytimg.com/vi/oIUveqb6kSA/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "LCY0SUhS6ec",
+   "title": "Tiësto, Dimitri Vegas & Like Mike, Gabry Ponte - Mockingbird (Official Lyric Video)",
+   "duration": 155,
+   "imgUrl": "https://i.ytimg.com/vi/LCY0SUhS6ec/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "BVYpT8LsjtA",
+   "title": "BENNETT - Mamma Mia (feat. Mentissa) - Techno Mix (Official Lyric Video)",
+   "duration": 201,
+   "imgUrl": "https://i.ytimg.com/vi/BVYpT8LsjtA/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "00WOxO_jsH8",
+   "title": "Scooter x Harris & Ford - Techno Is Back (Official Video 4K)",
+   "duration": 200,
+   "imgUrl": "https://i.ytimg.com/vi/00WOxO_jsH8/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "B1kGH8XGpN4",
+   "title": "cassö, RAYE, D-Block Europe - Prada (Lyrics)",
+   "duration": 134,
+   "imgUrl": "https://i.ytimg.com/vi/B1kGH8XGpN4/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "i51wYk75Rn0",
+   "title": "Metito - All Night (Visualizer)",
+   "duration": 197,
+   "imgUrl": "https://i.ytimg.com/vi/i51wYk75Rn0/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "4RETMHLh9wc",
+   "title": "Hannah Laing feat. RoRo - Good Love | Official Visualiser",
+   "duration": 170,
+   "imgUrl": "https://i.ytimg.com/vi/4RETMHLh9wc/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "f4gODZFkTJg",
+   "title": "BENNETT - Vois sur ton chemin (Techno Mix) [Official Audio]",
+   "duration": 179,
+   "imgUrl": "https://i.ytimg.com/vi/f4gODZFkTJg/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "_eudL0xra3A",
+   "title": "Alok - Alok x Mondello x CERES x Tribbs – LET’S GET FKD UP (Official Visualizer)",
+   "duration": 121,
+   "imgUrl": "https://i.ytimg.com/vi/_eudL0xra3A/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "fQWNeIiFf_s",
+   "title": "Dimitri Vegas & Like Mike & Tiësto & Dido & W&W - Thank You (Not So Bad) (Official video)",
+   "duration": 140,
+   "imgUrl": "https://i.ytimg.com/vi/fQWNeIiFf_s/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "vuH-Cf-_BTU",
+   "title": "Metito - Drive (Visualizer)",
+   "duration": 91,
+   "imgUrl": "https://i.ytimg.com/vi/vuH-Cf-_BTU/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "lZ6Oc_6fPFs",
+   "title": "NO EMOTION - Halo (Techno Version)",
+   "duration": 233,
+   "imgUrl": "https://i.ytimg.com/vi/lZ6Oc_6fPFs/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "ghK8FuP4mB4",
+   "title": "Sean Paul - She Doesn't Mind (Jesse Bloch Remix)",
+   "duration": 188,
+   "imgUrl": "https://i.ytimg.com/vi/ghK8FuP4mB4/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "Z1Bj-gWAw6Y",
+   "title": "Marnik x Naeleck - Boyz in Paris (with VINAI) (Official Video)",
+   "duration": 152,
+   "imgUrl": "https://i.ytimg.com/vi/Z1Bj-gWAw6Y/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "Hy-3e1pFnB4",
+   "title": "Usher - Yeah! ft. Lil Jon, Ludacris (NOISETIME Edit)",
+   "duration": 145,
+   "imgUrl": "https://i.ytimg.com/vi/Hy-3e1pFnB4/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "extNwmcQMtg",
+   "title": "Sonny Wern, Lyente, Quinten Circle, ZANA - Dance For Me (1, 2, 3) - Stutter Techno",
+   "duration": 148,
+   "imgUrl": "https://i.ytimg.com/vi/extNwmcQMtg/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "99ZcTdzLGzY",
+   "title": "Timbaland - Give It To Me (Zusebi Remix) [TikTok] ft. Nelly Furtado, Justin Timberlake",
+   "duration": 148,
+   "imgUrl": "https://i.ytimg.com/vi/99ZcTdzLGzY/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "qguEGR5BK2k",
+   "title": "Empire Of The Sun, southstar - We Are The People (southstar Remix) Official Visualizer",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/qguEGR5BK2k/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "x4ywI82AuY8",
+   "title": "Metito - Signal (Visualizer)",
+   "duration": 177,
+   "imgUrl": "https://i.ytimg.com/vi/x4ywI82AuY8/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "WNtvDiGKipE",
+   "title": "Naeleck & BEAUZ - Creepy Techno",
+   "duration": 150,
+   "imgUrl": "https://i.ytimg.com/vi/WNtvDiGKipE/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "u31thuMehjM",
+   "title": "FISHER - Losing It (Official Audio)",
+   "duration": 249,
+   "imgUrl": "https://i.ytimg.com/vi/u31thuMehjM/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "-vCXy-dzazw",
+   "title": "Metito - Light (Visualizer)",
+   "duration": 199,
+   "imgUrl": "https://i.ytimg.com/vi/-vCXy-dzazw/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "EPCu7vvS2uY",
+   "title": "Sara Landry - GIRLBOSS",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/EPCu7vvS2uY/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "ZFB5RuEBSrg",
+   "title": "Artemas -  i like the way you kiss me (Hard Techno Edit)",
+   "duration": 188,
+   "imgUrl": "https://i.ytimg.com/vi/ZFB5RuEBSrg/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "zKyQXt2Db_g",
+   "title": "LIZOT x KYANU - This Is The Life (Lyric Video)",
+   "duration": 132,
+   "imgUrl": "https://i.ytimg.com/vi/zKyQXt2Db_g/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "KAX7gNrw4nA",
+   "title": "Maddix feat. Fēlēs - My Gasoline [Techno]",
+   "duration": 240,
+   "imgUrl": "https://i.ytimg.com/vi/KAX7gNrw4nA/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "boMUP-HiaAk",
+   "title": "CH4YN - How I Fell In Love (Official Music Video)",
+   "duration": 118,
+   "imgUrl": "https://i.ytimg.com/vi/boMUP-HiaAk/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "uiUVIWYYQUg",
+   "title": "Timmy Trumpet x POLTERGST - Like A G6 (with Naeleck) [Live Video]",
+   "duration": 148,
+   "imgUrl": "https://i.ytimg.com/vi/uiUVIWYYQUg/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "WON_YIbeLis",
+   "title": "Lily Allen - Not Fair (Niklas Dee & Old Jim Remix)",
+   "duration": 162,
+   "imgUrl": "https://i.ytimg.com/vi/WON_YIbeLis/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "wTR-ScwmOXI",
+   "title": "Skrillex & Boys Noize - Fine Day Anthem (Official Audio)",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/wTR-ScwmOXI/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "iGTjoohR_Ew",
+   "title": "Calvin Harris - Outside (Techno/Rave Remix - Niklas Dee x Luca-Dante Spadafora)  ft. Ellie Goulding",
+   "duration": 153,
+   "imgUrl": "https://i.ytimg.com/vi/iGTjoohR_Ew/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "ah4VJDHQEFI",
+   "title": "Elley Duhe - Money On The Dash (Sped Up)",
+   "duration": 117,
+   "imgUrl": "https://i.ytimg.com/vi/ah4VJDHQEFI/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "HvvECHLHKrM",
+   "title": "BUNT., Nate Traveller - Clouds (Official Video)",
+   "duration": 171,
+   "imgUrl": "https://i.ytimg.com/vi/HvvECHLHKrM/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "0YZcmTsuVik",
+   "title": "DJ HEARTSTRING x Ciara - 1,2 Step (DJ HEARTSTRING Remix)",
+   "duration": 186,
+   "imgUrl": "https://i.ytimg.com/vi/0YZcmTsuVik/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "KQ4JXvI_gWI",
+   "title": "Amelie Lens - Young Forever",
+   "duration": 203,
+   "imgUrl": "https://i.ytimg.com/vi/KQ4JXvI_gWI/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "lOtl4W_ZCu4",
+   "title": "Mau P - Drugs From Amsterdam",
+   "duration": 324,
+   "imgUrl": "https://i.ytimg.com/vi/lOtl4W_ZCu4/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "32gQagpo6ec",
+   "title": "Blasterjaxx x Naeleck x 3rd Wall - Crush Me Down (You Spin Me Around) [Official Music Video]",
+   "duration": 122,
+   "imgUrl": "https://i.ytimg.com/vi/32gQagpo6ec/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "JKOgVyo6C7Y",
+   "title": "Technogasm - Somebody That I Used To Know (Techno Remix)",
+   "duration": 346,
+   "imgUrl": "https://i.ytimg.com/vi/JKOgVyo6C7Y/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "gG__KORzpdo",
+   "title": "TEABOY - All The Things She Said (Teaboy Flip - Official Audio)",
+   "duration": 166,
+   "imgUrl": "https://i.ytimg.com/vi/gG__KORzpdo/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "ei2-M-Nmpog",
+   "title": "JJ - Still (I Got Summer On My Mind) (FORTELLA Remix) (Lyric Video)",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/ei2-M-Nmpog/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "vdzHlbFItlw",
+   "title": "Gabry Ponte, LUM!X, Prezioso - Thunder",
+   "duration": 161,
+   "imgUrl": "https://i.ytimg.com/vi/vdzHlbFItlw/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "IHfmFfBhf5s",
+   "title": "Metito - On my mind (Lyrics)",
+   "duration": 183,
+   "imgUrl": "https://i.ytimg.com/vi/IHfmFfBhf5s/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "9C4P3kuV7D0",
+   "title": "Luude x Mattafix - Big City Life",
+   "duration": 149,
+   "imgUrl": "https://i.ytimg.com/vi/9C4P3kuV7D0/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "B4p58LfxwMA",
+   "title": "Lithe - Fall Back (MAD LUCA Techno Remix)",
+   "duration": 311,
+   "imgUrl": "https://i.ytimg.com/vi/B4p58LfxwMA/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "fN2wPzoxo_g",
+   "title": "A$AP Rocky - Praise The Lord (Da Shine) feat. Skepta [Durdenhauer Edit] | TECHNO REMIX TIKTOK SONG",
+   "duration": 164,
+   "imgUrl": "https://i.ytimg.com/vi/fN2wPzoxo_g/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "eY32JQV37vM",
+   "title": "Mike Candys & Jack Holiday - Tell Me Why (Official Video)",
+   "duration": 139,
+   "imgUrl": "https://i.ytimg.com/vi/eY32JQV37vM/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "zQX2q6WCrbE",
+   "title": "Crystal Waters - 100% Pure Love",
+   "duration": 189,
+   "imgUrl": "https://i.ytimg.com/vi/zQX2q6WCrbE/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "Yt-KMPvgKPo",
+   "title": "No Mercy - Where Do You Go",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/Yt-KMPvgKPo/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "60fqp2rLUR4",
+   "title": "kws - please don't go",
+   "duration": 215,
+   "imgUrl": "https://i.ytimg.com/vi/60fqp2rLUR4/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "EzUX2jbBJAc",
+   "title": "La Bouche - Sweet Dreams",
+   "duration": 208,
+   "imgUrl": "https://i.ytimg.com/vi/EzUX2jbBJAc/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "ydd9Dn3bJlI",
+   "title": "La Bouche - Be My Lover (Official Video)",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/ydd9Dn3bJlI/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "xk8mm1Qmt-Y",
+   "title": "CeCe Peniston - Finally (Official Music Video)",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/xk8mm1Qmt-Y/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "_KztNIg4cvE",
+   "title": "Crystal Waters - Gypsy Woman (She's Homeless) (Official Music Video)",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/_KztNIg4cvE/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "y6120QOlsfU",
+   "title": "Darude - Sandstorm",
+   "duration": 233,
+   "imgUrl": "https://i.ytimg.com/vi/y6120QOlsfU/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "svJvT6ruolA",
+   "title": "The Prodigy - No Good (Start The Dance) (Official Video)",
+   "duration": 238,
+   "imgUrl": "https://i.ytimg.com/vi/svJvT6ruolA/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "v4kKL-1F2yI",
+   "title": "Dirty Vegas -  \"Days Go By\" (Original version)",
+   "duration": 429,
+   "imgUrl": "https://i.ytimg.com/vi/v4kKL-1F2yI/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "4cNUNZVWF3M",
+   "title": "Pulsedriver - Cambodia",
+   "duration": 228,
+   "imgUrl": "https://i.ytimg.com/vi/4cNUNZVWF3M/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "LaTGrV58wec",
+   "title": "CCMusicFactory - Gonna Make You Sweat (Everybody Dance Now) (Official HD Video)",
+   "duration": 247,
+   "imgUrl": "https://i.ytimg.com/vi/LaTGrV58wec/mqdefault.jpg",
+   "genres": [
+    "dance"
+   ]
+  },
+  {
+   "youtubeId": "-k2IbLbiDdQ",
+   "title": "Ashanti - Foolish",
+   "duration": 228,
+   "imgUrl": "https://i.ytimg.com/vi/-k2IbLbiDdQ/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "mbKeWdC50ls",
+   "title": "USHER - U Remind Me",
+   "duration": 267,
+   "imgUrl": "https://i.ytimg.com/vi/mbKeWdC50ls/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "SzF6IhXIjxk",
+   "title": "Mario - Let Me Love You",
+   "duration": 250,
+   "imgUrl": "https://i.ytimg.com/vi/SzF6IhXIjxk/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "cpdH6kEHqfQ",
+   "title": "Eve - Tambourine (Explicit Version)",
+   "duration": 193,
+   "imgUrl": "https://i.ytimg.com/vi/cpdH6kEHqfQ/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "nkwWiYDeMvE",
+   "title": "Ja Rule - Always On Time",
+   "duration": 245,
+   "imgUrl": "https://i.ytimg.com/vi/nkwWiYDeMvE/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "de6tsYGmibI",
+   "title": "Cassie - Me & U",
+   "duration": 195,
+   "imgUrl": "https://i.ytimg.com/vi/de6tsYGmibI/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "RR87ufFX8CY",
+   "title": "Ashanti - Rock Wit U (Awww Baby)",
+   "duration": 210,
+   "imgUrl": "https://i.ytimg.com/vi/RR87ufFX8CY/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "R09S7CNPhFs",
+   "title": "TLC - Waterfalls",
+   "duration": 258,
+   "imgUrl": "https://i.ytimg.com/vi/R09S7CNPhFs/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "NUxrDbJYi5U",
+   "title": "Wayne Wonder - No Letting Go (feat. Dutchess) [Remix]",
+   "duration": 197,
+   "imgUrl": "https://i.ytimg.com/vi/NUxrDbJYi5U/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "5HsztKF4-yg",
+   "title": "Chris Brown - With You",
+   "duration": 253,
+   "imgUrl": "https://i.ytimg.com/vi/5HsztKF4-yg/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "7Ax8M85qEUw",
+   "title": "USHER - Caught Up",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/7Ax8M85qEUw/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "9CEpgUv2po0",
+   "title": "Rihanna - Hate That I Love You",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/9CEpgUv2po0/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "1ZfjB5P7RS0",
+   "title": "Mark Morrison - Return of the Mack",
+   "duration": 214,
+   "imgUrl": "https://i.ytimg.com/vi/1ZfjB5P7RS0/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "T0BH9THi0-0",
+   "title": "Mario Winans - I Don't Wanna Know (feat. Enya & P. Diddy) (2016 Remaster)",
+   "duration": 258,
+   "imgUrl": "https://i.ytimg.com/vi/T0BH9THi0-0/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "I7eUlYgyn9I",
+   "title": "Miguel - Adorn",
+   "duration": 195,
+   "imgUrl": "https://i.ytimg.com/vi/I7eUlYgyn9I/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "merl0t9Zacg",
+   "title": "Next - Wifey (Club Mix/Dirty Version)",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/merl0t9Zacg/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "0U3ynirmsOQ",
+   "title": "Tamia - Into You (feat. Fabolous)",
+   "duration": 295,
+   "imgUrl": "https://i.ytimg.com/vi/0U3ynirmsOQ/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "Tw0_qHNRAEA",
+   "title": "Coolio - Gangsta's Paradise (Remastered)",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/Tw0_qHNRAEA/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "Wk-BITyU2Vw",
+   "title": "Diddy - I Need a Girl (Pt. 1) (feat. Usher & Loon)",
+   "duration": 269,
+   "imgUrl": "https://i.ytimg.com/vi/Wk-BITyU2Vw/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "TMZi25Pq3T8",
+   "title": "N.W.A. - Straight Outta Compton (Official Music Video)",
+   "duration": 261,
+   "imgUrl": "https://i.ytimg.com/vi/TMZi25Pq3T8/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "H9NuWEeODew",
+   "title": "The Notorious B.I.G. - Hypnotize (2014 Remaster)",
+   "duration": 230,
+   "imgUrl": "https://i.ytimg.com/vi/H9NuWEeODew/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "xV1Kt9M5ON8",
+   "title": "Destiny's Child - Bootylicious",
+   "duration": 208,
+   "imgUrl": "https://i.ytimg.com/vi/xV1Kt9M5ON8/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "5tSDhGea27E",
+   "title": "Big Punisher - Still Not a Player (Radio Version)",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/5tSDhGea27E/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "bk8kpHGsXDY",
+   "title": "USHER - Burn",
+   "duration": 232,
+   "imgUrl": "https://i.ytimg.com/vi/bk8kpHGsXDY/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "Ajez9PaCgek",
+   "title": "Destiny's Child - Say My Name",
+   "duration": 272,
+   "imgUrl": "https://i.ytimg.com/vi/Ajez9PaCgek/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "fVD_4sSEZtE",
+   "title": "Ja Rule ft Case - Livin It Up (Official Music Video)",
+   "duration": 232,
+   "imgUrl": "https://i.ytimg.com/vi/fVD_4sSEZtE/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "LIljpItwhVY",
+   "title": "TLC - Creep",
+   "duration": 269,
+   "imgUrl": "https://i.ytimg.com/vi/LIljpItwhVY/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "1Irny35dRJo",
+   "title": "Mariah Carey - Fantasy",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/1Irny35dRJo/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "XTrDVm2UmGQ",
+   "title": "Lumidee - Never Leave You (Uh Oooh, Uh Oooh) (Uh Oooh Remix)",
+   "duration": 213,
+   "imgUrl": "https://i.ytimg.com/vi/XTrDVm2UmGQ/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "3xTFHRqbAN0",
+   "title": "Ol' Dirty Bastard - Got Your Money (feat. Kelis) (2005 Remaster)",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/3xTFHRqbAN0/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "5VPm2yckO3k",
+   "title": "Will Smith - Gettin' Jiggy Wit It",
+   "duration": 228,
+   "imgUrl": "https://i.ytimg.com/vi/5VPm2yckO3k/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "UY-cIYtv5r0",
+   "title": "Ashanti - Happy",
+   "duration": 263,
+   "imgUrl": "https://i.ytimg.com/vi/UY-cIYtv5r0/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "Yg9KJW2Zi3c",
+   "title": "Mariah Carey - We Belong Together",
+   "duration": 202,
+   "imgUrl": "https://i.ytimg.com/vi/Yg9KJW2Zi3c/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "MN6YuFERApc",
+   "title": "Bruce Melodie - When She's Around (Funga Macho)",
+   "duration": 185,
+   "imgUrl": "https://i.ytimg.com/vi/MN6YuFERApc/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "ZZ7HKtGbhUo",
+   "title": "Next - Too Close (Extended Version)",
+   "duration": 377,
+   "imgUrl": "https://i.ytimg.com/vi/ZZ7HKtGbhUo/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "AGk37uF9Vt8",
+   "title": "Chris Brown - Yo (Excuse Me Miss)",
+   "duration": 230,
+   "imgUrl": "https://i.ytimg.com/vi/AGk37uF9Vt8/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "o1XDPDav4Jc",
+   "title": "Ne-Yo - So Sick",
+   "duration": 207,
+   "imgUrl": "https://i.ytimg.com/vi/o1XDPDav4Jc/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "3GpTh-wSyuo",
+   "title": "B2K - Bump, Bump, Bump",
+   "duration": 283,
+   "imgUrl": "https://i.ytimg.com/vi/3GpTh-wSyuo/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "GVTXRkGWqsU",
+   "title": "Cam'Ron - Oh Boy",
+   "duration": 205,
+   "imgUrl": "https://i.ytimg.com/vi/GVTXRkGWqsU/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "xZWR6aHr6CI",
+   "title": "Millyz - BMF",
+   "duration": 214,
+   "imgUrl": "https://i.ytimg.com/vi/xZWR6aHr6CI/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "UWlibNTrg80",
+   "title": "J. Cole - Work Out",
+   "duration": 236,
+   "imgUrl": "https://i.ytimg.com/vi/UWlibNTrg80/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "EDxR5OzuKgE",
+   "title": "USHER - My Boo",
+   "duration": 224,
+   "imgUrl": "https://i.ytimg.com/vi/EDxR5OzuKgE/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "0HlYIx1LDmU",
+   "title": "Terror Squad - Lean Back",
+   "duration": 248,
+   "imgUrl": "https://i.ytimg.com/vi/0HlYIx1LDmU/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "tCMrzOdmtcc",
+   "title": "OutKast - The Way You Move",
+   "duration": 234,
+   "imgUrl": "https://i.ytimg.com/vi/tCMrzOdmtcc/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "4Ds9WSb-ivE",
+   "title": "Sean Paul - Gimme the Light",
+   "duration": 229,
+   "imgUrl": "https://i.ytimg.com/vi/4Ds9WSb-ivE/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "_APQB2-Um-I",
+   "title": "Shaggy - Angel",
+   "duration": 236,
+   "imgUrl": "https://i.ytimg.com/vi/_APQB2-Um-I/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "y8vLMHeO_5s",
+   "title": "Nelly - Hot In Herre",
+   "duration": 229,
+   "imgUrl": "https://i.ytimg.com/vi/y8vLMHeO_5s/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "qSIOp_K5GMw",
+   "title": "Brandy & Monica - The Boy Is Mine (Official Video)",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/qSIOp_K5GMw/mqdefault.jpg",
+   "genres": [
+    "rnb",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "3SoYkCAzMBk",
+   "title": "Tevin Campbell - Can We Talk (Official Video)",
+   "duration": 257,
+   "imgUrl": "https://i.ytimg.com/vi/3SoYkCAzMBk/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "uB1D9wWxd2w",
+   "title": "Mark Morrison - Return of the Mack (Official Music Video)",
+   "duration": 227,
+   "imgUrl": "https://i.ytimg.com/vi/uB1D9wWxd2w/mqdefault.jpg",
+   "genres": [
+    "rnb",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "0hiUuL5uTKc",
+   "title": "Montell Jordan - This Is How We Do It (Official Music Video)",
+   "duration": 234,
+   "imgUrl": "https://i.ytimg.com/vi/0hiUuL5uTKc/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "LlZydtG3xqI",
+   "title": "TLC - Creep (Official HD Video)",
+   "duration": 265,
+   "imgUrl": "https://i.ytimg.com/vi/LlZydtG3xqI/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "80n1cjci7fI",
+   "title": "INTRO - Let Me Be The One (Official Music Video)",
+   "duration": 257,
+   "imgUrl": "https://i.ytimg.com/vi/80n1cjci7fI/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "DCMib3DBz60",
+   "title": "Total [feat. The Notorious B.I.G.] - Can't You See (Official Music Video)",
+   "duration": 289,
+   "imgUrl": "https://i.ytimg.com/vi/DCMib3DBz60/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "Jfoxsfhi-kk",
+   "title": "Tony! Toni! Toné! - Feels Good (Official Music Video)",
+   "duration": 349,
+   "imgUrl": "https://i.ytimg.com/vi/Jfoxsfhi-kk/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "i3nyhrApX8s",
+   "title": "Intro - Funny How Time Flies (Official Music Video)",
+   "duration": 245,
+   "imgUrl": "https://i.ytimg.com/vi/i3nyhrApX8s/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "cVpvlaKfLQc",
+   "title": "All-4-One - I Swear (Official Music Video)",
+   "duration": 264,
+   "imgUrl": "https://i.ytimg.com/vi/cVpvlaKfLQc/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "wZ9HG0nGe-g",
+   "title": "Jade - Don't Walk Away (1992)",
+   "duration": 268,
+   "imgUrl": "https://i.ytimg.com/vi/wZ9HG0nGe-g/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "w1QzBQKYbag",
+   "title": "Faith Evans - Love Like This (Official Music Video)",
+   "duration": 256,
+   "imgUrl": "https://i.ytimg.com/vi/w1QzBQKYbag/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "90c9pEtZquw",
+   "title": "Mary J  blige - Real Love",
+   "duration": 229,
+   "imgUrl": "https://i.ytimg.com/vi/90c9pEtZquw/mqdefault.jpg",
+   "genres": [
+    "rnb"
+   ]
+  },
+  {
+   "youtubeId": "aiRayi2XpfE",
+   "title": "KAROL G, Judeline, rusowsky - BbY WOW (Letra/Lyrics)",
+   "duration": 226,
+   "imgUrl": "https://i.ytimg.com/vi/aiRayi2XpfE/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "05GP-iSomVg",
+   "title": "Bad Bunny - BAILE INoLVIDABLE (Letra)",
+   "duration": 368,
+   "imgUrl": "https://i.ytimg.com/vi/05GP-iSomVg/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "nwIW2DhvbxQ",
+   "title": "KAROL G - SI ANTES TE HUBIERA CONOCIDO (Video Oficial + Letra/Lyrics)",
+   "duration": 183,
+   "imgUrl": "https://i.ytimg.com/vi/nwIW2DhvbxQ/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "YW-s5Z1a69o",
+   "title": "Xavi, Manuel Turizo - En Privado (Letra)",
+   "duration": 199,
+   "imgUrl": "https://i.ytimg.com/vi/YW-s5Z1a69o/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "vQoa7ssW17s",
+   "title": "Beéle, Westcol, Ovy On The Drums - LA PLENA (W Sound 05)",
+   "duration": 151,
+   "imgUrl": "https://i.ytimg.com/vi/vQoa7ssW17s/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "KdLbpe0LD-U",
+   "title": "FloyyMenor - GATA ONLY ft. Cris MJ",
+   "duration": 222,
+   "imgUrl": "https://i.ytimg.com/vi/KdLbpe0LD-U/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "U6b2Yu3x-5A",
+   "title": "Ryan Castro, Kapo - LA VILLA | HOPI SENDÉ",
+   "duration": 193,
+   "imgUrl": "https://i.ytimg.com/vi/U6b2Yu3x-5A/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "NH4W8BOaSiE",
+   "title": "Beéle - No Tiene Sentido (Letra/Lyrics)",
+   "duration": 159,
+   "imgUrl": "https://i.ytimg.com/vi/NH4W8BOaSiE/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "0RgIxI6srU0",
+   "title": "Alleh & Yorghaki - capaz (Lyrics)",
+   "duration": 180,
+   "imgUrl": "https://i.ytimg.com/vi/0RgIxI6srU0/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "7fb7Hqd2cgQ",
+   "title": "Ronkalunga, Leoni Torres - La Guayabera (Video Oficial)",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/7fb7Hqd2cgQ/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "iLYy3CO6xJE",
+   "title": "KAROL G, Marco Antonio Solís - Coleccionando Heridas (Letra)",
+   "duration": 206,
+   "imgUrl": "https://i.ytimg.com/vi/iLYy3CO6xJE/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "0ElD2qJ5ZoU",
+   "title": "Beéle - quédate (Performance/Lyrics)",
+   "duration": 183,
+   "imgUrl": "https://i.ytimg.com/vi/0ElD2qJ5ZoU/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "Sz0xhIwkuxA",
+   "title": "Kapo - UWAIE (Letra/Lyrics)",
+   "duration": 208,
+   "imgUrl": "https://i.ytimg.com/vi/Sz0xhIwkuxA/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "a2qoXN5wK8I",
+   "title": "Feid, ATL Jacob - Luna",
+   "duration": 197,
+   "imgUrl": "https://i.ytimg.com/vi/a2qoXN5wK8I/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "IYouVdT402c",
+   "title": "Así No Más - Juligan, Hilde White (Video)",
+   "duration": 171,
+   "imgUrl": "https://i.ytimg.com/vi/IYouVdT402c/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "4X4uckVyk9o",
+   "title": "Bad Bunny - DtMF (Letra)",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/4X4uckVyk9o/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "8H61_9M6IUs",
+   "title": "Beéle - top diesel (Performance/Lyrics)",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/8H61_9M6IUs/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "9mSBfV6kFLI",
+   "title": "BELLAKEO (Lyric Video) - Peso Pluma, Anitta",
+   "duration": 199,
+   "imgUrl": "https://i.ytimg.com/vi/9mSBfV6kFLI/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "3UJozUjTFSk",
+   "title": "KAROL G, Feid, DFZM - +57 (Letra) ft. Ovy On The Drums, J Balvin, Maluma, Ryan Castro, Blessd",
+   "duration": 301,
+   "imgUrl": "https://i.ytimg.com/vi/3UJozUjTFSk/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "bj2ghiqSSfA",
+   "title": "Jandino x Flor Alvarez - Contento",
+   "duration": 202,
+   "imgUrl": "https://i.ytimg.com/vi/bj2ghiqSSfA/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "OxIv7MbhHzI",
+   "title": "TED SAD - Kapo – Ohnana (Letra)",
+   "duration": 155,
+   "imgUrl": "https://i.ytimg.com/vi/OxIv7MbhHzI/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "D6XR9GfBfwY",
+   "title": "Romeo Santos, Prince Royce - Dardos (Official Lyric Video)",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/D6XR9GfBfwY/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "rltG2qA_RnA",
+   "title": "Bad Bunny - EoO (Video Lyrics)",
+   "duration": 206,
+   "imgUrl": "https://i.ytimg.com/vi/rltG2qA_RnA/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "GSDxv5dcBFY",
+   "title": "Cris MJ - SI NO ES CONTIGO",
+   "duration": 159,
+   "imgUrl": "https://i.ytimg.com/vi/GSDxv5dcBFY/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "8tKlTFeAXrg",
+   "title": "Amy Correa Bell - Ganas De Amar (Official Video)",
+   "duration": 211,
+   "imgUrl": "https://i.ytimg.com/vi/8tKlTFeAXrg/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "oC3pVeJraUo",
+   "title": "Shakira - Soltera (Official Lyric Video)",
+   "duration": 215,
+   "imgUrl": "https://i.ytimg.com/vi/oC3pVeJraUo/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "7SNycTMOF74",
+   "title": "Rauw Alejandro, Romeo Santos - Khé? (Official Lyric Video)",
+   "duration": 207,
+   "imgUrl": "https://i.ytimg.com/vi/7SNycTMOF74/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "_vm_z18j4M4",
+   "title": "Beéle, Ovy On The Drums - mi refe (Letra/Lyrics)",
+   "duration": 161,
+   "imgUrl": "https://i.ytimg.com/vi/_vm_z18j4M4/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "CNHhmyQQQtM",
+   "title": "5 Oceans - NEW YORK | BLESSD ( TRINIDAD BENDITA ) (Letra/Lyrics)",
+   "duration": 213,
+   "imgUrl": "https://i.ytimg.com/vi/CNHhmyQQQtM/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "2bt3pCSF79o",
+   "title": "JERE KLEIN X KATTEYES - TODO K VER (Letra/Lyrics)",
+   "duration": 159,
+   "imgUrl": "https://i.ytimg.com/vi/2bt3pCSF79o/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "s3G1C4W7co8",
+   "title": "Dani Labbé - A Tu Lado (Video con Letra)",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/s3G1C4W7co8/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "gEHK00H_PxQ",
+   "title": "ROSALÍA, Yahritza Y Su Esencia - La Perla (Official Lyric Video)",
+   "duration": 200,
+   "imgUrl": "https://i.ytimg.com/vi/gEHK00H_PxQ/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "8Z5y92Tpe-A",
+   "title": "Luis R Conriquez, Neton Vega, Fuerza Regida - Chula Vente [Lyric Video]",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/8Z5y92Tpe-A/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "fCviMjaa5s0",
+   "title": "Blessd, Ovy On The Drums - Mírame (Letra / Lyrics)",
+   "duration": 157,
+   "imgUrl": "https://i.ytimg.com/vi/fCviMjaa5s0/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "rCBIKPes8P8",
+   "title": "Latin Union - Camilo – Una Vida Pasada [Letra] ft. Carin Leon",
+   "duration": 220,
+   "imgUrl": "https://i.ytimg.com/vi/rCBIKPes8P8/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "4BtFwIinMWQ",
+   "title": "Paul Anthony, Solstarr - Suéltalo (Official Music Video)",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/4BtFwIinMWQ/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "QEDk5gdXPCQ",
+   "title": "Renn, Myke Towers, Nio Garcia, Yexel - MAQUILLAJE (REMIX)",
+   "duration": 292,
+   "imgUrl": "https://i.ytimg.com/vi/QEDk5gdXPCQ/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "EOZWhxRjqJM",
+   "title": "Extrañándote - zhamira zambrano & jay wheeler  (Letra\\lyrics)",
+   "duration": 188,
+   "imgUrl": "https://i.ytimg.com/vi/EOZWhxRjqJM/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "Yjwmq5_vilc",
+   "title": "Alemán, Neton Vega - Te Quería Ver (Letra)",
+   "duration": 177,
+   "imgUrl": "https://i.ytimg.com/vi/Yjwmq5_vilc/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "_RZQcpPViMA",
+   "title": "ARIA VEGA - COMPA COLETO (uy_como) (Lyric Video)",
+   "duration": 198,
+   "imgUrl": "https://i.ytimg.com/vi/_RZQcpPViMA/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "eaiVGY02rr4",
+   "title": "Manu Jota - Qué Somos (Video Oficial)",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/eaiVGY02rr4/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "CG4etB64TJA",
+   "title": "Ozuna & Omar Courtz - ZIZI (Letra/Lyrics)",
+   "duration": 243,
+   "imgUrl": "https://i.ytimg.com/vi/CG4etB64TJA/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "dOXy5xRXhfQ",
+   "title": "Aitana - SUPERESTRELLA (Letra/Lyrics) | CUARTO AZUL",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/dOXy5xRXhfQ/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "96aqXiw2aHM",
+   "title": "Maluma & Shakira - AGUA",
+   "duration": 192,
+   "imgUrl": "https://i.ytimg.com/vi/96aqXiw2aHM/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "HhbhpCARDKQ",
+   "title": "Farruko, Greeicy, Steve Aoki - YAPAQUE (LYRIC VIDEO)",
+   "duration": 238,
+   "imgUrl": "https://i.ytimg.com/vi/HhbhpCARDKQ/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "pF-5fad0w_k",
+   "title": "SERN4 - DejaVu (Video Oficial)",
+   "duration": 175,
+   "imgUrl": "https://i.ytimg.com/vi/pF-5fad0w_k/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "CCGJpQqxYe8",
+   "title": "Nanpa Básico, Beéle - Hasta Aquí Llegué (Letra)",
+   "duration": 187,
+   "imgUrl": "https://i.ytimg.com/vi/CCGJpQqxYe8/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "FTxzfZnyw2E",
+   "title": "Igual Que Un Ángel (Lyric Video) - Kali Uchis, Peso Pluma",
+   "duration": 261,
+   "imgUrl": "https://i.ytimg.com/vi/FTxzfZnyw2E/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "C1NjX51JZGU",
+   "title": "KAROL G - Papasito (Lyrics)",
+   "duration": 168,
+   "imgUrl": "https://i.ytimg.com/vi/C1NjX51JZGU/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "K74JS2CUfA4",
+   "title": "Ela Taubert - ¿Cómo Pasó? (Letra / Lyrics)",
+   "duration": 175,
+   "imgUrl": "https://i.ytimg.com/vi/K74JS2CUfA4/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "JseJETvMtHY",
+   "title": "Bad Bunny - BAILE INoLVIDABLE",
+   "duration": 368,
+   "imgUrl": "https://i.ytimg.com/vi/JseJETvMtHY/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "u9aCMPBN8Go",
+   "title": "KAROL G - Si Antes Te Hubiera Conocido",
+   "duration": 196,
+   "imgUrl": "https://i.ytimg.com/vi/u9aCMPBN8Go/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "LhqPfWjrajs",
+   "title": "Shakira - Soltera",
+   "duration": 215,
+   "imgUrl": "https://i.ytimg.com/vi/LhqPfWjrajs/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "-Sl8Ew67iyg",
+   "title": "Xavi - En Privado",
+   "duration": 200,
+   "imgUrl": "https://i.ytimg.com/vi/-Sl8Ew67iyg/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "CcqmAiO8ZHw",
+   "title": "Ovy On The Drums - YO y TÚ",
+   "duration": 199,
+   "imgUrl": "https://i.ytimg.com/vi/CcqmAiO8ZHw/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "jam_15pt_KY",
+   "title": "Natanael Cano - Perlas Negras",
+   "duration": 204,
+   "imgUrl": "https://i.ytimg.com/vi/jam_15pt_KY/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "Sgc_8ekhWII",
+   "title": "Valenze - Baby (feat. Alli Cruz)",
+   "duration": 209,
+   "imgUrl": "https://i.ytimg.com/vi/Sgc_8ekhWII/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "ZV5AOKw0gBI",
+   "title": "De La Rose - NUBES",
+   "duration": 272,
+   "imgUrl": "https://i.ytimg.com/vi/ZV5AOKw0gBI/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "YajRphE8stY",
+   "title": "Rels B - TU VAS SIN (fav)",
+   "duration": 111,
+   "imgUrl": "https://i.ytimg.com/vi/YajRphE8stY/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "LC0lnWGnlwM",
+   "title": "Easykid - Shiny",
+   "duration": 159,
+   "imgUrl": "https://i.ytimg.com/vi/LC0lnWGnlwM/mqdefault.jpg",
+   "genres": [
+    "latin"
+   ]
+  },
+  {
+   "youtubeId": "BOTIIw76qiE",
+   "title": "Black Sabbath - Paranoid (Official Audio)",
+   "duration": 169,
+   "imgUrl": "https://i.ytimg.com/vi/BOTIIw76qiE/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "B1zCN0YhW1s",
+   "title": "Slipknot - Wait and Bleed [OFFICIAL VIDEO] [HD]",
+   "duration": 168,
+   "imgUrl": "https://i.ytimg.com/vi/B1zCN0YhW1s/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "3mbvWn1EY6g",
+   "title": "Motörhead Official - Motörhead – Ace Of Spades (Official Video)",
+   "duration": 165,
+   "imgUrl": "https://i.ytimg.com/vi/3mbvWn1EY6g/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "bWXazVhlyxQ",
+   "title": "Rage Against The Machine - Killing In The Name (Official HD Video)",
+   "duration": 314,
+   "imgUrl": "https://i.ytimg.com/vi/bWXazVhlyxQ/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "09LTT0xwdfw",
+   "title": "Disturbed - Down With The Sickness (Official Music Video) [HD UPGRADE]",
+   "duration": 218,
+   "imgUrl": "https://i.ytimg.com/vi/09LTT0xwdfw/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "86URGgqONvA",
+   "title": "Iron Maiden - Run To The Hills (Official Video)",
+   "duration": 232,
+   "imgUrl": "https://i.ytimg.com/vi/86URGgqONvA/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "wEERFBI9eCg",
+   "title": "Nightwish - Wish I Had An Angel (OFFICIAL VIDEO)",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/wEERFBI9eCg/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "FQ3WZaKjHNQ",
+   "title": "Anthrax, Public Enemy - Bring Tha Noize (Official Music Video)",
+   "duration": 209,
+   "imgUrl": "https://i.ytimg.com/vi/FQ3WZaKjHNQ/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "CSvFpBOe8eY",
+   "title": "System Of A Down - Chop Suey! (Official HD Video)",
+   "duration": 209,
+   "imgUrl": "https://i.ytimg.com/vi/CSvFpBOe8eY/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "W3q8Od5qJio",
+   "title": "Rammstein - Du Hast (Official 4K Video)",
+   "duration": 236,
+   "imgUrl": "https://i.ytimg.com/vi/W3q8Od5qJio/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "5abamRO41fE",
+   "title": "Slipknot - Psychosocial [OFFICIAL VIDEO] [HD]",
+   "duration": 303,
+   "imgUrl": "https://i.ytimg.com/vi/5abamRO41fE/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "XEEasR7hVhA",
+   "title": "Slipknot - The Devil In I [OFFICIAL VIDEO]",
+   "duration": 355,
+   "imgUrl": "https://i.ytimg.com/vi/XEEasR7hVhA/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "6fVE8kSM43I",
+   "title": "Slipknot - Duality [OFFICIAL VIDEO] [HD]",
+   "duration": 215,
+   "imgUrl": "https://i.ytimg.com/vi/6fVE8kSM43I/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "jRGrNDV2mKc",
+   "title": "Korn - Freak On A Leash (Official Video)",
+   "duration": 267,
+   "imgUrl": "https://i.ytimg.com/vi/jRGrNDV2mKc/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "AkFqg5wAuFk",
+   "title": "Pantera - Walk (Official Music Video) [4K]",
+   "duration": 316,
+   "imgUrl": "https://i.ytimg.com/vi/AkFqg5wAuFk/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "qw2LU1yS7aw",
+   "title": "Slipknot - Before I Forget [OFFICIAL VIDEO] [HD]",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/qw2LU1yS7aw/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "ZpUYjpKg9KY",
+   "title": "Limp Bizkit - Break Stuff (Official Music Video)",
+   "duration": 168,
+   "imgUrl": "https://i.ytimg.com/vi/ZpUYjpKg9KY/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "CSJXle3LP_Q",
+   "title": "Korn - Coming Undone",
+   "duration": 211,
+   "imgUrl": "https://i.ytimg.com/vi/CSJXle3LP_Q/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "0jgrCKhxE1s",
+   "title": "DRAGONFORCE - Through the Fire and Flames (Official Video)",
+   "duration": 301,
+   "imgUrl": "https://i.ytimg.com/vi/0jgrCKhxE1s/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "D1jQKpse7Yw",
+   "title": "Slipknot - Left Behind [OFFICIAL VIDEO] [HD]",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/D1jQKpse7Yw/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "GIzDsGyxsQM",
+   "title": "Stone Sour - Through Glass [OFFICIAL VIDEO]",
+   "duration": 258,
+   "imgUrl": "https://i.ytimg.com/vi/GIzDsGyxsQM/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "6dW6aNAZGTM",
+   "title": "Cradle Of Filth - Nymphetamine Fix [OFFICIAL VIDEO]",
+   "duration": 302,
+   "imgUrl": "https://i.ytimg.com/vi/6dW6aNAZGTM/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "9d4ui9q7eDM",
+   "title": "Megadeth - Holy Wars...The Punishment Due",
+   "duration": 398,
+   "imgUrl": "https://i.ytimg.com/vi/9d4ui9q7eDM/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "IHS3qJdxefY",
+   "title": "Avenged Sevenfold - Bat Country [Official Music Video]",
+   "duration": 251,
+   "imgUrl": "https://i.ytimg.com/vi/IHS3qJdxefY/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "WPpDyIJdasg",
+   "title": "Deftones - Change (In The House Of Flies) [Official Music Video]",
+   "duration": 238,
+   "imgUrl": "https://i.ytimg.com/vi/WPpDyIJdasg/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "1OrNS2zbTZg",
+   "title": "Kid Rock - Bawitdaba [Official Music Video]",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/1OrNS2zbTZg/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "0u8teXR8VE4",
+   "title": "RATT - Round And Round (Official Music Video)",
+   "duration": 266,
+   "imgUrl": "https://i.ytimg.com/vi/0u8teXR8VE4/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "j-qQ_brIsfY",
+   "title": "In This Moment - Big Bad Wolf (Official Video)",
+   "duration": 317,
+   "imgUrl": "https://i.ytimg.com/vi/j-qQ_brIsfY/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "F_6IjeprfEs",
+   "title": "Sepultura - Roots Bloody Roots [OFFICIAL VIDEO]",
+   "duration": 226,
+   "imgUrl": "https://i.ytimg.com/vi/F_6IjeprfEs/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "tMDFv5m18Pw",
+   "title": "Ozzy Osbourne - Crazy Train (Official Animated Video)",
+   "duration": 227,
+   "imgUrl": "https://i.ytimg.com/vi/tMDFv5m18Pw/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "swPt9HBRXuE",
+   "title": "Whitesnake - Still of the Night (Official Music Video)",
+   "duration": 384,
+   "imgUrl": "https://i.ytimg.com/vi/swPt9HBRXuE/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "7Gr63DiEUxw",
+   "title": "Ghost - Dance Macabre (Official Music Video)",
+   "duration": 319,
+   "imgUrl": "https://i.ytimg.com/vi/7Gr63DiEUxw/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "DECp8LKurKs",
+   "title": "Slayer - Seasons In The Abyss",
+   "duration": 397,
+   "imgUrl": "https://i.ytimg.com/vi/DECp8LKurKs/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "vPzfKe_G4Ng",
+   "title": "Danzig - Mother",
+   "duration": 205,
+   "imgUrl": "https://i.ytimg.com/vi/vPzfKe_G4Ng/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "vMCbJB4yNXo",
+   "title": "Static-X - The Only (Official Music Video)",
+   "duration": 176,
+   "imgUrl": "https://i.ytimg.com/vi/vMCbJB4yNXo/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "B_3TlrZLpQ0",
+   "title": "Accept - Balls To The Wall",
+   "duration": 269,
+   "imgUrl": "https://i.ytimg.com/vi/B_3TlrZLpQ0/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "ZG_k5CSYKhg",
+   "title": "Faith No More - Epic (Official Music Video)",
+   "duration": 266,
+   "imgUrl": "https://i.ytimg.com/vi/ZG_k5CSYKhg/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "NR7dG_m3MsI",
+   "title": "Killswitch Engage - Holy Diver [OFFICIAL VIDEO]",
+   "duration": 257,
+   "imgUrl": "https://i.ytimg.com/vi/NR7dG_m3MsI/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "Q_WHGV5bejk",
+   "title": "Sepultura - Territory [OFFICIAL VIDEO]",
+   "duration": 293,
+   "imgUrl": "https://i.ytimg.com/vi/Q_WHGV5bejk/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "oqdZpxkzNvc",
+   "title": "Lamb of God - Redneck (Official Video)",
+   "duration": 249,
+   "imgUrl": "https://i.ytimg.com/vi/oqdZpxkzNvc/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "EDnIEWyVIlE",
+   "title": "BABYMETAL x @ElectricCallboy - RATATATA (OFFICIAL VIDEO)",
+   "duration": 222,
+   "imgUrl": "https://i.ytimg.com/vi/EDnIEWyVIlE/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "EFMD7Usflbg",
+   "title": "Kiss - Rock And Roll All Nite (From Kiss eXposed)",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/EFMD7Usflbg/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "G9kz-tag04U",
+   "title": "Metallica: Master of Puppets (Manchester, England - June 18, 2019)",
+   "duration": 563,
+   "imgUrl": "https://i.ytimg.com/vi/G9kz-tag04U/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "vFwYJYl5GUQ",
+   "title": "Type O Negative - Black No. 1 (Little Miss Scare -All) [HD Remaster] [OFFICIAL VIDEO]",
+   "duration": 283,
+   "imgUrl": "https://i.ytimg.com/vi/vFwYJYl5GUQ/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "Fwr1Z7uyXz4",
+   "title": "Trivium - The Heart From Your Hate [OFFICIAL VIDEO]",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/Fwr1Z7uyXz4/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "qc98u-eGzlc",
+   "title": "MESHUGGAH - Bleed (Official Music Video)",
+   "duration": 301,
+   "imgUrl": "https://i.ytimg.com/vi/qc98u-eGzlc/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "Ps0MfBG5-Uo",
+   "title": "Static-X - Push It (Official Music Video) | Warner Vault",
+   "duration": 157,
+   "imgUrl": "https://i.ytimg.com/vi/Ps0MfBG5-Uo/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "ghF8Yrm0DjQ",
+   "title": "Iron Maiden - Hallowed Be Thy Name (1998 Remastered Version) #09",
+   "duration": 433,
+   "imgUrl": "https://i.ytimg.com/vi/ghF8Yrm0DjQ/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "QcU_BeNXQp8",
+   "title": "Iron Maiden - The Number Of The Beast (1998 Remastered Version) #05",
+   "duration": 292,
+   "imgUrl": "https://i.ytimg.com/vi/QcU_BeNXQp8/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "8aQRq9hhekA",
+   "title": "Black Sabbath - Iron Man",
+   "duration": 352,
+   "imgUrl": "https://i.ytimg.com/vi/8aQRq9hhekA/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "xnKhsTXoKCI",
+   "title": "MotherRussiaMr - Metallica-Master Of Puppets (Lyrics)",
+   "duration": 517,
+   "imgUrl": "https://i.ytimg.com/vi/xnKhsTXoKCI/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "idn50Xj_CiY",
+   "title": "Heaven and Hell - Black Sabbath lyrics",
+   "duration": 409,
+   "imgUrl": "https://i.ytimg.com/vi/idn50Xj_CiY/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "WM8bTdBs-cw",
+   "title": "Metallica - Metallica: One (Official Music Video)",
+   "duration": 465,
+   "imgUrl": "https://i.ytimg.com/vi/WM8bTdBs-cw/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "nM__lPTWThU",
+   "title": "Judas Priest - Painkiller",
+   "duration": 369,
+   "imgUrl": "https://i.ytimg.com/vi/nM__lPTWThU/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "0jHNIXrxMUE",
+   "title": "Deep Purple - Highway Star (Remastered edition) Lyrics (HQ/HD)",
+   "duration": 389,
+   "imgUrl": "https://i.ytimg.com/vi/0jHNIXrxMUE/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "0lVdMbUx1_k",
+   "title": "BLACK SABBATH - \"Black Sabbath\" (Official Video)",
+   "duration": 417,
+   "imgUrl": "https://i.ytimg.com/vi/0lVdMbUx1_k/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "EKSU1W0ZUmQ",
+   "title": "Judas Priest - Victim Of Changes",
+   "duration": 466,
+   "imgUrl": "https://i.ytimg.com/vi/EKSU1W0ZUmQ/mqdefault.jpg",
+   "genres": [
+    "metal"
+   ]
+  },
+  {
+   "youtubeId": "b8-tXG8KrWs",
+   "title": "The Strokes - Reptilia (Official HD Video)",
+   "duration": 216,
+   "imgUrl": "https://i.ytimg.com/vi/b8-tXG8KrWs/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "cJRP3LRcUFg",
+   "title": "The Smiths - This Charming Man (Official Music Video)",
+   "duration": 163,
+   "imgUrl": "https://i.ytimg.com/vi/cJRP3LRcUFg/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "bpOSxM0rNPM",
+   "title": "Arctic Monkeys - Do I Wanna Know? (Official Video)",
+   "duration": 266,
+   "imgUrl": "https://i.ytimg.com/vi/bpOSxM0rNPM/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "KBtk5FUeJbk",
+   "title": "Sub Urban - Cradles [Official Music Video]",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/KBtk5FUeJbk/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "SDTZ7iX4vTQ",
+   "title": "Foster The People - Pumped Up Kicks (Official Video)",
+   "duration": 256,
+   "imgUrl": "https://i.ytimg.com/vi/SDTZ7iX4vTQ/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "wycjnCCgUes",
+   "title": "Tame Impala - Feels Like We Only Go Backwards (Official Video)",
+   "duration": 200,
+   "imgUrl": "https://i.ytimg.com/vi/wycjnCCgUes/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "0-7IHOXkiV8",
+   "title": "KALEO - Way Down We Go (Official Music Video)",
+   "duration": 215,
+   "imgUrl": "https://i.ytimg.com/vi/0-7IHOXkiV8/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "lA-gGl6qihQ",
+   "title": "Cage The Elephant - Trouble (Official Video)",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/lA-gGl6qihQ/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "5GHXEGz3PJg",
+   "title": "Florence + The Machine - Hunger",
+   "duration": 272,
+   "imgUrl": "https://i.ytimg.com/vi/5GHXEGz3PJg/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "X4YK-DEkvcw",
+   "title": "The Killers - Shot At The Night",
+   "duration": 247,
+   "imgUrl": "https://i.ytimg.com/vi/X4YK-DEkvcw/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "BKLVpDTZOPQ",
+   "title": "Foster The People - Sit Next to Me (Audio)",
+   "duration": 246,
+   "imgUrl": "https://i.ytimg.com/vi/BKLVpDTZOPQ/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "K19GlL_Pgns",
+   "title": "BLOCK - \"Still Life\" [Official Video]",
+   "duration": 192,
+   "imgUrl": "https://i.ytimg.com/vi/K19GlL_Pgns/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "oIIxlgcuQRU",
+   "title": "Yeah Yeah Yeahs - Maps (Official Music Video)",
+   "duration": 261,
+   "imgUrl": "https://i.ytimg.com/vi/oIIxlgcuQRU/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "6k8es2BNloE",
+   "title": "The Black Keys - Little Black Submarines [Official Music Video]",
+   "duration": 212,
+   "imgUrl": "https://i.ytimg.com/vi/6k8es2BNloE/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "7E0fVfectDo",
+   "title": "Arcade Fire - Reflektor (Official Music Video)",
+   "duration": 462,
+   "imgUrl": "https://i.ytimg.com/vi/7E0fVfectDo/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "XqCg4sIhyFc",
+   "title": "Bon Iver & St. Vincent - Roslyn",
+   "duration": 288,
+   "imgUrl": "https://i.ytimg.com/vi/XqCg4sIhyFc/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "N3oCS85HvpY",
+   "title": "Pixies - Where Is My Mind",
+   "duration": 217,
+   "imgUrl": "https://i.ytimg.com/vi/N3oCS85HvpY/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "IlkTVMMkCP4",
+   "title": "Vampire Weekend - Harmony Hall (Official Video)",
+   "duration": 318,
+   "imgUrl": "https://i.ytimg.com/vi/IlkTVMMkCP4/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "sKyK1Mme9Sc",
+   "title": "Two Door Cinema Club - TWO DOOR CINEMA CLUB | SUN",
+   "duration": 187,
+   "imgUrl": "https://i.ytimg.com/vi/sKyK1Mme9Sc/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "Ooq23i-QGBM",
+   "title": "Franz Ferdinand - Love Illumination (Official Video)",
+   "duration": 234,
+   "imgUrl": "https://i.ytimg.com/vi/Ooq23i-QGBM/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "F90Cw4l-8NY",
+   "title": "Bastille - Pompeii (Official Music Video)",
+   "duration": 233,
+   "imgUrl": "https://i.ytimg.com/vi/F90Cw4l-8NY/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "tmozGmGoJuw",
+   "title": "MGMT - When You Die (Official Video)",
+   "duration": 266,
+   "imgUrl": "https://i.ytimg.com/vi/tmozGmGoJuw/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "Ek0SgwWmF9w",
+   "title": "Muse - Madness [Official Music Video]",
+   "duration": 320,
+   "imgUrl": "https://i.ytimg.com/vi/Ek0SgwWmF9w/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "3tUh-x-fp8Q",
+   "title": "The Kooks - Bad Habit",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/3tUh-x-fp8Q/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "mCHUw7ACS8o",
+   "title": "Of Monsters and Men - Dirty Paws (Official Lyric Video)",
+   "duration": 275,
+   "imgUrl": "https://i.ytimg.com/vi/mCHUw7ACS8o/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "rId6PKlDXeU",
+   "title": "Mumford & Sons - Hopeless Wanderer (Official Music Video)",
+   "duration": 309,
+   "imgUrl": "https://i.ytimg.com/vi/rId6PKlDXeU/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "-u6DvRyyKGU",
+   "title": "Interpol - All The Rage Back Home",
+   "duration": 264,
+   "imgUrl": "https://i.ytimg.com/vi/-u6DvRyyKGU/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "NY8IS0ssnXQ",
+   "title": "Mac DeMarco - Chamber of Reflection",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/NY8IS0ssnXQ/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "A-Tod1_tZdU",
+   "title": "The National - \"I Need My Girl\"",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/A-Tod1_tZdU/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "4WTt69YO2VI",
+   "title": "Sufjan Stevens - Mystery of Love (From \"Call Me By Your Name\" Soundtrack)",
+   "duration": 251,
+   "imgUrl": "https://i.ytimg.com/vi/4WTt69YO2VI/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "OePvsCfKHJg",
+   "title": "Phoenix - Trying To Be Cool (Official Video)",
+   "duration": 267,
+   "imgUrl": "https://i.ytimg.com/vi/OePvsCfKHJg/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "l_EIE5f2t6M",
+   "title": "FOALS - Mountain At My Gates [Official Music Video] (GoPro Spherical)",
+   "duration": 252,
+   "imgUrl": "https://i.ytimg.com/vi/l_EIE5f2t6M/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "pTOC_q0NLTk",
+   "title": "The Lumineers - Ophelia (Official Music Video)",
+   "duration": 163,
+   "imgUrl": "https://i.ytimg.com/vi/pTOC_q0NLTk/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "jmRI3Ew4BvA",
+   "title": "Yeah Yeah Yeahs - Sacrilege",
+   "duration": 243,
+   "imgUrl": "https://i.ytimg.com/vi/jmRI3Ew4BvA/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "lAwYodrBr2Q",
+   "title": "M83 - \"Wait\" (Official Video)",
+   "duration": 356,
+   "imgUrl": "https://i.ytimg.com/vi/lAwYodrBr2Q/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "pBkHHoOIIn8",
+   "title": "Portugal. The Man - Feel It Still (Official Music Video)",
+   "duration": 171,
+   "imgUrl": "https://i.ytimg.com/vi/pBkHHoOIIn8/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "NRWUoDpo2fo",
+   "title": "alt-J - Left Hand Free (Official Video)",
+   "duration": 171,
+   "imgUrl": "https://i.ytimg.com/vi/NRWUoDpo2fo/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "ST6nEvIEY4s",
+   "title": "Kasabian - eez-eh",
+   "duration": 183,
+   "imgUrl": "https://i.ytimg.com/vi/ST6nEvIEY4s/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "JHhV9TPNmTI",
+   "title": "Angus & Julia Stone - Grizzly Bear",
+   "duration": 243,
+   "imgUrl": "https://i.ytimg.com/vi/JHhV9TPNmTI/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "PVjiKRfKpPI",
+   "title": "Hozier - Take Me To Church",
+   "duration": 257,
+   "imgUrl": "https://i.ytimg.com/vi/PVjiKRfKpPI/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "vZYbEL06lEU",
+   "title": "Lykke Li - I Follow Rivers (Director: Tarik Saleh)",
+   "duration": 248,
+   "imgUrl": "https://i.ytimg.com/vi/vZYbEL06lEU/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "sBzrzS1Ag_g",
+   "title": "Tame Impala - The Less I Know The Better (Official Video)",
+   "duration": 343,
+   "imgUrl": "https://i.ytimg.com/vi/sBzrzS1Ag_g/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "IPKAwJKGSDc",
+   "title": "Empire Of The Sun - Alive (Official Video)",
+   "duration": 214,
+   "imgUrl": "https://i.ytimg.com/vi/IPKAwJKGSDc/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "6366dxFf-Os",
+   "title": "Arctic Monkeys - Why'd You Only Call Me When You're High? (Official Video)",
+   "duration": 289,
+   "imgUrl": "https://i.ytimg.com/vi/6366dxFf-Os/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "bPJSsAr2iu0",
+   "title": "Hozier - Someone New",
+   "duration": 243,
+   "imgUrl": "https://i.ytimg.com/vi/bPJSsAr2iu0/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "UJWk_KNbDHo",
+   "title": "The Lumineers - \"Stubborn Love\" (Official Video)",
+   "duration": 280,
+   "imgUrl": "https://i.ytimg.com/vi/UJWk_KNbDHo/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "TWcyIpul8OE",
+   "title": "Bon Iver - Holocene - Official Video",
+   "duration": 344,
+   "imgUrl": "https://i.ytimg.com/vi/TWcyIpul8OE/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "A76a_LNIYwE",
+   "title": "Of Monsters and Men - King And Lionheart (Official Video)",
+   "duration": 276,
+   "imgUrl": "https://i.ytimg.com/vi/A76a_LNIYwE/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "wIuBcb2T55Q",
+   "title": "CapturedTracks - Mac DeMarco // \"My Kind of Woman\" (OFFICIAL VIDEO)",
+   "duration": 191,
+   "imgUrl": "https://i.ytimg.com/vi/wIuBcb2T55Q/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "Le-3MIBxQTw",
+   "title": "Alabama Shakes - Hold On (Official Video)",
+   "duration": 232,
+   "imgUrl": "https://i.ytimg.com/vi/Le-3MIBxQTw/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "PvM79DJ2PmM",
+   "title": "Tame Impala - The Less I Know The Better",
+   "duration": 217,
+   "imgUrl": "https://i.ytimg.com/vi/PvM79DJ2PmM/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "YBlUcqOKheg",
+   "title": "Cage The Elephant - Social Cues",
+   "duration": 220,
+   "imgUrl": "https://i.ytimg.com/vi/YBlUcqOKheg/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "iE79ukTtD9A",
+   "title": "Woodkid - Goliath",
+   "duration": 229,
+   "imgUrl": "https://i.ytimg.com/vi/iE79ukTtD9A/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "q2wQRJbMMLI",
+   "title": "Bloc Party - Helicopter",
+   "duration": 221,
+   "imgUrl": "https://i.ytimg.com/vi/q2wQRJbMMLI/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "GhCXAiNz9Jo",
+   "title": "Franz Ferdinand - Take Me Out (Official Video)",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/GhCXAiNz9Jo/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "6qWqDjiG31E",
+   "title": "The Souls - Supernova",
+   "duration": 203,
+   "imgUrl": "https://i.ytimg.com/vi/6qWqDjiG31E/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "ALIPyO2fPKQ",
+   "title": "The Pinkerton Raid - The King's Last Stand",
+   "duration": 260,
+   "imgUrl": "https://i.ytimg.com/vi/ALIPyO2fPKQ/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "7yINQ_iszOg",
+   "title": "Vampire Weekend - A-Punk",
+   "duration": 138,
+   "imgUrl": "https://i.ytimg.com/vi/7yINQ_iszOg/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "9ramVR8Uweg",
+   "title": "Fyveyes - Come And Love Me",
+   "duration": 207,
+   "imgUrl": "https://i.ytimg.com/vi/9ramVR8Uweg/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "5fbZTnZDvPA",
+   "title": "The Strokes - Bad Decisions (Official Video)",
+   "duration": 295,
+   "imgUrl": "https://i.ytimg.com/vi/5fbZTnZDvPA/mqdefault.jpg",
+   "genres": [
+    "indie"
+   ]
+  },
+  {
+   "youtubeId": "ZZcuSBouhVA",
+   "title": "Miles Davis - Freddie Freeloader (Audio) (Official Audio)",
+   "duration": 588,
+   "imgUrl": "https://i.ytimg.com/vi/ZZcuSBouhVA/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "vmDDOFXSgAs",
+   "title": "Dave Brubeck - Take Five",
+   "duration": 330,
+   "imgUrl": "https://i.ytimg.com/vi/vmDDOFXSgAs/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "ZrfzenYhv9w",
+   "title": "So What - Miles Davis (1959)",
+   "duration": 563,
+   "imgUrl": "https://i.ytimg.com/vi/ZrfzenYhv9w/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "CWeXOm49kE0",
+   "title": "Horace Silver - Song for My Father",
+   "duration": 439,
+   "imgUrl": "https://i.ytimg.com/vi/CWeXOm49kE0/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "xISaCzXYYg8",
+   "title": "寶寶 - Art Pepper－You'd Be So Nice to Come Home To",
+   "duration": 330,
+   "imgUrl": "https://i.ytimg.com/vi/xISaCzXYYg8/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "N76ErzOdk9g",
+   "title": "Bud Powell - Collard Greens and Black Eyed Peas",
+   "duration": 185,
+   "imgUrl": "https://i.ytimg.com/vi/N76ErzOdk9g/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "Cx-TxiBi43c",
+   "title": "Naima - John Coltrane",
+   "duration": 260,
+   "imgUrl": "https://i.ytimg.com/vi/Cx-TxiBi43c/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "HmroWIcCNUI",
+   "title": "Charlie \"Bird\" Parker - Yardbird Suite",
+   "duration": 181,
+   "imgUrl": "https://i.ytimg.com/vi/HmroWIcCNUI/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "ujChUYkPvec",
+   "title": "Thelonious Monk - Straight, No Chaser",
+   "duration": 178,
+   "imgUrl": "https://i.ytimg.com/vi/ujChUYkPvec/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "h6NCx0wcrC4",
+   "title": "John Coltrane - Giant Steps",
+   "duration": 289,
+   "imgUrl": "https://i.ytimg.com/vi/h6NCx0wcrC4/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "ECw3WAX41OA",
+   "title": "Lee Morgan Quintet - Ceora",
+   "duration": 389,
+   "imgUrl": "https://i.ytimg.com/vi/ECw3WAX41OA/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "I777BcgQL9o",
+   "title": "Oliver Nelson - Stolen Moments",
+   "duration": 531,
+   "imgUrl": "https://i.ytimg.com/vi/I777BcgQL9o/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "yXK0pZx92MU",
+   "title": "J_Noodles - Charlie Parker- Confirmation",
+   "duration": 182,
+   "imgUrl": "https://i.ytimg.com/vi/yXK0pZx92MU/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "jUN01HYwRX4",
+   "title": "rapitroy - Wynton Kelly Trio (Wes Montgomery)_ Unit 7",
+   "duration": 404,
+   "imgUrl": "https://i.ytimg.com/vi/jUN01HYwRX4/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "KsAf0ra6Vd4",
+   "title": "Jimmy Smith - When Johnny Comes Marching Home",
+   "duration": 479,
+   "imgUrl": "https://i.ytimg.com/vi/KsAf0ra6Vd4/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "CTzRHq_cH5E",
+   "title": "Art Blakey & the Jazz Messengers - Along Came Betty",
+   "duration": 373,
+   "imgUrl": "https://i.ytimg.com/vi/CTzRHq_cH5E/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "mP0flneNfaQ",
+   "title": "Kenny Burrell - Chitlins Con Carne",
+   "duration": 330,
+   "imgUrl": "https://i.ytimg.com/vi/mP0flneNfaQ/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "eNWDwOsQqlw",
+   "title": "Kenny Burrell - Midnight Blue",
+   "duration": 243,
+   "imgUrl": "https://i.ytimg.com/vi/eNWDwOsQqlw/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "6tBJa8Ew6fQ",
+   "title": "Clifford Brown & Max Roach - Joy Spring",
+   "duration": 412,
+   "imgUrl": "https://i.ytimg.com/vi/6tBJa8Ew6fQ/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "u23Etcb-L9M",
+   "title": "gdoubleg - Killer Joe By Art Farmer & Benny Golson Jazztet",
+   "duration": 257,
+   "imgUrl": "https://i.ytimg.com/vi/u23Etcb-L9M/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "0rjP5MPA3qs",
+   "title": "PERFIDIA  CHA CHA  -  CAL TJADER",
+   "duration": 494,
+   "imgUrl": "https://i.ytimg.com/vi/0rjP5MPA3qs/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "fvJzCdgB3Tc",
+   "title": "Eddie Harris & Les McCann - Compared To What",
+   "duration": 524,
+   "imgUrl": "https://i.ytimg.com/vi/fvJzCdgB3Tc/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "1OKduoWWWsE",
+   "title": "\"Groove\" Holmes - \"Misty\"",
+   "duration": 120,
+   "imgUrl": "https://i.ytimg.com/vi/1OKduoWWWsE/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "36wafFjFdYs",
+   "title": "If I Were A Bell - The Miles Davis Quintet",
+   "duration": 497,
+   "imgUrl": "https://i.ytimg.com/vi/36wafFjFdYs/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "M69YdmAJoLs",
+   "title": "Joe Henderson - Blue Bossa",
+   "duration": 483,
+   "imgUrl": "https://i.ytimg.com/vi/M69YdmAJoLs/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "47vdxkLj4nU",
+   "title": "Randy Weston Quintet at the Five Spot - Hi-Fly",
+   "duration": 446,
+   "imgUrl": "https://i.ytimg.com/vi/47vdxkLj4nU/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "OtB8dEuEmNM",
+   "title": "Little Sunflower - Original Version - 1967",
+   "duration": 466,
+   "imgUrl": "https://i.ytimg.com/vi/OtB8dEuEmNM/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "RJEjFh2FOzA",
+   "title": "catman916 - \"Comin' Home Baby\"  Herbie Mann",
+   "duration": 519,
+   "imgUrl": "https://i.ytimg.com/vi/RJEjFh2FOzA/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "2vOWMz1z7rk",
+   "title": "Miles Davis - Milestones",
+   "duration": 351,
+   "imgUrl": "https://i.ytimg.com/vi/2vOWMz1z7rk/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "c-69SscIpC8",
+   "title": "Charlie Parker - Scrapple from the Apple (1948)",
+   "duration": 187,
+   "imgUrl": "https://i.ytimg.com/vi/c-69SscIpC8/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "OYo6G8RBjAE",
+   "title": "cuzinkevin - Little Brown Jug Glenn Miller",
+   "duration": 175,
+   "imgUrl": "https://i.ytimg.com/vi/OYo6G8RBjAE/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "dEOjjeYEiRs",
+   "title": "Cal Tjader - Soul Sauce",
+   "duration": 147,
+   "imgUrl": "https://i.ytimg.com/vi/dEOjjeYEiRs/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "fMWl8ck8XSk",
+   "title": "1939 HITS ARCHIVE: Little Brown Jug - Glenn Miller",
+   "duration": 170,
+   "imgUrl": "https://i.ytimg.com/vi/fMWl8ck8XSk/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "a1WDW-swiAA",
+   "title": "Thelonious Monk - Misterioso",
+   "duration": 204,
+   "imgUrl": "https://i.ytimg.com/vi/a1WDW-swiAA/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "8TdY6iqV2k0",
+   "title": "Art Blakey & the Jazz Messengers - Moanin'",
+   "duration": 576,
+   "imgUrl": "https://i.ytimg.com/vi/8TdY6iqV2k0/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "IrVnm66joQk",
+   "title": "Miles Davis - On Green Dolphin street",
+   "duration": 592,
+   "imgUrl": "https://i.ytimg.com/vi/IrVnm66joQk/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "fvRkGglLe-U",
+   "title": "Wayne Shorter - Speak No Evil",
+   "duration": 501,
+   "imgUrl": "https://i.ytimg.com/vi/fvRkGglLe-U/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "UA2XIWZxMKM",
+   "title": "limbojazzvideo - SONNY ROLLINS.St. Thomas",
+   "duration": 409,
+   "imgUrl": "https://i.ytimg.com/vi/UA2XIWZxMKM/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "RPfFhfSuUZ4",
+   "title": "Miles Davis - Freddie Freeloader",
+   "duration": 590,
+   "imgUrl": "https://i.ytimg.com/vi/RPfFhfSuUZ4/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "s4rXEKtC8iY",
+   "title": "Cannonball Adderley Quintet - \"Mercy, Mercy, Mercy\" (1966)",
+   "duration": 311,
+   "imgUrl": "https://i.ytimg.com/vi/s4rXEKtC8iY/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "CsHtO_i4qzM",
+   "title": "Eddie Harris - Listen Here",
+   "duration": 461,
+   "imgUrl": "https://i.ytimg.com/vi/CsHtO_i4qzM/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "5m2HN2y0yV8",
+   "title": "John Coltrane - Equinox (Original)",
+   "duration": 513,
+   "imgUrl": "https://i.ytimg.com/vi/5m2HN2y0yV8/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "6WjW5orDM2c",
+   "title": "Thelonious Monk and John Coltrane - Trinkle Tinkle",
+   "duration": 421,
+   "imgUrl": "https://i.ytimg.com/vi/6WjW5orDM2c/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "YjRWditGKRY",
+   "title": "Chilli Peppers - Duke Pearson",
+   "duration": 401,
+   "imgUrl": "https://i.ytimg.com/vi/YjRWditGKRY/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "jsFST-7Hx-Y",
+   "title": "top401965 - Ramsey Lewis Trio The 'In' Crowd",
+   "duration": 352,
+   "imgUrl": "https://i.ytimg.com/vi/jsFST-7Hx-Y/mqdefault.jpg",
+   "genres": [
+    "jazz"
+   ]
+  },
+  {
+   "youtubeId": "djV11Xbc914",
+   "title": "a-ha - Take On Me (Official Video) [4K]",
+   "duration": 244,
+   "imgUrl": "https://i.ytimg.com/vi/djV11Xbc914/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "aGCdLKXNF3w",
+   "title": "Tears For Fears - Everybody Wants To Rule The World (Official Music Video)",
+   "duration": 291,
+   "imgUrl": "https://i.ytimg.com/vi/aGCdLKXNF3w/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "3wxyN3z9PL4",
+   "title": "Starship - Nothing's Gonna Stop Us Now (Official Music Video) [HD]",
+   "duration": 268,
+   "imgUrl": "https://i.ytimg.com/vi/3wxyN3z9PL4/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "RP0_8J7uxhs",
+   "title": "Laura Branigan - Self Control (Official Music Video)",
+   "duration": 308,
+   "imgUrl": "https://i.ytimg.com/vi/RP0_8J7uxhs/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "eH3giaIzONA",
+   "title": "Whitney Houston - I Wanna Dance With Somebody (Who Loves Me) (Official 4K Video)",
+   "duration": 315,
+   "imgUrl": "https://i.ytimg.com/vi/eH3giaIzONA/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "oGpFcHTxjZs",
+   "title": "Tina Turner - What's Love Got To Do With It (Official Video) [HD]",
+   "duration": 227,
+   "imgUrl": "https://i.ytimg.com/vi/oGpFcHTxjZs/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "52iW3lcpK5M",
+   "title": "Madonna - Into The Groove (Official Video)",
+   "duration": 232,
+   "imgUrl": "https://i.ytimg.com/vi/52iW3lcpK5M/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "pIgZ7gMze7A",
+   "title": "Wham! - Wake Me Up Before You Go-Go (Official Video)",
+   "duration": 234,
+   "imgUrl": "https://i.ytimg.com/vi/pIgZ7gMze7A/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "PIb6AZdTr-A",
+   "title": "Cyndi Lauper - Girls Just Want To Have Fun (Official Video)",
+   "duration": 267,
+   "imgUrl": "https://i.ytimg.com/vi/PIb6AZdTr-A/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "79fzeNUqQbQ",
+   "title": "Madonna - Like A Prayer (Official Video)",
+   "duration": 338,
+   "imgUrl": "https://i.ytimg.com/vi/79fzeNUqQbQ/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "r3Pr1_v7hsw",
+   "title": "Foreigner - I Want To Know What Love Is (Official Music Video)",
+   "duration": 301,
+   "imgUrl": "https://i.ytimg.com/vi/r3Pr1_v7hsw/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "f4Mc-NYPHaQ",
+   "title": "Queen - I Want To Break Free (Official Video)",
+   "duration": 272,
+   "imgUrl": "https://i.ytimg.com/vi/f4Mc-NYPHaQ/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "zpzdgmqIHOQ",
+   "title": "Madonna - La Isla Bonita (Official Video)",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/zpzdgmqIHOQ/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "Zi_XLOBDo_Y",
+   "title": "Michael Jackson - Billie Jean (Official Video)",
+   "duration": 296,
+   "imgUrl": "https://i.ytimg.com/vi/Zi_XLOBDo_Y/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "YkADj0TPrJA",
+   "title": "Phil Collins - In The Air Tonight (Official Music Video) [HD Upgrade]",
+   "duration": 283,
+   "imgUrl": "https://i.ytimg.com/vi/YkADj0TPrJA/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "FTQbiNvZqaY",
+   "title": "Toto - Africa (Official HD Video)",
+   "duration": 272,
+   "imgUrl": "https://i.ytimg.com/vi/FTQbiNvZqaY/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "oRdxUFDoQe0",
+   "title": "Michael Jackson - Beat It (Official 4K Video)",
+   "duration": 299,
+   "imgUrl": "https://i.ytimg.com/vi/oRdxUFDoQe0/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "uPudE8nDog0",
+   "title": "The Human League - Don't You Want Me (Official Music Video)",
+   "duration": 207,
+   "imgUrl": "https://i.ytimg.com/vi/uPudE8nDog0/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "6p-lDYPR2P8",
+   "title": "Madonna - Material Girl (Official Video) [HD]",
+   "duration": 286,
+   "imgUrl": "https://i.ytimg.com/vi/6p-lDYPR2P8/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "OMOGaugKpzs",
+   "title": "The Police - Every Breath You Take (Official Music Video)",
+   "duration": 229,
+   "imgUrl": "https://i.ytimg.com/vi/OMOGaugKpzs/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "TvnYmWpD_T8",
+   "title": "Prince - Purple Rain (Official Video)",
+   "duration": 478,
+   "imgUrl": "https://i.ytimg.com/vi/TvnYmWpD_T8/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "r0qBaBb1Y-U",
+   "title": "Phil Collins - Sussudio (Official Music Video) [HD Upgrade]",
+   "duration": 318,
+   "imgUrl": "https://i.ytimg.com/vi/r0qBaBb1Y-U/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "dQw4w9WgXcQ",
+   "title": "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)",
+   "duration": 214,
+   "imgUrl": "https://i.ytimg.com/vi/dQw4w9WgXcQ/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "oJL-lCzEXgI",
+   "title": "Duran Duran - Hungry like the Wolf (Official Music Video)",
+   "duration": 223,
+   "imgUrl": "https://i.ytimg.com/vi/oJL-lCzEXgI/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "VbD_kBJc_gI",
+   "title": "David Bowie - Let's Dance (Official Video) [HD]",
+   "duration": 248,
+   "imgUrl": "https://i.ytimg.com/vi/VbD_kBJc_gI/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "a01QQZyl-_I",
+   "title": "Queen and David Bowie - Under Pressure (Official Video)",
+   "duration": 254,
+   "imgUrl": "https://i.ytimg.com/vi/a01QQZyl-_I/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "UG3VcCAlUgE",
+   "title": "Prince and the Revolution - When Doves Cry (Official Music Video)",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/UG3VcCAlUgE/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "2ySLmwsfP4Q",
+   "title": "Benjamin Orr - Stay the Night (Official Music Video)",
+   "duration": 268,
+   "imgUrl": "https://i.ytimg.com/vi/2ySLmwsfP4Q/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "BNirQXe8HOA",
+   "title": "Rufus and Chaka Khan - Ain't Nobody [HD Remaster] (Official Video)",
+   "duration": 202,
+   "imgUrl": "https://i.ytimg.com/vi/BNirQXe8HOA/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "opRRax4ph3E",
+   "title": "David Bowie & Mick Jagger - Dancing In The Street (Official Video) [4K]",
+   "duration": 181,
+   "imgUrl": "https://i.ytimg.com/vi/opRRax4ph3E/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "UJ1tBVtYOBc",
+   "title": "Nu Shooz - I Can't Wait (Official Music Video)",
+   "duration": 226,
+   "imgUrl": "https://i.ytimg.com/vi/UJ1tBVtYOBc/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "9GMjH1nR0ds",
+   "title": "New Order - Blue Monday 88 (Official Music Video)",
+   "duration": 248,
+   "imgUrl": "https://i.ytimg.com/vi/9GMjH1nR0ds/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "UbxUSsFXYo4",
+   "title": "Dolly Parton - 9 To 5 (Official Video)",
+   "duration": 154,
+   "imgUrl": "https://i.ytimg.com/vi/UbxUSsFXYo4/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "_aCAZNcTVeo",
+   "title": "Chicago - Hard Habit To Break (Official Music Video)",
+   "duration": 253,
+   "imgUrl": "https://i.ytimg.com/vi/_aCAZNcTVeo/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "wp43OdtAAkM",
+   "title": "Kate Bush - Running Up That Hill - Official Music Video",
+   "duration": 296,
+   "imgUrl": "https://i.ytimg.com/vi/wp43OdtAAkM/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "yQHhqDRn4_c",
+   "title": "peter cetera - glory of love (Video Official) HD",
+   "duration": 260,
+   "imgUrl": "https://i.ytimg.com/vi/yQHhqDRn4_c/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "WGU_4-5RaxU",
+   "title": "Blondie - Heart Of Glass",
+   "duration": 223,
+   "imgUrl": "https://i.ytimg.com/vi/WGU_4-5RaxU/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "cFH5JgyZK1I",
+   "title": "Talk Talk - It's My Life (Official Video)",
+   "duration": 242,
+   "imgUrl": "https://i.ytimg.com/vi/cFH5JgyZK1I/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "_6FBfAQ-NDE",
+   "title": "Depeche Mode - Just Can't Get Enough (Official Video)",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/_6FBfAQ-NDE/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "FIF7wKJb2iU",
+   "title": "George Benson - Give Me The Night (Official Music Video) [HD Remaster]",
+   "duration": 224,
+   "imgUrl": "https://i.ytimg.com/vi/FIF7wKJb2iU/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "GuJQSAiODqI",
+   "title": "Madonna - Vogue (Official Video)",
+   "duration": 294,
+   "imgUrl": "https://i.ytimg.com/vi/GuJQSAiODqI/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "YF1R0hc5Q2I",
+   "title": "Fleetwood Mac - Everywhere (Official Music Video) [HD]",
+   "duration": 223,
+   "imgUrl": "https://i.ytimg.com/vi/YF1R0hc5Q2I/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "iWa-6g-TbgI",
+   "title": "Eddie Murphy - Party All the Time (Official Video)",
+   "duration": 250,
+   "imgUrl": "https://i.ytimg.com/vi/iWa-6g-TbgI/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "6Cs3Pvmmv0E",
+   "title": "George Michael - Faith (Official Video)",
+   "duration": 224,
+   "imgUrl": "https://i.ytimg.com/vi/6Cs3Pvmmv0E/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "m3-hY-hlhBg",
+   "title": "Whitney Houston - How Will I Know (Official HD Video)",
+   "duration": 273,
+   "imgUrl": "https://i.ytimg.com/vi/m3-hY-hlhBg/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "52FFFWAPZpk",
+   "title": "Def Leppard - Pour some sugar on me (US version)",
+   "duration": 302,
+   "imgUrl": "https://i.ytimg.com/vi/52FFFWAPZpk/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "53LZ0-m-8Vg",
+   "title": "David Lee Roth - California Girls (Official Video) [HD]",
+   "duration": 277,
+   "imgUrl": "https://i.ytimg.com/vi/53LZ0-m-8Vg/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "rblt2EtFfC4",
+   "title": "Prince - 1999 (Official Video)",
+   "duration": 226,
+   "imgUrl": "https://i.ytimg.com/vi/rblt2EtFfC4/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "Fb2q141rMNE",
+   "title": "Talking Heads - This Must Be the Place (Naïve Melody) (Official Video)",
+   "duration": 292,
+   "imgUrl": "https://i.ytimg.com/vi/Fb2q141rMNE/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "9OFpfTd0EIs",
+   "title": "Billy Idol - Eyes Without A Face",
+   "duration": 295,
+   "imgUrl": "https://i.ytimg.com/vi/9OFpfTd0EIs/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "WpmILPAcRQo",
+   "title": "Dirty Dancing - Time of my Life (Final Dance) - High Quality",
+   "duration": 269,
+   "imgUrl": "https://i.ytimg.com/vi/WpmILPAcRQo/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "JmcA9LIIXWw",
+   "title": "Culture Club - Karma Chameleon (Official Music Video)",
+   "duration": 239,
+   "imgUrl": "https://i.ytimg.com/vi/JmcA9LIIXWw/mqdefault.jpg",
+   "genres": [
+    "80s"
+   ]
+  },
+  {
+   "youtubeId": "xwtdhWltSIg",
+   "title": "R.E.M. - Losing My Religion (Official HD Music Video)",
+   "duration": 294,
+   "imgUrl": "https://i.ytimg.com/vi/xwtdhWltSIg/mqdefault.jpg",
+   "genres": [
+    "80s",
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "XFkzRNyygfk",
+   "title": "Radiohead - Creep",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/XFkzRNyygfk/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "6NXnxTNIWkc",
+   "title": "4 Non Blondes - What's Up (Official Music Video)",
+   "duration": 293,
+   "imgUrl": "https://i.ytimg.com/vi/6NXnxTNIWkc/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "Y0pdQU87dc8",
+   "title": "Bryan Adams - (Everything I Do) I Do It For You",
+   "duration": 393,
+   "imgUrl": "https://i.ytimg.com/vi/Y0pdQU87dc8/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "SQCSxqScSVQ",
+   "title": "Coolio - Gangsta's Paradise (feat. L.V.) [Official 4K Music Video]",
+   "duration": 256,
+   "imgUrl": "https://i.ytimg.com/vi/SQCSxqScSVQ/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "QNJL6nfu__Q",
+   "title": "Michael Jackson - They Don't Care About Us",
+   "duration": 282,
+   "imgUrl": "https://i.ytimg.com/vi/QNJL6nfu__Q/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "3JWTaaS7LdU",
+   "title": "Whitney Houston - I Will Always Love You (Official 4K Video)",
+   "duration": 274,
+   "imgUrl": "https://i.ytimg.com/vi/3JWTaaS7LdU/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "HyrWd_gfQNQ",
+   "title": "Metallica - Nothing Else Matters (Official Music Video)",
+   "duration": 386,
+   "imgUrl": "https://i.ytimg.com/vi/HyrWd_gfQNQ/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "oKOtzIo-uYw",
+   "title": "Fugees - Killing Me Softly With His Song (Official Video)",
+   "duration": 254,
+   "imgUrl": "https://i.ytimg.com/vi/oKOtzIo-uYw/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "hwYORp81DtU",
+   "title": "The 046 - NEVER FALL (Prod. Sefru) [MUSIC VIDEO]",
+   "duration": 164,
+   "imgUrl": "https://i.ytimg.com/vi/hwYORp81DtU/mqdefault.jpg",
+   "genres": [
+    "90s",
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "C-u5WLJ9Yk4",
+   "title": "Britney Spears - ...Baby One More Time (Official Video)",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/C-u5WLJ9Yk4/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "6Ejga4kJUts",
+   "title": "The Cranberries - Zombie (Official Music Video)",
+   "duration": 308,
+   "imgUrl": "https://i.ytimg.com/vi/6Ejga4kJUts/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "1lyu1KKwC74",
+   "title": "The Verve - Bitter Sweet Symphony",
+   "duration": 276,
+   "imgUrl": "https://i.ytimg.com/vi/1lyu1KKwC74/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "vU05Eksc_iM",
+   "title": "Oasis - Wonderwall (Official HD Remastered Video)",
+   "duration": 278,
+   "imgUrl": "https://i.ytimg.com/vi/vU05Eksc_iM/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "7iNbnineUCI",
+   "title": "The Offspring - The Kids Aren't Alright (Official Music Video)",
+   "duration": 180,
+   "imgUrl": "https://i.ytimg.com/vi/7iNbnineUCI/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "FxYw0XPEoKE",
+   "title": "Whitney Houston - I Have Nothing (Official HD Video)",
+   "duration": 291,
+   "imgUrl": "https://i.ytimg.com/vi/FxYw0XPEoKE/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "TR3Vdo5etCQ",
+   "title": "No Doubt - Don't Speak (Official 4K Music Video)",
+   "duration": 301,
+   "imgUrl": "https://i.ytimg.com/vi/TR3Vdo5etCQ/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "G6Kspj3OO0s",
+   "title": "The Cranberries - Linger (4K Official Music Video)",
+   "duration": 275,
+   "imgUrl": "https://i.ytimg.com/vi/G6Kspj3OO0s/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "YHrYqrrtzv0",
+   "title": "Govana x Chronic Law - Feefa (Official Music Video)",
+   "duration": 191,
+   "imgUrl": "https://i.ytimg.com/vi/YHrYqrrtzv0/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "HEXWRTEbj1I",
+   "title": "Haddaway - What Is Love (Official 4K Video)",
+   "duration": 241,
+   "imgUrl": "https://i.ytimg.com/vi/HEXWRTEbj1I/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "fregObNcHC8",
+   "title": "Nirvana - The Man Who Sold The World (MTV Unplugged)",
+   "duration": 218,
+   "imgUrl": "https://i.ytimg.com/vi/fregObNcHC8/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "mzJj5-lubeM",
+   "title": "Red Hot Chili Peppers - Scar Tissue [Official Music Video] [HD UPGRADE]",
+   "duration": 221,
+   "imgUrl": "https://i.ytimg.com/vi/mzJj5-lubeM/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "HWjCStB6k4o",
+   "title": "Ace of Base - Happy Nation (Official Music Video)",
+   "duration": 212,
+   "imgUrl": "https://i.ytimg.com/vi/HWjCStB6k4o/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "d73tiBBzvFM",
+   "title": "Ace of Base - All That She Wants (Official Music Video)",
+   "duration": 214,
+   "imgUrl": "https://i.ytimg.com/vi/d73tiBBzvFM/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "kIDWgqDBNXA",
+   "title": "Christina Aguilera - Genie In A Bottle (Official Video)",
+   "duration": 217,
+   "imgUrl": "https://i.ytimg.com/vi/kIDWgqDBNXA/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "EScLmWJs82I",
+   "title": "Mr.President - Coco Jamboo (1996) [Official Video]",
+   "duration": 223,
+   "imgUrl": "https://i.ytimg.com/vi/EScLmWJs82I/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "x10U7NvY-Oc",
+   "title": "Ashlee Keating - FREAKY",
+   "duration": 187,
+   "imgUrl": "https://i.ytimg.com/vi/x10U7NvY-Oc/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "ZyhrYis509A",
+   "title": "Aqua - Barbie Girl (Official Music Video)",
+   "duration": 202,
+   "imgUrl": "https://i.ytimg.com/vi/ZyhrYis509A/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "XAi3VTSdTxU",
+   "title": "Michael Jackson - Earth Song (Official Video)",
+   "duration": 405,
+   "imgUrl": "https://i.ytimg.com/vi/XAi3VTSdTxU/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "1TO48Cnl66w",
+   "title": "Dido - Thank You (Official Video)",
+   "duration": 194,
+   "imgUrl": "https://i.ytimg.com/vi/1TO48Cnl66w/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "nPLV7lGbmT4",
+   "title": "Santana - Maria Maria (Official Video) ft. The Product G&B",
+   "duration": 261,
+   "imgUrl": "https://i.ytimg.com/vi/nPLV7lGbmT4/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "ImKY6TZEyrI",
+   "title": "Mazzy Star - Fade Into You (Official Music Video)",
+   "duration": 262,
+   "imgUrl": "https://i.ytimg.com/vi/ImKY6TZEyrI/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "FrLequ6dUdM",
+   "title": "TLC - No Scrubs (Official HD Video)",
+   "duration": 250,
+   "imgUrl": "https://i.ytimg.com/vi/FrLequ6dUdM/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "ZMtf_ouMTHw",
+   "title": "Culture Beat - Mr. Vain (Official Video)",
+   "duration": 236,
+   "imgUrl": "https://i.ytimg.com/vi/ZMtf_ouMTHw/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "SSbBvKaM6sk",
+   "title": "Blur - Song 2 (Official Music Video)",
+   "duration": 123,
+   "imgUrl": "https://i.ytimg.com/vi/SSbBvKaM6sk/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "UrIiLvg58SY",
+   "title": "Extreme - More Than Words (Official Music Video)",
+   "duration": 256,
+   "imgUrl": "https://i.ytimg.com/vi/UrIiLvg58SY/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "3WkutNQXPaI",
+   "title": "ZHU, HNTR - CALL ME BABY (SAY MY NAME)",
+   "duration": 177,
+   "imgUrl": "https://i.ytimg.com/vi/3WkutNQXPaI/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "jQY_QL_wvQU",
+   "title": "Michael Jackson - Will You Be There (Official Video - Upscaled)",
+   "duration": 218,
+   "imgUrl": "https://i.ytimg.com/vi/jQY_QL_wvQU/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "ZJL4UGSbeFg",
+   "title": "Shania Twain - Man! I Feel Like A Woman! (Official Music Video)",
+   "duration": 235,
+   "imgUrl": "https://i.ytimg.com/vi/ZJL4UGSbeFg/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "p47fEXGabaY",
+   "title": "Ricky Martin - Livin' La Vida Loca (Official HD Video)",
+   "duration": 223,
+   "imgUrl": "https://i.ytimg.com/vi/p47fEXGabaY/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "LKaXY4IdZ40",
+   "title": "Whitney Houston, Mariah Carey - When You Believe (Official HD Video)",
+   "duration": 299,
+   "imgUrl": "https://i.ytimg.com/vi/LKaXY4IdZ40/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "C3lWwBslWqg",
+   "title": "Sting - Desert Rose",
+   "duration": 284,
+   "imgUrl": "https://i.ytimg.com/vi/C3lWwBslWqg/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "YP3W-E0OamU",
+   "title": "Michael Jackson - Black or White (Single Version)",
+   "duration": 199,
+   "imgUrl": "https://i.ytimg.com/vi/YP3W-E0OamU/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "9ACakK-spaU",
+   "title": "Jade - Don't Walk Away (Official Music Video)",
+   "duration": 270,
+   "imgUrl": "https://i.ytimg.com/vi/9ACakK-spaU/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "NdYWuo9OFAw",
+   "title": "Goo Goo Dolls - Goo Goo Dolls – Iris [Official Music Video] [4K Remaster]",
+   "duration": 216,
+   "imgUrl": "https://i.ytimg.com/vi/NdYWuo9OFAw/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "nZXRV4MezEw",
+   "title": "Cher - Believe (Official Music Video) [4K Remaster]",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/nZXRV4MezEw/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "_JZom_gVfuw",
+   "title": "The Notorious B.I.G. - Juicy (Official Video) [4K]",
+   "duration": 253,
+   "imgUrl": "https://i.ytimg.com/vi/_JZom_gVfuw/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "Jne9t8sHpUc",
+   "title": "Alanis Morissette - Ironic (Official 4K Music Video)",
+   "duration": 247,
+   "imgUrl": "https://i.ytimg.com/vi/Jne9t8sHpUc/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "gJLIiF15wjQ",
+   "title": "Spice Girls - Wannabe (Official Music Video)",
+   "duration": 236,
+   "imgUrl": "https://i.ytimg.com/vi/gJLIiF15wjQ/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "6M6samPEMpM",
+   "title": "Backstreet Boys - Everybody (Backstreet's Back) (Official HD Video)",
+   "duration": 363,
+   "imgUrl": "https://i.ytimg.com/vi/6M6samPEMpM/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "fPO76Jlnz6c",
+   "title": "Coolio - Gangsta's Paradise (feat. L.V.) [Official Music Video]",
+   "duration": 257,
+   "imgUrl": "https://i.ytimg.com/vi/fPO76Jlnz6c/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "HAkHqYlqops",
+   "title": "Matchbox Twenty - Push (Official Video) [HD Remaster]",
+   "duration": 246,
+   "imgUrl": "https://i.ytimg.com/vi/HAkHqYlqops/mqdefault.jpg",
+   "genres": [
+    "90s"
+   ]
+  },
+  {
+   "youtubeId": "jpwnBE_fqH8",
+   "title": "אודיה - פאפית (Prod. By Triangle)",
+   "duration": 191,
+   "imgUrl": "https://i.ytimg.com/vi/jpwnBE_fqH8/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "W5zhEum4eRU",
+   "title": "דרך העושים מאהבה - Ishay Ribo feat. Zusha",
+   "duration": 195,
+   "imgUrl": "https://i.ytimg.com/vi/W5zhEum4eRU/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "eaqW5eQXTdM",
+   "title": "עדן חסון & אופק אדנק & אגם בוחבוט - איך שהיא רוקדת (Prod. By Nuri)",
+   "duration": 157,
+   "imgUrl": "https://i.ytimg.com/vi/eaqW5eQXTdM/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "8kjAA-kDhv8",
+   "title": "מור  - מטריקס (Prod. By Jo Cohen)",
+   "duration": 178,
+   "imgUrl": "https://i.ytimg.com/vi/8kjAA-kDhv8/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "VFH6mJHFILc",
+   "title": "אודיה - עשר רמות מעליו (Prod. By Matan Dror)",
+   "duration": 161,
+   "imgUrl": "https://i.ytimg.com/vi/VFH6mJHFILc/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "6EvjmgtR2rI",
+   "title": "פאר טסי - רוז (PROD. BY TALISMAN & MARKO)",
+   "duration": 224,
+   "imgUrl": "https://i.ytimg.com/vi/6EvjmgtR2rI/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "rgSvk335zis",
+   "title": "ששון איפרם שאולוב  -  תמיד אוהב אותי  Prod. By Eli Keshet & Shai Reuveni (קאבר)",
+   "duration": 185,
+   "imgUrl": "https://i.ytimg.com/vi/rgSvk335zis/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "Rpn5s235RTk",
+   "title": "איתי לוי - מערב ראשון (Prod. By Maor Shitrit)",
+   "duration": 207,
+   "imgUrl": "https://i.ytimg.com/vi/Rpn5s235RTk/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "Ki94rmDMoPk",
+   "title": "אם את כבר הולכת - נדב חנציס (Prod. By Natan)",
+   "duration": 206,
+   "imgUrl": "https://i.ytimg.com/vi/Ki94rmDMoPk/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "Asq50Vn5NpQ",
+   "title": "קליפ רשמי - צועד מחדש / Mamish feat. Tom Gefen",
+   "duration": 205,
+   "imgUrl": "https://i.ytimg.com/vi/Asq50Vn5NpQ/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "AZMuSrWcsEg",
+   "title": "אושר כהן - מנגן ושר (prod by Avi Gutman)",
+   "duration": 205,
+   "imgUrl": "https://i.ytimg.com/vi/AZMuSrWcsEg/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "Iay1xdXljb4",
+   "title": "פאר טסי - מה יהיה מחר (Prod.by Matan Dror)",
+   "duration": 188,
+   "imgUrl": "https://i.ytimg.com/vi/Iay1xdXljb4/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "fVMihvd4Xzs",
+   "title": "עומר אדם - מלכת הדור  (Prod.By- Gal Adam & Ilay Sidi)",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/fVMihvd4Xzs/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "psKClFBw5S4",
+   "title": "אושר כהן - פלסטרים",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/psKClFBw5S4/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "Jw02uPan7RU",
+   "title": "עומר אדם - רק שלך (By Osher Cohen)",
+   "duration": 236,
+   "imgUrl": "https://i.ytimg.com/vi/Jw02uPan7RU/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "INKpPFwOQLY",
+   "title": "אושר כהן - כולם גנבים (Prod. By Nuri)",
+   "duration": 247,
+   "imgUrl": "https://i.ytimg.com/vi/INKpPFwOQLY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "dFqAtitDNvs",
+   "title": "עומר אדם, אודיה, שרק - צמוד צמוד  (Prod. By Omri Dehan x Eliran Eliyahu)",
+   "duration": 163,
+   "imgUrl": "https://i.ytimg.com/vi/dFqAtitDNvs/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "h3iqvIWAfck",
+   "title": "אושר כהן ונועה קירל - אין אותי",
+   "duration": 217,
+   "imgUrl": "https://i.ytimg.com/vi/h3iqvIWAfck/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "isCbysjdcQ0",
+   "title": "עומר אדם - לילות וקללות (Prod. By Bleu)",
+   "duration": 210,
+   "imgUrl": "https://i.ytimg.com/vi/isCbysjdcQ0/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "mM324lynV58",
+   "title": "עדן בן זקן  - חיפשתי אותו בנרות (Prod. By Moshe & Ofek)",
+   "duration": 220,
+   "imgUrl": "https://i.ytimg.com/vi/mM324lynV58/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "oioqaYWt2IY",
+   "title": "Vi City - Icyy (sped up) ft. Ari Stylez, Phoinix Keyz & Mike J",
+   "duration": 190,
+   "imgUrl": "https://i.ytimg.com/vi/oioqaYWt2IY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "L5WSsFFElvw",
+   "title": "עומר אדם - הערוץ הרשמי - עומר אדם – תהום (Prod.by Guy Dan & Shrek & Tzukush)",
+   "duration": 186,
+   "imgUrl": "https://i.ytimg.com/vi/L5WSsFFElvw/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "4GEPbc8Qeac",
+   "title": "אושר כהן - באמת של האמת (Prod. By Jo Cohen)",
+   "duration": 190,
+   "imgUrl": "https://i.ytimg.com/vi/4GEPbc8Qeac/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "_QvqhSbvzdE",
+   "title": "עומר אדם - אקדח  (Prod. By Moshe&Ofek)",
+   "duration": 267,
+   "imgUrl": "https://i.ytimg.com/vi/_QvqhSbvzdE/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "J-q28gVKEcA",
+   "title": "אודיה - את לא יודעת כמה שאני אוהב אותך",
+   "duration": 203,
+   "imgUrl": "https://i.ytimg.com/vi/J-q28gVKEcA/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "TPs0Fbw1-WY",
+   "title": "עומר אדם - טקילה - (Prod By. Bleu)",
+   "duration": 161,
+   "imgUrl": "https://i.ytimg.com/vi/TPs0Fbw1-WY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "mv_JuLI-8lk",
+   "title": "פאר טסי - עוף מוזר (Prod. By TALISMAN & MARKO)",
+   "duration": 208,
+   "imgUrl": "https://i.ytimg.com/vi/mv_JuLI-8lk/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "NeD0QwiLkdY",
+   "title": "עומר אדם - הערוץ הרשמי - עומר אדם – השיר שאת אהבת   (Prod. By Bleu)",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/NeD0QwiLkdY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "s9mZPnWJS1U",
+   "title": "ששון איפרם שאולוב - עולם בשני צבעים (Prod. By Matan Dror)",
+   "duration": 208,
+   "imgUrl": "https://i.ytimg.com/vi/s9mZPnWJS1U/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "dNQoTRUNQuU",
+   "title": "אושר כהן - לופ",
+   "duration": 169,
+   "imgUrl": "https://i.ytimg.com/vi/dNQoTRUNQuU/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "Uo3krwRz-L4",
+   "title": "עומר אדם - ואיך שלא (קאבר) (Prod. By Guy Dan)",
+   "duration": 202,
+   "imgUrl": "https://i.ytimg.com/vi/Uo3krwRz-L4/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "upYVC1W4KeI",
+   "title": "אודיה - בן אדם  (Prod. by Navi)",
+   "duration": 197,
+   "imgUrl": "https://i.ytimg.com/vi/upYVC1W4KeI/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "OAcuQp-lzhw",
+   "title": "סטטיק - צ'יק צ'ק (Prod. by Jordi)",
+   "duration": 136,
+   "imgUrl": "https://i.ytimg.com/vi/OAcuQp-lzhw/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "Dl4RKBYRUxQ",
+   "title": "פאר טסי - היא לא יודעת למה (Prod. By Matan Dror)",
+   "duration": 237,
+   "imgUrl": "https://i.ytimg.com/vi/Dl4RKBYRUxQ/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "N7zMIrriszM",
+   "title": "עומר אדם - עברנו הכל (Prod. By Gal Adam & Ilay Sidi)",
+   "duration": 199,
+   "imgUrl": "https://i.ytimg.com/vi/N7zMIrriszM/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "_aAE56KOPtI",
+   "title": "אודיה - אם אתה שלי (Prod. By Matan Dror)",
+   "duration": 185,
+   "imgUrl": "https://i.ytimg.com/vi/_aAE56KOPtI/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "n3TRBvyQc_0",
+   "title": "אושר כהן - ה' יברך אותך",
+   "duration": 231,
+   "imgUrl": "https://i.ytimg.com/vi/n3TRBvyQc_0/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "yBDyZT-5bx8",
+   "title": "איתי לוי - חולה ירח (Prod. by Navi)",
+   "duration": 192,
+   "imgUrl": "https://i.ytimg.com/vi/yBDyZT-5bx8/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "j7epQOXchJQ",
+   "title": "עדן בן זקן - ילד מסוכן",
+   "duration": 188,
+   "imgUrl": "https://i.ytimg.com/vi/j7epQOXchJQ/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "9rfjuQDKj-Y",
+   "title": "אודיה - ואן ד'אם (Prod. By Matan Dror & Gal Adam)",
+   "duration": 182,
+   "imgUrl": "https://i.ytimg.com/vi/9rfjuQDKj-Y/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "L9C9WiBBeRk",
+   "title": "MIRA - Love Again (Lyric Video)",
+   "duration": 167,
+   "imgUrl": "https://i.ytimg.com/vi/L9C9WiBBeRk/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "5Gp8iKD0mZg",
+   "title": "איתי לוי & ששון איפרם שאולוב - התקדמתי ממך (Prod. By Maor Shitrit)",
+   "duration": 208,
+   "imgUrl": "https://i.ytimg.com/vi/5Gp8iKD0mZg/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "pwXHKj1C7hY",
+   "title": "אודיה - עובד בכפר (Prod. By Maor Shitrit)",
+   "duration": 183,
+   "imgUrl": "https://i.ytimg.com/vi/pwXHKj1C7hY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "K4FBXimWpxk",
+   "title": "איתי לוי - מרכז תל אביב (Prod By Bleu)",
+   "duration": 219,
+   "imgUrl": "https://i.ytimg.com/vi/K4FBXimWpxk/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "aYGd4HOend4",
+   "title": "התקווה 6 - גיבורי על",
+   "duration": 188,
+   "imgUrl": "https://i.ytimg.com/vi/aYGd4HOend4/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "2xYCV42G0H8",
+   "title": "עמיר בניון וששון איפרם שאולוב - לאבא שלי יש סולם | מתוך פרויקט \"ותן חלקנו\"",
+   "duration": 230,
+   "imgUrl": "https://i.ytimg.com/vi/2xYCV42G0H8/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "XpzGJUKANVw",
+   "title": "אודיה - חולמת (Prod. by Matan Dror)",
+   "duration": 192,
+   "imgUrl": "https://i.ytimg.com/vi/XpzGJUKANVw/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "r84wVQccj38",
+   "title": "אייל גולן - שכחתי מזמן (Prod. by Yaaqov Lamay)",
+   "duration": 263,
+   "imgUrl": "https://i.ytimg.com/vi/r84wVQccj38/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "K8TzFUz6VA0",
+   "title": "אושר כהן - אין כבוד (Prod. by Avi Gutman)",
+   "duration": 220,
+   "imgUrl": "https://i.ytimg.com/vi/K8TzFUz6VA0/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "xjsrJa3oNFY",
+   "title": "אופק אדנק - נתתי לך בית (Prod. By Nuri)",
+   "duration": 184,
+   "imgUrl": "https://i.ytimg.com/vi/xjsrJa3oNFY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "nBtcliQoNu0",
+   "title": "מאיה דדון - שוחה לי בעצב (Prod. By Jo Cohen)",
+   "duration": 202,
+   "imgUrl": "https://i.ytimg.com/vi/nBtcliQoNu0/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "wyFfiEwpgtI",
+   "title": "אושר כהן - דאון",
+   "duration": 189,
+   "imgUrl": "https://i.ytimg.com/vi/wyFfiEwpgtI/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "zWT1gBrngfY",
+   "title": "עדן בן זקן וששון איפרם שאולוב - מחול (Prod. By Bleu)",
+   "duration": 205,
+   "imgUrl": "https://i.ytimg.com/vi/zWT1gBrngfY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "yxLcAba6W1E",
+   "title": "מור - לא קונה אותי (Prod. By Dror Mizrachi & Aviv Peretz)",
+   "duration": 176,
+   "imgUrl": "https://i.ytimg.com/vi/yxLcAba6W1E/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "zIbT9_TKZKo",
+   "title": "אייל גולן - בודד בעיר הגדולה (by OFFIR MALOL)",
+   "duration": 225,
+   "imgUrl": "https://i.ytimg.com/vi/zIbT9_TKZKo/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "XpXcS3RpuuY",
+   "title": "מור - תאהב אותי ככה (Prod. By Jo Cohen)",
+   "duration": 165,
+   "imgUrl": "https://i.ytimg.com/vi/XpXcS3RpuuY/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "ekwqKS4YxHQ",
+   "title": "איתי לוי - [08] (Prod. By Nuri)",
+   "duration": 212,
+   "imgUrl": "https://i.ytimg.com/vi/ekwqKS4YxHQ/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "tUqxdanyPl8",
+   "title": "מור - אולפנה של צביה (Prod. By Jo Cohen)",
+   "duration": 204,
+   "imgUrl": "https://i.ytimg.com/vi/tUqxdanyPl8/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  },
+  {
+   "youtubeId": "4DbqBFPv1aE",
+   "title": "חנן בן ארי ופאר טסי - הלוואי",
+   "duration": 230,
+   "imgUrl": "https://i.ytimg.com/vi/4DbqBFPv1aE/mqdefault.jpg",
+   "genres": [
+    "israeli"
+   ]
+  }
+ ]
+}

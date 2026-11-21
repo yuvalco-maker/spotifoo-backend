@@ -81,15 +81,23 @@ async function remove(userId) {
 
 async function update(user) {
     try {
-        // peek only updatable properties
-        const userToSave = {
-            _id: ObjectId.createFromHexString(user._id), // needed for the returnd obj
-            fullname: user.fullname,
-            score: user.score,
-        }
+        // only the profile's fields - never the username / password / isAdmin
+        const fieldsToSave = {}
+        if (user.fullname) fieldsToSave.fullname = user.fullname
+        if ('imgUrl' in user) fieldsToSave.imgUrl = user.imgUrl
+        if ('score' in user) fieldsToSave.score = user.score
+
+        const _id = ObjectId.createFromHexString(user._id)
         const collection = await dbService.getCollection('user')
-        await collection.updateOne({ _id: userToSave._id }, { $set: userToSave })
-        return userToSave
+        const savedUser = await collection.findOneAndUpdate({ _id }, { $set: fieldsToSave }, { returnDocument: 'after' })
+        delete savedUser.password
+
+        // a new name shows on the playlists they made too
+        if (fieldsToSave.fullname) {
+            const stations = await dbService.getCollection('station')
+            await stations.updateMany({ 'createdBy._id': user._id }, { $set: { 'createdBy.fullname': fieldsToSave.fullname } })
+        }
+        return savedUser
     } catch (err) {
         logger.error(`cannot update user ${user._id}`, err)
         throw err

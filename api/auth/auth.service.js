@@ -2,6 +2,7 @@ import Cryptr from 'cryptr'
 import bcrypt from 'bcrypt'
 
 import { userService } from '../user/user.service.js'
+import { stationService } from '../station/station.service.js'
 import { logger } from '../../services/logger.service.js'
 
 const cryptr = new Cryptr(process.env.SECRET || 'Secret-Puk-1234')
@@ -19,9 +20,9 @@ async function login(username, password) {
 	const user = await userService.getByUsername(username)
 	if (!user) return Promise.reject('Invalid username or password')
 
-	// TODO: un-comment for real login
-	// const match = await bcrypt.compare(password, user.password)
-	// if (!match) return Promise.reject('Invalid username or password')
+	// the password typed vs the hashed one saved at signup
+	const match = await bcrypt.compare(password, user.password)
+	if (!match) return Promise.reject('Invalid username or password')
 
 	delete user.password
 	user._id = user._id.toString()
@@ -38,7 +39,11 @@ async function signup({ username, password, fullname, imgUrl, isAdmin }) {
 	if (userExist) return Promise.reject('Username already taken')
 
 	const hash = await bcrypt.hash(password, saltRounds)
-	return userService.add({ username, password: hash, fullname, imgUrl, isAdmin })
+	const user = await userService.add({ username, password: hash, fullname, imgUrl, isAdmin })
+
+	// every user has their own Liked Songs - made now, so it's there from the first login
+	await stationService.addLikedStation({ _id: user._id.toString(), fullname: user.fullname })
+	return user
 }
 
 function getLoginToken(user) {

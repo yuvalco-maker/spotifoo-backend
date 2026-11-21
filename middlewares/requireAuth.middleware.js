@@ -14,6 +14,13 @@ export function requireAuth(req, res, next) {
 	next()
 }
 
+// the logged-in user on req if there is one - logged out is fine too (a route that answers differently for each)
+export function optionalAuth(req, res, next) {
+	const { loggedinUser } = asyncLocalStorage.getStore()
+	req.loggedinUser = loggedinUser
+	next()
+}
+
 export function requireAdmin(req, res, next) {
 	const { loggedinUser } = asyncLocalStorage.getStore()
     

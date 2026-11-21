@@ -10,11 +10,27 @@ export async function getStations(req, res) {
             sortDir: req.query.sortDir || 1,
 			pageIdx: req.query.pageIdx,
 		}
+		// ?inLibrary=true - Your Library: only for a logged-in user, and only theirs
+		if (req.query.inLibrary === 'true') {
+			if (!req.loggedinUser) return res.json([])
+			filterBy.libraryOf = req.loggedinUser._id
+		}
 		const stations = await stationService.query(filterBy)
 		res.json(stations)
 	} catch (err) {
 		logger.error('Failed to get stations', err)
 		res.status(400).send({ err: 'Failed to get stations' })
+	}
+}
+
+// GET /api/station/liked - the logged-in user's Liked Songs
+export async function getLikedStation(req, res) {
+	try {
+		const station = await stationService.getLikedStation(req.loggedinUser._id)
+		res.json(station)
+	} catch (err) {
+		logger.error('Failed to get liked songs', err)
+		res.status(404).send({ err: 'No Liked Songs' })
 	}
 }
 
@@ -29,15 +45,10 @@ export async function getStationById(req, res) {
 	}
 }
 
+// POST /api/station - a new empty "My Playlist #N" for the logged-in user
 export async function addStation(req, res) {
-	const { loggedinUser, body } = req
-	const station = {
-		name: body.name,
-		tags: body.tags
-	}
 	try {
-		station.createdBy = loggedinUser
-		const addedStation = await stationService.add(station)
+		const addedStation = await stationService.create(req.loggedinUser)
 		res.json(addedStation)
 	} catch (err) {
 		logger.error('Failed to add station', err)
@@ -45,21 +56,48 @@ export async function addStation(req, res) {
 	}
 }
 
+// PUT /api/station/:id - the owner saves their playlist (the service checks it's theirs)
 export async function updateStation(req, res) {
-	const { loggedinUser, body: station } = req
-    const { _id: userId, isAdmin } = loggedinUser
-
-    if(!isAdmin && station.createdBy._id !== userId) {
-        res.status(403).send('Not your station...')
-        return
-    }
-
 	try {
-		const updatedStation = await stationService.update(station)
+		const station = { ...req.body, _id: req.params.id }
+		const updatedStation = await stationService.update(station, req.loggedinUser)
 		res.json(updatedStation)
 	} catch (err) {
 		logger.error('Failed to update station', err)
-		res.status(400).send({ err: 'Failed to update station' })
+		res.status(403).send({ err: 'Failed to update station' })
+	}
+}
+
+// POST /api/station/:id/library - add to / remove from Your Library
+export async function toggleStationInLibrary(req, res) {
+	try {
+		const station = await stationService.toggleInLibrary(req.params.id, req.loggedinUser)
+		res.json(station)
+	} catch (err) {
+		logger.error('Failed to toggle station in library', err)
+		res.status(400).send({ err: 'Failed to update Your Library' })
+	}
+}
+
+// POST /api/station/:id/played - "recently played"
+export async function markStationPlayed(req, res) {
+	try {
+		const playedAt = await stationService.markPlayed(req.params.id)
+		res.json({ playedAt })
+	} catch (err) {
+		logger.error('Failed to mark station played', err)
+		res.status(400).send({ err: 'Failed to mark station played' })
+	}
+}
+
+// GET /api/station/with-song/:youtubeId - ids of the user's playlists that have this song
+export async function getStationIdsWithSong(req, res) {
+	try {
+		const ids = await stationService.getStationIdsWithSong(req.params.youtubeId, req.loggedinUser._id)
+		res.json(ids)
+	} catch (err) {
+		logger.error('Failed to get stations with song', err)
+		res.status(400).send({ err: 'Failed to get stations with song' })
 	}
 }
 

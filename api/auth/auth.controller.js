@@ -13,7 +13,7 @@ export async function login(req, res) {
 		res.json(user)
 	} catch (err) {
 		logger.error('Failed to Login ' + err)
-		res.status(401).send({ err: 'Failed to Login' })
+		res.status(401).send({ err: 'Incorrect username or password.' })
 	}
 }
 
@@ -35,7 +35,8 @@ export async function signup(req, res) {
 		res.json(user)
 	} catch (err) {
 		logger.error('Failed to signup ' + err)
-		res.status(400).send({ err: 'Failed to signup' })
+		const reason = err === 'Username already taken' ? 'This username is already taken.' : 'Failed to signup'
+		res.status(400).send({ err: reason })
 	}
 }
 

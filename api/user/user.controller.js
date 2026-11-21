@@ -1,3 +1,4 @@
+import { authService } from '../auth/auth.service.js'
 import {userService} from './user.service.js'
 import {logger} from '../../services/logger.service.js'
 import {socketService} from '../../services/socket.service.js'
@@ -36,10 +37,17 @@ export async function deleteUser(req, res) {
     }
 }
 
+// PUT /api/user/:id - your profile (name, photo). only yourself (or an admin)
 export async function updateUser(req, res) {
     try {
-        const user = req.body
-        const savedUser = await userService.update(user)
+        const { loggedinUser } = req
+        if (loggedinUser._id !== req.params.id && !loggedinUser.isAdmin) return res.status(403).send({ err: 'Not your profile' })
+
+        const savedUser = await userService.update({ ...req.body, _id: req.params.id })
+        // the login cookie holds the name too - a new one, so what's created from now on gets the new name
+        if (loggedinUser._id === req.params.id) {
+            res.cookie('loginToken', authService.getLoginToken(savedUser), { sameSite: 'None', secure: true })
+        }
         res.send(savedUser)
     } catch (err) {
         logger.error('Failed to update user', err)

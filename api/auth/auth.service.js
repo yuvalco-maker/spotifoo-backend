@@ -29,7 +29,9 @@ async function login(username, password) {
 	return user
 }
 
-async function signup({ username, password, fullname, imgUrl, isAdmin }) {
+// isAdmin is never taken from the request - anyone could send isAdmin: true and become an admin.
+// admins are made by hand (in the database)
+async function signup({ username, password, fullname, imgUrl }) {
 	const saltRounds = 10
 
 	logger.debug(`auth.service - signup with username: ${username}, fullname: ${fullname}`)
@@ -39,7 +41,7 @@ async function signup({ username, password, fullname, imgUrl, isAdmin }) {
 	if (userExist) return Promise.reject('Username already taken')
 
 	const hash = await bcrypt.hash(password, saltRounds)
-	const user = await userService.add({ username, password: hash, fullname, imgUrl, isAdmin })
+	const user = await userService.add({ username, password: hash, fullname, imgUrl })
 
 	// every user has their own Liked Songs - made now, so it's there from the first login
 	await stationService.addLikedStation({ _id: user._id.toString(), fullname: user.fullname })

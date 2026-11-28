@@ -99,7 +99,7 @@ async function add(user) {
 			password: user.password,
 			fullname: user.fullname,
 			imgUrl: user.imgUrl,
-			isAdmin: user.isAdmin,
+			isAdmin: false,   // never from the caller - see auth.service signup
 			likedStationIds: [],
 			likedSongIds: [],
 		}

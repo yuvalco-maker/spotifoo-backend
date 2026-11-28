@@ -73,7 +73,6 @@ async function update(user) {
         const fieldsToSave = {}
         if (user.fullname) fieldsToSave.fullname = user.fullname
         if ('imgUrl' in user) fieldsToSave.imgUrl = user.imgUrl
-        if ('score' in user) fieldsToSave.score = user.score
 
         const _id = ObjectId.createFromHexString(user._id)
         const collection = await dbService.getCollection('user')
@@ -101,7 +100,6 @@ async function add(user) {
 			fullname: user.fullname,
 			imgUrl: user.imgUrl,
 			isAdmin: user.isAdmin,
-			score: 100,
 			likedStationIds: [],
 			likedSongIds: [],
 		}
@@ -126,9 +124,6 @@ function _buildCriteria(filterBy) {
 				fullname: txtCriteria,
 			},
 		]
-	}
-	if (filterBy.minBalance) {
-		criteria.score = { $gte: filterBy.minBalance }
 	}
 	return criteria
 }

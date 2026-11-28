@@ -126,32 +126,3 @@ export async function removeStation(req, res) {
 		res.status(400).send({ err: 'Failed to remove station' })
 	}
 }
-
-export async function addStationMsg(req, res) {
-	const { loggedinUser } = req
-
-	try {
-		const stationId = req.params.id
-		const msg = {
-			txt: req.body.txt,
-			by: loggedinUser,
-		}
-		const savedMsg = await stationService.addStationMsg(stationId, msg)
-		res.json(savedMsg)
-	} catch (err) {
-		logger.error('Failed to add station msg', err)
-		res.status(400).send({ err: 'Failed to add station msg' })
-	}
-}
-
-export async function removeStationMsg(req, res) {
-	try {
-		const { id: stationId, msgId } = req.params
-
-		const removedId = await stationService.removeStationMsg(stationId, msgId)
-		res.send(removedId)
-	} catch (err) {
-		logger.error('Failed to remove station msg', err)
-		res.status(400).send({ err: 'Failed to remove station msg' })
-	}
-}

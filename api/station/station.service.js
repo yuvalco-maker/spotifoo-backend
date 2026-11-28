@@ -1,7 +1,6 @@
 import { ObjectId } from 'mongodb'
 
 import { logger } from '../../services/logger.service.js'
-import { makeId } from '../../services/util.service.js'
 import { dbService } from '../../services/db.service.js'
 import { asyncLocalStorage } from '../../services/als.service.js'
 
@@ -13,8 +12,6 @@ export const stationService = {
 	getById,
 	add,
 	update,
-	addStationMsg,
-	removeStationMsg,
 	getLikedStation,
 	addLikedStation,
 	create,
@@ -27,7 +24,7 @@ export const stationService = {
 const EDITABLE_FIELDS = ['name', 'description', 'imgUrl', 'hasCustomImg', 'songs', 'tags']
 const PLACEHOLDER_IMG = '/img/playlist-placeholder.svg'
 
-// the playlists list (home, library, profile...) - without their songs and msgs, like the frontend's local query:
+// the playlists list (home, library, profile...) - without their songs, like the frontend's local query:
 // the list stays small, a playlist's page gets the full one from getById
 async function query(filterBy = { txt: '' }) {
 	try {
@@ -35,7 +32,7 @@ async function query(filterBy = { txt: '' }) {
 		const sort = _buildSort(filterBy)
 
 		const collection = await dbService.getCollection('station')
-		var stationCursor = await collection.find(criteria, { sort, projection: { songs: 0, msgs: 0 } })
+		var stationCursor = await collection.find(criteria, { sort, projection: { songs: 0 } })
 
 		if (filterBy.pageIdx !== undefined) {
 			stationCursor.skip(filterBy.pageIdx * PAGE_SIZE).limit(PAGE_SIZE)
@@ -81,7 +78,6 @@ async function create(loggedinUser) {
 			playedAt: now,
 			likedByUsers: [],
 			songs: [],
-			msgs: [],
 		})
 	} catch (err) {
 		logger.error('cannot create station', err)
@@ -150,7 +146,6 @@ async function addLikedStation(miniUser) {
 		playedAt: now,
 		likedByUsers: [],
 		songs: [],
-		msgs: [],
 	})
 }
 
@@ -222,35 +217,6 @@ async function update(station, loggedinUser) {
 		return savedStation
 	} catch (err) {
 		logger.error(`cannot update station ${station._id}`, err)
-		throw err
-	}
-}
-
-async function addStationMsg(stationId, msg) {
-	try {
-		const criteria = { _id: ObjectId.createFromHexString(stationId) }
-		msg.id = makeId()
-
-		const collection = await dbService.getCollection('station')
-		await collection.updateOne(criteria, { $push: { msgs: msg } })
-
-		return msg
-	} catch (err) {
-		logger.error(`cannot add station msg ${stationId}`, err)
-		throw err
-	}
-}
-
-async function removeStationMsg(stationId, msgId) {
-	try {
-		const criteria = { _id: ObjectId.createFromHexString(stationId) }
-
-		const collection = await dbService.getCollection('station')
-		await collection.updateOne(criteria, { $pull: { msgs: { id: msgId } } })
-
-		return msgId
-	} catch (err) {
-		logger.error(`cannot remove station msg ${stationId}`, err)
 		throw err
 	}
 }

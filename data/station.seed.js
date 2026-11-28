@@ -124,7 +124,6 @@ export function getSeedStations() {
             playedAt,
             likedByUsers: [],
             songs,
-            msgs: [],
         }
     })
 }

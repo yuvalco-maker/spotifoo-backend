@@ -3,7 +3,7 @@ import express from 'express'
 import { requireAuth, optionalAuth } from '../../middlewares/requireAuth.middleware.js'
 import { log } from '../../middlewares/logger.middleware.js'
 
-import { getStations, getLikedStation, getStationIdsWithSong, toggleStationInLibrary, markStationPlayed, getStationById, addStation, updateStation, removeStation, addStationMsg, removeStationMsg } from './station.controller.js'
+import { getStations, getLikedStation, getStationIdsWithSong, toggleStationInLibrary, markStationPlayed, getStationById, addStation, updateStation, removeStation } from './station.controller.js'
 
 const router = express.Router()
 
@@ -21,7 +21,5 @@ router.put('/:id', requireAuth, updateStation)
 router.delete('/:id', requireAuth, removeStation)
 // router.delete('/:id', requireAuth, requireAdmin, removeStation)
 
-router.post('/:id/msg', requireAuth, addStationMsg)
-router.delete('/:id/msg/:msgId', requireAuth, removeStationMsg)
 
 export const stationRoutes = router

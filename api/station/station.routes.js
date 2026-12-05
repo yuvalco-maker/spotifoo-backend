@@ -15,7 +15,7 @@ router.get('/liked', log, requireAuth, getLikedStation)   // before '/:id' - els
 router.get('/with-song/:youtubeId', log, requireAuth, getStationIdsWithSong)
 router.get('/:id', log, getStationById)
 router.post('/:id/library', log, requireAuth, toggleStationInLibrary)
-router.post('/:id/played', log, markStationPlayed)
+router.post('/:id/played', log, optionalAuth, markStationPlayed)   // optionalAuth: whose recents
 router.post('/', log, requireAuth, addStation)
 router.put('/:id', requireAuth, updateStation)
 router.delete('/:id', requireAuth, removeStation)

@@ -26,20 +26,23 @@ const PLACEHOLDER_IMG = '/img/playlist-placeholder.svg'
 
 // the playlists list (home, library, profile...) - without their songs, like the frontend's local query:
 // the list stays small, a playlist's page gets the full one from getById
-async function query(filterBy = { txt: '' }) {
+// playedAt on each one: when the LOGGED-IN user last played it (their user's recentlyPlayed) - 0 = never / logged out.
+// Spotify's recents are per account, so there's no shared "played" time on the playlists themselves
+async function query(filterBy = { txt: '' }, userId = null) {
 	try {
 		const criteria = _buildCriteria(filterBy)
 		const sort = _buildSort(filterBy)
 
 		const collection = await dbService.getCollection('station')
-		var stationCursor = await collection.find(criteria, { sort, projection: { songs: 0 } })
+		var stationCursor = await collection.find(criteria, { sort, projection: { songs: 0, playedAt: 0 } })
 
 		if (filterBy.pageIdx !== undefined) {
 			stationCursor.skip(filterBy.pageIdx * PAGE_SIZE).limit(PAGE_SIZE)
 		}
 
-		const stations = stationCursor.toArray()
-		return stations
+		const stations = await stationCursor.toArray()
+		const playedMap = await _getPlayedMap(userId)
+		return stations.map(station => ({ ...station, playedAt: playedMap[station._id.toString()] || 0 }))
 	} catch (err) {
 		logger.error('cannot find stations', err)
 		throw err
@@ -75,9 +78,12 @@ async function create(loggedinUser) {
 			tags: [],
 			createdBy: { _id: loggedinUser._id, fullname: loggedinUser.fullname },
 			createdAt: now,
-			playedAt: now,
 			likedByUsers: [],
 			songs: [],
+		}).then(async station => {
+			// just made - at the top of the creator's recents (Your Library's "Recents" sort)
+			station.playedAt = await _recordPlayed(loggedinUser._id, station._id.toString())
+			return station
 		})
 	} catch (err) {
 		logger.error('cannot create station', err)
@@ -106,17 +112,31 @@ async function toggleInLibrary(stationId, loggedinUser) {
 }
 
 // "recently played" - anyone may play any playlist, so this isn't an owner-only save
-async function markPlayed(stationId) {
+// a playlist started playing: the time goes into the user's own recentlyPlayed ({ stationId: time }) -
+// logged out, nothing is kept (returns null)
+async function markPlayed(stationId, userId) {
 	try {
-		const criteria = { _id: ObjectId.createFromHexString(stationId) }
-		const collection = await dbService.getCollection('station')
-		const playedAt = Date.now()
-		await collection.updateOne(criteria, { $set: { playedAt } })
-		return playedAt
+		if (!userId) return null
+		return await _recordPlayed(userId, stationId)
 	} catch (err) {
 		logger.error(`cannot mark station ${stationId} played`, err)
 		throw err
 	}
+}
+
+// the user's recentlyPlayed map - {} when logged out / never played anything
+async function _getPlayedMap(userId) {
+	if (!userId) return {}
+	const users = await dbService.getCollection('user')
+	const user = await users.findOne({ _id: ObjectId.createFromHexString(userId) }, { projection: { recentlyPlayed: 1 } })
+	return user?.recentlyPlayed || {}
+}
+
+async function _recordPlayed(userId, stationId) {
+	const playedAt = Date.now()
+	const users = await dbService.getCollection('user')
+	await users.updateOne({ _id: ObjectId.createFromHexString(userId) }, { $set: { ['recentlyPlayed.' + stationId]: playedAt } })
+	return playedAt
 }
 
 // "Add to playlist": which of the user's playlists (own / in their library) already have this song
@@ -143,7 +163,6 @@ async function addLikedStation(miniUser) {
 		tags: [],
 		createdBy: miniUser,
 		createdAt: now,
-		playedAt: now,
 		likedByUsers: [],
 		songs: [],
 	})

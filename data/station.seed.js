@@ -101,7 +101,6 @@ export function getSeedStations() {
     return playlistsData.map((playlist, idx) => {
         const createdBy = miniUsers[idx % miniUsers.length]
         const createdAt = SEED_START + idx * 2 * DAY
-        const playedAt = createdAt + (10 + (idx * 7) % 30) * DAY
 
         const songs = _pickSongs(playlist).map(({ youtubeId, title, duration }, songNum) => ({
             id: 's' + songIdx++,
@@ -121,7 +120,6 @@ export function getSeedStations() {
             imgUrl: songs[0].imgUrl,   // no cover chosen - the first song's picture
             createdBy,
             createdAt,
-            playedAt,
             likedByUsers: [],
             songs,
         }

@@ -21,7 +21,7 @@ export async function getStations(req, res) {
 			if (!req.loggedinUser) return res.json([])
 			filterBy.libraryOf = req.loggedinUser._id
 		}
-		const stations = await stationService.query(filterBy)
+		const stations = await stationService.query(filterBy, req.loggedinUser?._id)   // + this user's playedAt
 		res.json(stations)
 	} catch (err) {
 		logger.error('Failed to get stations', err)
@@ -92,7 +92,7 @@ export async function toggleStationInLibrary(req, res) {
 // POST /api/station/:id/played - "recently played"
 export async function markStationPlayed(req, res) {
 	try {
-		const playedAt = await stationService.markPlayed(req.params.id)
+		const playedAt = await stationService.markPlayed(req.params.id, req.loggedinUser?._id)   // null: logged out
 		res.json({ playedAt })
 	} catch (err) {
 		logger.error('Failed to mark station played', err)

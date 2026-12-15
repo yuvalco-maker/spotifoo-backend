@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <!-- Spotify's Liked Songs cover: a violet-to-mint gradient with a white heart -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#450af5" />
+      <stop offset="1" stop-color="#c4efd9" />
+    </linearGradient>
+  </defs>
+  <rect width="300" height="300" fill="url(#bg)" />
+  <path fill="#fff" d="M150 214c-4 0-8-1.5-11-4.5l-46-45C80 151 75 133 82 117c6-14 20-23 35-23 13 0 24 6 33 16 9-10 20-16 33-16 15 0 29 9 35 23 7 16 2 34-11 47.5l-46 45c-3 3-7 4.5-11 4.5z" />
+</svg>

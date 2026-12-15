@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- default cover for playlists with no picture: Spotify's music-note icon on their placeholder gray.
+       colors are hardcoded (#2a2a2a = clr3, #7c7c7c = gray3) because css variables don't reach into image files -->
+  <rect width="64" height="64" fill="#2a2a2a"/>
+  <g transform="translate(20 20)" fill="#7c7c7c">
+    <path d="M6 3h15v15.167a3.5 3.5 0 1 1-3.5-3.5H19V5H8v13.167a3.5 3.5 0 1 1-3.5-3.5H6zm0 13.667H4.5a1.5 1.5 0 1 0 1.5 1.5zm13 0h-1.5a1.5 1.5 0 1 0 1.5 1.5z"/>
+  </g>
+</svg>

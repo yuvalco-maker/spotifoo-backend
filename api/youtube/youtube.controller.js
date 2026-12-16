@@ -25,5 +25,5 @@ export async function getSong(req, res) {
 function _sendError(res, err, msg) {
 	logger.error(msg, err)
 	if (err.message === 'quotaExceeded') return res.status(429).send({ err: 'quotaExceeded' })
-	res.status(502).send({ err: msg })
+	res.status(502).send({ err: msg, reason: err.reason })   // e.g. API_KEY_INVALID - says what to fix
 }

@@ -56,13 +56,15 @@ async function _getDurations(videoIds) {
 
 // one YouTube API call -> its items. the daily quota running out becomes Error('quotaExceeded') (the route answers 429)
 async function _fetchYouTube(endpoint, params) {
+    if (!process.env.YT_API_KEY) throw Object.assign(new Error('YouTube request failed'), { reason: 'YT_API_KEY is not set on the server' })
     const url = `${BASE_URL}/${endpoint}?` + new URLSearchParams({ ...params, key: process.env.YT_API_KEY })
     const res = await fetch(url)
     const data = await res.json()
     if (!res.ok) {
         const reason = data.error?.errors?.[0]?.reason
         logger.error(`YouTube /${endpoint} failed:`, reason, data.error?.message)   // Google's explanation
-        throw new Error(reason === 'quotaExceeded' ? 'quotaExceeded' : 'YouTube request failed')
+        // reason: Google's short code (API_KEY_INVALID, quotaExceeded...) - no secrets in it, so the route passes it on
+        throw Object.assign(new Error(reason === 'quotaExceeded' ? 'quotaExceeded' : 'YouTube request failed'), { reason })
     }
     return data.items
 }

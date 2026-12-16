@@ -14,21 +14,9 @@ export function requireAuth(req, res, next) {
 	next()
 }
 
-// the logged-in user on req if there is one - logged out is fine too (a route that answers differently for each)
+// sets req.loggedinUser when logged in - doesn't require it
 export function optionalAuth(req, res, next) {
 	const { loggedinUser } = asyncLocalStorage.getStore()
 	req.loggedinUser = loggedinUser
-	next()
-}
-
-export function requireAdmin(req, res, next) {
-	const { loggedinUser } = asyncLocalStorage.getStore()
-    
-	if (!loggedinUser) return res.status(401).send('Not Authenticated')
-	if (!loggedinUser.isAdmin) {
-		logger.warn(loggedinUser.fullname + 'attempted to perform admin action')
-		res.status(403).end('Not Authorized')
-		return
-	}
 	next()
 }

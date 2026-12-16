@@ -1,10 +1,9 @@
 import { readFileSync } from 'fs'
 
-// the 25 seed playlists, built from data/seed-songs.json (685 real songs, made by the frontend's scripts/build-seed.mjs).
-// the same playlists the frontend's local mode has (frontend-react/src/services/station/station.seed.js)
+// the 25 seed playlists, built from seed-songs.json (made by frontend-react/scripts/build-seed.mjs)
 export const catalog = JSON.parse(readFileSync(new URL('./seed-songs.json', import.meta.url), 'utf8'))
 
-// each genre's card color on Browse
+// genre card colors on Browse
 export const GENRE_COLORS = {
     pop: '#8d67ab',
     rock: '#e91429',
@@ -20,7 +19,7 @@ export const GENRE_COLORS = {
     israeli: '#0d73ec',
 }
 
-// made-up creators (not real users - they can't log in). no photo = the first letter on a gray circle
+// made-up creators (not real accounts)
 const miniUsers = [
     { _id: 'u101', fullname: 'Puki Ben David' },
     { _id: 'u102', fullname: 'Muki Levi' },
@@ -29,7 +28,7 @@ const miniUsers = [
     { _id: 'u105', fullname: 'Dani Rosen' },
 ]
 
-// hand-picked songs a few playlists start with - [youtubeId, title, duration in seconds]
+// hand-picked first songs: [youtubeId, title, seconds]
 const PICKS = {
     rock: [
         ['Fj1Oe8bOR94', 'Faith No More - Midlife Crisis', 261],
@@ -62,8 +61,7 @@ const PICKS = {
     ],
 }
 
-// each playlist: its genres (songs are taken from them in turns), where in each genre's list to start, how many.
-// picks go first. tags = the home page's chips
+// each playlist: its genres (songs taken from them in turns), where to start in each, how many
 const playlistsData = [
     { name: 'Rock Classics', genres: ['rock'], picks: PICKS.rock, count: 25, tags: ['Rock'] },
     { name: 'Pop Hits', genres: ['pop'], picks: PICKS.pop, count: 25, tags: ['Pop'] },
@@ -93,9 +91,8 @@ const playlistsData = [
 ]
 
 const DAY = 24 * 60 * 60 * 1000
-const SEED_START = Date.UTC(2026, 8, 1)   // 2026-09-01 - the playlists are "created" a few days apart from here
+const SEED_START = Date.UTC(2026, 8, 1)
 
-// the playlists ready to insert (no _id - MongoDB gives each one)
 export function getSeedStations() {
     let songIdx = 1001
     return playlistsData.map((playlist, idx) => {
@@ -111,13 +108,13 @@ export function getSeedStations() {
             imgUrl: `https://i.ytimg.com/vi/${youtubeId}/mqdefault.jpg`,
             addedBy: createdBy,
             likedBy: [],
-            addedAt: createdAt + songNum * 60 * 60 * 1000,   // an hour apart - fixed, so every seed run is the same
+            addedAt: createdAt + songNum * 60 * 60 * 1000,
         }))
 
         return {
             name: playlist.name,
             tags: playlist.tags,
-            imgUrl: songs[0].imgUrl,   // no cover chosen - the first song's picture
+            imgUrl: songs[0].imgUrl,
             createdBy,
             createdAt,
             likedByUsers: [],
@@ -126,7 +123,7 @@ export function getSeedStations() {
     })
 }
 
-// the picks, then songs from the playlist's genres in turns (one from each, again and again), no song twice
+// the picks first, then the genres in turns, no song twice
 function _pickSongs({ genres, picks = [], start = 0, count }) {
     const songs = picks.map(([youtubeId, title, duration]) => ({ youtubeId, title, duration }))
     const usedIds = new Set(songs.map(song => song.youtubeId))

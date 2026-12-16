@@ -20,14 +20,11 @@ export const stationService = {
 	getStationIdsWithSong,
 }
 
-// the fields a playlist's owner may change (PUT) - everything else (createdBy, likedByUsers...) has its own way in
+// what the owner may change with PUT
 const EDITABLE_FIELDS = ['name', 'description', 'imgUrl', 'hasCustomImg', 'songs', 'tags']
 const PLACEHOLDER_IMG = '/img/playlist-placeholder.svg'
 
-// the playlists list (home, library, profile...) - without their songs, like the frontend's local query:
-// the list stays small, a playlist's page gets the full one from getById
-// playedAt on each one: when the LOGGED-IN user last played it (their user's recentlyPlayed) - 0 = never / logged out.
-// Spotify's recents are per account, so there's no shared "played" time on the playlists themselves
+// the list, without songs. playedAt = when the logged-in user last played it (0 = never / logged out)
 async function query(filterBy = { txt: '' }, userId = null) {
 	try {
 		const criteria = _buildCriteria(filterBy)
@@ -49,7 +46,6 @@ async function query(filterBy = { txt: '' }, userId = null) {
 	}
 }
 
-// the logged-in user's own Liked Songs (made at signup)
 async function getLikedStation(userId) {
 	try {
 		const collection = await dbService.getCollection('station')
@@ -62,7 +58,7 @@ async function getLikedStation(userId) {
 	}
 }
 
-// "Create playlist": an empty "My Playlist #N" - N counted among this user's own playlists
+// a new empty "My Playlist #N" (N counts this user's playlists)
 async function create(loggedinUser) {
 	try {
 		const collection = await dbService.getCollection('station')
@@ -81,7 +77,7 @@ async function create(loggedinUser) {
 			likedByUsers: [],
 			songs: [],
 		}).then(async station => {
-			// just made - at the top of the creator's recents (Your Library's "Recents" sort)
+			// a new playlist starts at the top of its creator's recents
 			station.playedAt = await _recordPlayed(loggedinUser._id, station._id.toString())
 			return station
 		})
@@ -91,7 +87,7 @@ async function create(loggedinUser) {
 	}
 }
 
-// "Add to / Remove from Your Library" on someone else's playlist - adds / removes the user in its likedByUsers
+// save / unsave someone else's playlist (likedByUsers)
 async function toggleInLibrary(stationId, loggedinUser) {
 	try {
 		const criteria = { _id: ObjectId.createFromHexString(stationId) }
@@ -111,9 +107,7 @@ async function toggleInLibrary(stationId, loggedinUser) {
 	}
 }
 
-// "recently played" - anyone may play any playlist, so this isn't an owner-only save
-// a playlist started playing: the time goes into the user's own recentlyPlayed ({ stationId: time }) -
-// logged out, nothing is kept (returns null)
+// recently played is per user: kept in the user's recentlyPlayed map. logged out: nothing is kept
 async function markPlayed(stationId, userId) {
 	try {
 		if (!userId) return null
@@ -124,7 +118,6 @@ async function markPlayed(stationId, userId) {
 	}
 }
 
-// the user's recentlyPlayed map - {} when logged out / never played anything
 async function _getPlayedMap(userId) {
 	if (!userId) return {}
 	const users = await dbService.getCollection('user')
@@ -139,7 +132,7 @@ async function _recordPlayed(userId, stationId) {
 	return playedAt
 }
 
-// "Add to playlist": which of the user's playlists (own / in their library) already have this song
+// ids of the user's playlists (own / saved) that have this song
 async function getStationIdsWithSong(youtubeId, userId) {
 	try {
 		const collection = await dbService.getCollection('station')
@@ -153,7 +146,6 @@ async function getStationIdsWithSong(youtubeId, userId) {
 	}
 }
 
-// signup: a new user's empty Liked Songs
 async function addLikedStation(miniUser) {
 	const now = Date.now()
 	return add({
@@ -168,7 +160,6 @@ async function addLikedStation(miniUser) {
 	})
 }
 
-// one playlist, with its songs (the playlist page, playing it)
 async function getById(stationId) {
 	try {
 		if (!ObjectId.isValid(stationId)) throw new Error(`Not a station id: ${stationId}`)
@@ -187,14 +178,14 @@ async function getById(stationId) {
 
 async function remove(stationId) {
 	const { loggedinUser } = asyncLocalStorage.getStore()
-	const { _id: ownerId, isAdmin } = loggedinUser
+	const { _id: ownerId } = loggedinUser
 
 	try {
 		const criteria = {
 			_id: ObjectId.createFromHexString(stationId),
-			isLikedSongs: { $ne: true },   // every user keeps their Liked Songs
+			isLikedSongs: { $ne: true },
 		}
-		if (!isAdmin) criteria['createdBy._id'] = ownerId
+		criteria['createdBy._id'] = ownerId
 
 		const collection = await dbService.getCollection('station')
 		const res = await collection.deleteOne(criteria)
@@ -219,7 +210,7 @@ async function add(station) {
 	}
 }
 
-// the owner saves their playlist: name, description, cover, songs... (only EDITABLE_FIELDS - never who made it)
+// owner only, EDITABLE_FIELDS only
 async function update(station, loggedinUser) {
 	const fieldsToSave = {}
 	EDITABLE_FIELDS.forEach(field => {
@@ -228,7 +219,7 @@ async function update(station, loggedinUser) {
 
 	try {
 		const criteria = { _id: ObjectId.createFromHexString(station._id) }
-		if (!loggedinUser.isAdmin) criteria['createdBy._id'] = loggedinUser._id   // not yours: nothing matches
+		criteria['createdBy._id'] = loggedinUser._id
 
 		const collection = await dbService.getCollection('station')
 		const savedStation = await collection.findOneAndUpdate(criteria, { $set: fieldsToSave }, { returnDocument: 'after' })
@@ -245,14 +236,14 @@ function _buildCriteria(filterBy) {
 	if (filterBy.txt) {
 		criteria.name = { $regex: filterBy.txt, $options: 'i' }
 	}
-	// Your Library: the user's own playlists (Liked Songs too - they made it) + the ones they added
+	// the user's library: their own playlists + the ones they saved
 	if (filterBy.libraryOf) {
 		criteria.$or = [
 			{ 'createdBy._id': filterBy.libraryOf },
 			{ 'likedByUsers._id': filterBy.libraryOf },
 		]
 	}
-	// everyone's lists (home, profiles, a genre's playlists) - no one's Liked Songs
+	// everywhere else: no Liked Songs
 	else criteria.isLikedSongs = { $ne: true }
 	if (filterBy.tag) {
 		criteria.tags = filterBy.tag

@@ -20,7 +20,6 @@ async function login(username, password) {
 	const user = await userService.getByUsername(username)
 	if (!user) return Promise.reject('Invalid username or password')
 
-	// the password typed vs the hashed one saved at signup
 	const match = await bcrypt.compare(password, user.password)
 	if (!match) return Promise.reject('Invalid username or password')
 
@@ -29,8 +28,7 @@ async function login(username, password) {
 	return user
 }
 
-// isAdmin is never taken from the request - anyone could send isAdmin: true and become an admin.
-// admins are made by hand (in the database)
+// isAdmin is never taken from the request
 async function signup({ username, password, fullname, imgUrl }) {
 	const saltRounds = 10
 
@@ -43,7 +41,7 @@ async function signup({ username, password, fullname, imgUrl }) {
 	const hash = await bcrypt.hash(password, saltRounds)
 	const user = await userService.add({ username, password: hash, fullname, imgUrl })
 
-	// every user has their own Liked Songs - made now, so it's there from the first login
+	// every user gets their own Liked Songs
 	await stationService.addLikedStation({ _id: user._id.toString(), fullname: user.fullname })
 	return user
 }
@@ -52,7 +50,6 @@ function getLoginToken(user) {
 	const userInfo = { 
         _id: user._id, 
         fullname: user.fullname, 
-        isAdmin: user.isAdmin,
     }
 	return cryptr.encrypt(JSON.stringify(userInfo))
 }

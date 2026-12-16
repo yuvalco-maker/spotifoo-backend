@@ -1,5 +1,4 @@
-// fills the database with the seed data: npm run seed  (from backend/)
-// EMPTIES the station / song / genre collections first - users are left alone (it never touches the user collection)
+// npm run seed - REPLACES the station, song and genre collections (users are untouched)
 import '../config/load-env.js'
 import { MongoClient } from 'mongodb'
 import { config } from '../config/index.js'
@@ -9,17 +8,16 @@ const client = await MongoClient.connect(config.dbURL)
 const db = client.db(config.dbName)
 
 try {
-    // genres - _id is the genre's id ('rock'), so a genre page's URL is its _id. order = the order on Browse
+    // a genre's _id is its URL id ('rock')
     const genres = catalog.genres.map(({ id, name }, order) => ({ _id: id, name, color: GENRE_COLORS[id] || '#535353', order }))
     await _refill('genre', genres)
 
-    // the song catalog (Browse) - one document per song, found by its YouTube id
     const songs = catalog.songs.map(({ youtubeId, title, duration, imgUrl, genres }) => ({ youtubeId, title, duration, imgUrl, genres }))
     await _refill('song', songs)
     await db.collection('song').createIndex({ youtubeId: 1 }, { unique: true })
     await db.collection('song').createIndex({ genres: 1 })
 
-    // the 25 playlists. Liked Songs isn't here - every user gets their own at signup
+    // no Liked Songs here - every user gets their own at signup
     await _refill('station', getSeedStations())
     await db.collection('station').createIndex({ 'createdBy._id': 1 })
     await db.collection('station').createIndex({ 'likedByUsers._id': 1 })

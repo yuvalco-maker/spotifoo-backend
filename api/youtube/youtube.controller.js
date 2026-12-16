@@ -1,7 +1,7 @@
 import { logger } from '../../services/logger.service.js'
 import { youtubeService } from './youtube.service.js'
 
-// GET /api/youtube/search?q=... - songs for the header search / the song page / a playlist's search
+// GET /api/youtube/search?q=...
 export async function searchSongs(req, res) {
 	try {
 		res.json(await youtubeService.search(req.query.q || ''))
@@ -10,7 +10,7 @@ export async function searchSongs(req, res) {
 	}
 }
 
-// GET /api/youtube/video/:id - one song (the song page opened by a link)
+// GET /api/youtube/video/:id
 export async function getSong(req, res) {
 	try {
 		const song = await youtubeService.getById(req.params.id)
@@ -21,9 +21,9 @@ export async function getSong(req, res) {
 	}
 }
 
-// the daily quota ran out: 429 + quotaExceeded - the frontend shows "Search limit reached"
+// 429 = YouTube's daily quota is used up
 function _sendError(res, err, msg) {
 	logger.error(msg, err)
 	if (err.message === 'quotaExceeded') return res.status(429).send({ err: 'quotaExceeded' })
-	res.status(502).send({ err: msg, reason: err.reason })   // e.g. API_KEY_INVALID - says what to fix
+	res.status(502).send({ err: msg, reason: err.reason })
 }

@@ -1,14 +1,14 @@
 import { logger } from '../../services/logger.service.js'
 import { dbService } from '../../services/db.service.js'
 
-// the song catalog (Browse) - the genre and song collections (filled by npm run seed)
+// the Browse catalog: the genre and song collections (filled by npm run seed)
 export const songService = {
 	getGenres,
 	getGenreById,
 	getGenreSongs,
 }
 
-// [{ id, name, color, imgUrl, songCount }] in Browse's order - imgUrl: the genre's first song's picture, for its card
+// in Browse order, each with its first song's image as its cover
 async function getGenres() {
 	try {
 		const collection = await dbService.getCollection('genre')
@@ -52,7 +52,7 @@ async function _toGenre({ _id, name, color }) {
 	return { id: _id, name, color, imgUrl: firstSong?.imgUrl, songCount: await songs.countDocuments({ genres: _id }) }
 }
 
-// a catalog song -> a song like the ones in playlists (the YouTube id is unique in the catalog, so it's the id too)
+// catalog song -> playlist song (the YouTube id doubles as the id)
 function _toSong({ youtubeId, title, duration, imgUrl }) {
 	return { id: youtubeId, youtubeId, title, duration, imgUrl, url: `https://www.youtube.com/watch?v=${youtubeId}` }
 }

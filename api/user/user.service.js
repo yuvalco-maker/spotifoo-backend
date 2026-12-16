@@ -3,31 +3,10 @@ import {logger} from '../../services/logger.service.js'
 import { ObjectId } from 'mongodb'
 
 export const userService = {
-	add, // Create (Signup)
-	getById, // Read (Profile page)
-	update, // Update (Edit profile)
-	remove, // Delete (remove user)
-	query, // List (of users)
-	getByUsername, // Used for Login
-}
-
-async function query(filterBy = {}) {
-    const criteria = _buildCriteria(filterBy)
-    try {
-        const collection = await dbService.getCollection('user')
-        var users = await collection.find(criteria).toArray()
-        users = users.map(user => {
-            delete user.password
-            user.createdAt = user._id.getTimestamp()
-            // Returning fake fresh data
-            // user.createdAt = Date.now() - (1000 * 60 * 60 * 24 * 3) // 3 days ago
-            return user
-        })
-        return users
-    } catch (err) {
-        logger.error('cannot find users', err)
-        throw err
-    }
+	add,
+	getById,
+	update,
+	getByUsername,
 }
 
 async function getById(userId) {
@@ -55,21 +34,9 @@ async function getByUsername(username) {
 	}
 }
 
-async function remove(userId) {
-    try {
-        const criteria = { _id: ObjectId.createFromHexString(userId) }
-
-        const collection = await dbService.getCollection('user')
-        await collection.deleteOne(criteria)
-    } catch (err) {
-        logger.error(`cannot remove user ${userId}`, err)
-        throw err
-    }
-}
-
 async function update(user) {
     try {
-        // only the profile's fields - never the username / password / isAdmin
+        // profile fields only - never username / password
         const fieldsToSave = {}
         if (user.fullname) fieldsToSave.fullname = user.fullname
         if ('imgUrl' in user) fieldsToSave.imgUrl = user.imgUrl
@@ -79,7 +46,7 @@ async function update(user) {
         const savedUser = await collection.findOneAndUpdate({ _id }, { $set: fieldsToSave }, { returnDocument: 'after' })
         delete savedUser.password
 
-        // a new name shows on the playlists they made too
+        // the new name shows on their playlists too
         if (fieldsToSave.fullname) {
             const stations = await dbService.getCollection('station')
             await stations.updateMany({ 'createdBy._id': user._id }, { $set: { 'createdBy.fullname': fieldsToSave.fullname } })
@@ -93,13 +60,11 @@ async function update(user) {
 
 async function add(user) {
 	try {
-		// peek only updatable fields!
 		const userToAdd = {
 			username: user.username,
 			password: user.password,
 			fullname: user.fullname,
 			imgUrl: user.imgUrl,
-			isAdmin: false,   // never from the caller - see auth.service signup
 			likedStationIds: [],
 			likedSongIds: [],
 		}
@@ -110,20 +75,4 @@ async function add(user) {
 		logger.error('cannot add user', err)
 		throw err
 	}
-}
-
-function _buildCriteria(filterBy) {
-	const criteria = {}
-	if (filterBy.txt) {
-		const txtCriteria = { $regex: filterBy.txt, $options: 'i' }
-		criteria.$or = [
-			{
-				username: txtCriteria,
-			},
-			{
-				fullname: txtCriteria,
-			},
-		]
-	}
-	return criteria
 }

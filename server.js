@@ -1,4 +1,4 @@
-import './config/load-env.js'   // first: backend/.env -> process.env, before anything reads it
+import './config/load-env.js'   // must be first: loads .env before anything reads it
 import http from 'http'
 import path from 'path'
 import cors from 'cors'
@@ -17,7 +17,6 @@ import { setupAsyncLocalStorage } from './middlewares/setupAls.middleware.js'
 const app = express()
 const server = http.createServer(app)
 
-// Express App Config
 app.use(cookieParser())
 app.use(express.json())
 
@@ -29,7 +28,7 @@ if (process.env.NODE_ENV === 'production') {
                     'http://localhost:3000',
                     'http://127.0.0.1:5173',
                     'http://localhost:5173',
-                    'http://localhost:5199'   // the port used for testing
+                    'http://localhost:5199'
                 ],
         credentials: true
     }
@@ -45,10 +44,7 @@ app.use('/api/youtube', youtubeRoutes)
 
 setupSocketAPI(server)
 
-// Make every unhandled server-side-route match index.html
-// so when requesting http://localhost:3030/unhandled-route... 
-// it will still serve the index.html file
-// and allow vue/react-router to take it from there
+// any other route gets the app's index.html - React Router takes it from there
 
 app.get('/*all', (req, res) => {
     res.sendFile(path.resolve('public/index.html'))

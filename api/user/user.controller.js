@@ -1,7 +1,6 @@
 import { authService } from '../auth/auth.service.js'
 import {userService} from './user.service.js'
 import {logger} from '../../services/logger.service.js'
-import {socketService} from '../../services/socket.service.js'
 
 export async function getUser(req, res) {
     try {
@@ -13,37 +12,14 @@ export async function getUser(req, res) {
     }
 }
 
-export async function getUsers(req, res) {
-    try {
-        const filterBy = {
-            txt: req.query?.txt || '',
-        }
-        const users = await userService.query(filterBy)
-        res.send(users)
-    } catch (err) {
-        logger.error('Failed to get users', err)
-        res.status(400).send({ err: 'Failed to get users' })
-    }
-}
-
-export async function deleteUser(req, res) {
-    try {
-        await userService.remove(req.params.id)
-        res.send({ msg: 'Deleted successfully' })
-    } catch (err) {
-        logger.error('Failed to delete user', err)
-        res.status(400).send({ err: 'Failed to delete user' })
-    }
-}
-
-// PUT /api/user/:id - your profile (name, photo). only yourself (or an admin)
+// PUT /api/user/:id - your own profile only
 export async function updateUser(req, res) {
     try {
         const { loggedinUser } = req
-        if (loggedinUser._id !== req.params.id && !loggedinUser.isAdmin) return res.status(403).send({ err: 'Not your profile' })
+        if (loggedinUser._id !== req.params.id) return res.status(403).send({ err: 'Not your profile' })
 
         const savedUser = await userService.update({ ...req.body, _id: req.params.id })
-        // the login cookie holds the name too - a new one, so what's created from now on gets the new name
+        // the login cookie holds the name too - refresh it
         if (loggedinUser._id === req.params.id) {
             res.cookie('loginToken', authService.getLoginToken(savedUser), { sameSite: 'None', secure: true })
         }

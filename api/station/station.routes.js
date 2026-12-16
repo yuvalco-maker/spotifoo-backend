@@ -7,19 +7,16 @@ import { getStations, getLikedStation, getStationIdsWithSong, toggleStationInLib
 
 const router = express.Router()
 
-// We can add a middleware for the entire router:
-// router.use(requireAuth)
 
-router.get('/', log, optionalAuth, getStations)        // optionalAuth: ?inLibrary=true needs to know who's asking
-router.get('/liked', log, requireAuth, getLikedStation)   // before '/:id' - else 'liked' would be read as an id
+router.get('/', log, optionalAuth, getStations)
+router.get('/liked', log, requireAuth, getLikedStation)   // before '/:id'
 router.get('/with-song/:youtubeId', log, requireAuth, getStationIdsWithSong)
 router.get('/:id', log, getStationById)
 router.post('/:id/library', log, requireAuth, toggleStationInLibrary)
-router.post('/:id/played', log, optionalAuth, markStationPlayed)   // optionalAuth: whose recents
+router.post('/:id/played', log, optionalAuth, markStationPlayed)
 router.post('/', log, requireAuth, addStation)
 router.put('/:id', requireAuth, updateStation)
 router.delete('/:id', requireAuth, removeStation)
-// router.delete('/:id', requireAuth, requireAdmin, removeStation)
 
 
 export const stationRoutes = router

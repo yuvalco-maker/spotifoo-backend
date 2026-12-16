@@ -2,7 +2,7 @@ import express from 'express'
 import { log } from '../../middlewares/logger.middleware.js'
 import { getGenres, getGenre, getSongs } from './song.controller.js'
 
-// the song catalog - Browse. read only: anyone, logged in or not
+// read-only, no login needed
 const router = express.Router()
 
 router.get('/genre', log, getGenres)

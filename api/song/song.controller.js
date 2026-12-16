@@ -1,7 +1,7 @@
 import { logger } from '../../services/logger.service.js'
 import { songService } from './song.service.js'
 
-// GET /api/song/genre - every genre, for Browse's cards
+// GET /api/song/genre
 export async function getGenres(req, res) {
 	try {
 		res.json(await songService.getGenres())
@@ -11,7 +11,7 @@ export async function getGenres(req, res) {
 	}
 }
 
-// GET /api/song/genre/:id - one genre, for its page's header
+// GET /api/song/genre/:id
 export async function getGenre(req, res) {
 	try {
 		res.json(await songService.getGenreById(req.params.id))
@@ -21,7 +21,7 @@ export async function getGenre(req, res) {
 	}
 }
 
-// GET /api/song?genre=rock&pageIdx=0&pageSize=30 - one page of a genre's songs
+// GET /api/song?genre=rock&pageIdx=0&pageSize=30
 export async function getSongs(req, res) {
 	try {
 		const { genre, pageIdx = 0, pageSize = 30 } = req.query

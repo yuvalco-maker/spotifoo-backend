@@ -2,7 +2,7 @@ import { logger } from '../../services/logger.service.js'
 import { stationService } from './station.service.js'
 import { socketService } from '../../services/socket.service.js'
 
-// live updates (sockets): who should hear about a change to a playlist
+// socket update to these rooms, skipping the tab that sent the request
 function _notify(req, rooms, type, data) {
 	socketService.emitToRooms({ rooms, type, data, excludeSocketId: req.get('x-socket-id') })
 }
@@ -16,12 +16,12 @@ export async function getStations(req, res) {
             sortDir: req.query.sortDir || 1,
 			pageIdx: req.query.pageIdx,
 		}
-		// ?inLibrary=true - Your Library: only for a logged-in user, and only theirs
+		// ?inLibrary=true - the logged-in user's library only
 		if (req.query.inLibrary === 'true') {
 			if (!req.loggedinUser) return res.json([])
 			filterBy.libraryOf = req.loggedinUser._id
 		}
-		const stations = await stationService.query(filterBy, req.loggedinUser?._id)   // + this user's playedAt
+		const stations = await stationService.query(filterBy, req.loggedinUser?._id)
 		res.json(stations)
 	} catch (err) {
 		logger.error('Failed to get stations', err)
@@ -29,7 +29,7 @@ export async function getStations(req, res) {
 	}
 }
 
-// GET /api/station/liked - the logged-in user's Liked Songs
+// GET /api/station/liked
 export async function getLikedStation(req, res) {
 	try {
 		const station = await stationService.getLikedStation(req.loggedinUser._id)
@@ -51,11 +51,11 @@ export async function getStationById(req, res) {
 	}
 }
 
-// POST /api/station - a new empty "My Playlist #N" for the logged-in user
+// POST /api/station - a new empty playlist
 export async function addStation(req, res) {
 	try {
 		const addedStation = await stationService.create(req.loggedinUser)
-		_notify(req, ['user:' + req.loggedinUser._id], 'library-changed')   // the user's other tabs
+		_notify(req, ['user:' + req.loggedinUser._id], 'library-changed')
 		res.json(addedStation)
 	} catch (err) {
 		logger.error('Failed to add station', err)
@@ -63,12 +63,12 @@ export async function addStation(req, res) {
 	}
 }
 
-// PUT /api/station/:id - the owner saves their playlist (the service checks it's theirs)
+// PUT /api/station/:id - owner only (checked in the service)
 export async function updateStation(req, res) {
 	try {
 		const station = { ...req.body, _id: req.params.id }
 		const updatedStation = await stationService.update(station, req.loggedinUser)
-		// whoever's looking at it + the owner's other tabs (their library, their Liked Songs)
+		// viewers of this playlist + the owner's other tabs
 		_notify(req, ['station:' + req.params.id, 'user:' + updatedStation.createdBy._id], 'station-updated', updatedStation)
 		res.json(updatedStation)
 	} catch (err) {
@@ -77,7 +77,7 @@ export async function updateStation(req, res) {
 	}
 }
 
-// POST /api/station/:id/library - add to / remove from Your Library
+// POST /api/station/:id/library - save / unsave
 export async function toggleStationInLibrary(req, res) {
 	try {
 		const station = await stationService.toggleInLibrary(req.params.id, req.loggedinUser)
@@ -89,10 +89,10 @@ export async function toggleStationInLibrary(req, res) {
 	}
 }
 
-// POST /api/station/:id/played - "recently played"
+// POST /api/station/:id/played
 export async function markStationPlayed(req, res) {
 	try {
-		const playedAt = await stationService.markPlayed(req.params.id, req.loggedinUser?._id)   // null: logged out
+		const playedAt = await stationService.markPlayed(req.params.id, req.loggedinUser?._id)
 		res.json({ playedAt })
 	} catch (err) {
 		logger.error('Failed to mark station played', err)
@@ -100,7 +100,7 @@ export async function markStationPlayed(req, res) {
 	}
 }
 
-// GET /api/station/with-song/:youtubeId - ids of the user's playlists that have this song
+// GET /api/station/with-song/:youtubeId
 export async function getStationIdsWithSong(req, res) {
 	try {
 		const ids = await stationService.getStationIdsWithSong(req.params.youtubeId, req.loggedinUser._id)
@@ -114,7 +114,7 @@ export async function getStationIdsWithSong(req, res) {
 export async function removeStation(req, res) {
 	try {
 		const stationId = req.params.id
-		const station = await stationService.getById(stationId)   // before it's gone: who had it in their library
+		const station = await stationService.getById(stationId)   // first - to know who to notify
 		const removedId = await stationService.remove(stationId)
 
 		const rooms = ['station:' + stationId, 'user:' + station.createdBy._id, ...station.likedByUsers.map(user => 'user:' + user._id)]

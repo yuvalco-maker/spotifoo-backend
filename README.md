@@ -81,11 +81,13 @@ Songs stream from YouTube, and search covers all of YouTube. Playlists, likes an
 - After a write is saved, the server sends the new playlist to the rooms that care about it.
 - **Echo prevention:** every request carries the tab's socket id in an `x-socket-id` header, and the server skips that tab. It already has the change.
 
-### Search quota
-- A YouTube search costs 100 of the 10,000 daily quota units.
-- **Typing is debounced** (700 ms, minimum 3 characters).
-- **Results are cached** in localStorage.
-- **Song lengths come from a second call** (`videos`) that costs 1 unit.
+### YouTube search, through the server
+- The browser never calls YouTube: it asks `/api/youtube/search` and `/api/youtube/video/:id`, and the server calls the YouTube Data API with a key that only the server has (`YT_API_KEY`). The key is never in the browser's code.
+- A YouTube search costs 100 of the 10,000 daily quota units, so:
+  - **typing is debounced** (700 ms, minimum 3 characters)
+  - **results are cached twice**: on the server (shared by everyone) and in the browser's localStorage
+  - **song lengths come from a second call** (`videos`) that costs 1 unit
+- When the daily quota runs out, the server answers 429 and the app shows "Search limit reached".
 
 ### Responsive layout
 - **Three breakpoints:**
@@ -113,8 +115,9 @@ MONGO_URL=mongodb+srv://...
 DB_NAME=spotifoo_db
 SECRET=some-long-random-string
 PORT=3030
+YT_API_KEY=...
 ```
-`SECRET` encrypts the login cookie, so use a long random value.
+`SECRET` encrypts the login cookie, so use a long random value. `YT_API_KEY` is a YouTube Data API v3 key; the server is the only one that uses it.
 
 ### 3. Fill the database
 ```bash
@@ -132,11 +135,11 @@ Then open http://localhost:3030.
 `npm run dev` runs the API only, with nodemon and CORS open for the frontend's own dev server on :5173.
 
 ### Deploying
-On a host like Render: build command `npm install`, start command `npm start`, and the same four variables plus `NODE_ENV=production`. MongoDB Atlas has to allow the host's connections (Network Access).
+On a host like Render: build command `npm install`, start command `npm start`, and the same five variables plus `NODE_ENV=production`. MongoDB Atlas has to allow the host's connections (Network Access).
 
 ## Project structure
 ```
-api/            auth, user, station, song - routes / controllers / services
+api/            auth, user, station, song, youtube - routes / controllers / services
 services/       db, socket.io, logger, async local storage
 middlewares/    requireAuth, optionalAuth, setupAls
 config/         loads .env, the db settings
